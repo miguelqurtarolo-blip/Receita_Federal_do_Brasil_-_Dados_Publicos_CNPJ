@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Consultório Dr. Jarrier Peraçoli · Dentista em Barra Bonita</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Consultório odontológico do Dr. Jarrier e do Dr. Igor Peraçoli, no Centro de Barra Bonita. Implantes, próteses, ortodontia, endodontia e clínica geral. Agendamento pelo WhatsApp.">
+  <meta name="theme-color" content="#f7f9f9">
+  <link rel="icon" href="/marca.svg" type="image/svg+xml">
+  <!-- primeira pintura: o fundo já na cor certa e o hero no lugar, com a névoa da foto. A folha do site vem em <link>
+       (segura a pintura até chegar), nunca pelo JS. O que entra por marco só se esconde com o JS no ar (classe .js);
+       se ele não subir em 4 s, a trava cai e a página aparece inteira.
+       ?tema= pele (padrão), rosa, oliva, noite -->
+  <script>
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search);
+      d.classList.add('js');
+      var tema = q.get('tema');
+      if (tema && /^(rosa|oliva|noite)$/.test(tema)) d.dataset.tema = tema;
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      if (matchMedia('(hover: none)').matches) d.classList.add('toque');
+      setTimeout(function () { if (!window.__tonaViva) d.classList.remove('js'); }, 4000);
+    })();
+  </script>
+  <style>
+    html { background: #f7f9f9; color: #12262b; }
+    body { margin: 0; }
+    html:not(.assentou) *, html:not(.assentou) *::before, html:not(.assentou) *::after { transition: none !important; }
+  </style>
+  <!-- as duas fontes da primeira tela chegam junto com a folha, para a marca não piscar em outra letra -->
+  <link rel="preload" href="/node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/styles/site.css">
+</head>
+<body>
+  <a class="pular" href="#manifesto">Pular para o conteúdo</a>
+
+  <!-- @secao topo -->
+
+  <main>
+    <!-- @secao hero -->
+
+    <!-- @secao manifesto -->
+
+    <!-- @secao bento -->
+
+    <!-- @secao tratamentos -->
+
+    <!-- @secao clinica -->
+
+    <!-- @secao equipe -->
+
+    <!-- @secao duvidas -->
+
+    <!-- @secao agendar -->
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

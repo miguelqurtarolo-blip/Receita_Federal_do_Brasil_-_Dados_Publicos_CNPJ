@@ -1,0 +1,37 @@
+/* Equipe: três fichas de pessoa, a foto de borda a borda e o texto na névoa do pé. */
+.equipe__grade { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--vao); }
+.equipe__card { aspect-ratio: 4 / 5.4; --pe: 48; --nevoa-borda: 104px; }
+.equipe__card > img:first-of-type { transition: transform 1.6s var(--out); }
+:where(html:not(.is-scrolling):not(.toque)) .equipe__card:hover > img:first-of-type { transform: scale(1.03); }
+
+/* celular: as três fichas numa fila que se arrasta com o dedo */
+@media (max-width: 899px) {
+  .equipe__grade {
+    display: flex;
+    gap: var(--vao);
+    margin: 0 calc(var(--ms) * -1);
+    padding: 0 var(--ms);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+  .equipe__grade::-webkit-scrollbar { display: none; }
+  .equipe__card { flex: 0 0 78vw; aspect-ratio: 4 / 5.8; --pe: 36; }
+}
+
+/* Peraçoli: um cartão de texto (as duas gerações) e as duas fichas, pai e filho */
+.equipe__historia {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 24px;
+  padding: calc(32 * var(--su)); border-radius: var(--raio);
+  background: var(--bloco); color: var(--claro); aspect-ratio: 4 / 5.4;
+}
+.equipe__marca { font-size: calc(64 * var(--su)); line-height: 0.95; font-style: italic; }
+.equipe__texto { font-size: calc(19 * var(--su)); line-height: 1.5; letter-spacing: -0.01em; }
+.equipe__fio { color: rgb(var(--claro-rgb) / 0.72); border-top: 1px solid rgb(var(--claro-rgb) / 0.22); padding-top: 14px; }
+@media (max-width: 899px) {
+  .equipe__historia { flex: 0 0 78vw; aspect-ratio: 4 / 5.8; padding: 22px; }
+  .equipe__marca { font-size: 44px; }
+  .equipe__texto { font-size: 16px; }
+}
