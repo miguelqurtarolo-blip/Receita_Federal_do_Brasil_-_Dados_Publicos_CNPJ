@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Três Flores · Cafés Especiais</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Café especial cultivado em Dois Córregos, SP. Da nossa fazenda para a sua xícara: em grãos, torrado e moído, drip coffee e cápsulas.">
+  <meta name="theme-color" content="#120708">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <!-- a foto do hero: deitada no desktop, recortada em pé no celular (o mesmo quadro 0 do filme de cada um) -->
+  <link rel="preload" as="image" href="/img/galeria.webp" fetchpriority="high" media="(min-aspect-ratio: 401/500)">
+  <link rel="preload" as="image" href="/img/galeria-retrato.webp" fetchpriority="high" media="(max-aspect-ratio: 4/5)">
+  <link rel="stylesheet" href="/src/styles/site.css">
+  <link rel="preload" href="/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="nav">
+    <nav class="indice" aria-label="Seções">
+      <a class="indice__item is-atual" href="#topo"><span>Início</span><i>I</i></a>
+      <a class="indice__item" href="#fazenda"><span>A fazenda</span><i>II</i></a>
+      <a class="indice__item" href="#colheita"><span>Colheita</span><i>III</i></a>
+      <a class="indice__item" href="#torra"><span>Torra</span><i>IV</i></a>
+      <a class="indice__item" href="#cafes"><span>Cafés</span><i>V</i></a>
+      <a class="indice__item" href="#cafeteria"><span>Cafeteria</span><i>VI</i></a>
+      <a class="indice__item" href="#pedido"><span>Pedido</span><i>VII</i></a>
+    </nav>
+
+    <a class="marca" href="#topo" aria-label="Três Flores Cafés Especiais, voltar ao início">
+      <svg class="marca__icone" viewBox="0 0 24 24" aria-hidden="true">
+        <g class="marca__flor"><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4"/><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4" transform="rotate(72 12 12)"/><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4" transform="rotate(144 12 12)"/><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4" transform="rotate(216 12 12)"/><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4" transform="rotate(288 12 12)"/></g>
+        <circle class="marca__miolo" cx="12" cy="12" r="1.7"/>
+      </svg>
+      <span class="marca__nome">Três Flores</span>
+    </a>
+
+    <div class="acoes">
+      <a class="acoes__loja" href="#loja" aria-haspopup="dialog">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 5.2h9.6l-.7 8.3H3.9zM5.7 5.2V4a2.3 2.3 0 0 1 4.6 0v1.2" /></svg>
+        Cafés
+      </a>
+      <a class="pilula pilula--linha" href="#cafeteria">Cafeteria</a>
+      <a class="pilula pilula--cheia" href="https://wa.me/5514991257193?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20do%20caf%C3%A9." target="_blank" rel="noopener" data-acao="whatsapp">Pedir pelo WhatsApp</a>
+      <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="nav__menu-rotulo">Menu</span>
+        <span class="nav__menu-icone" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Seções" hidden data-lenis-prevent>
+    <div class="menu__corpo">
+      <ol class="menu__lista">
+        <li><a class="menu__item is-atual" href="#topo"><span>Início</span><i>I</i></a></li>
+        <li><a class="menu__item" href="#fazenda"><span>A fazenda</span><i>II</i></a></li>
+        <li><a class="menu__item" href="#colheita"><span>Colheita</span><i>III</i></a></li>
+        <li><a class="menu__item" href="#torra"><span>Torra</span><i>IV</i></a></li>
+        <li><a class="menu__item" href="#cafes"><span>Cafés</span><i>V</i></a></li>
+        <li><a class="menu__item" href="#cafeteria"><span>Cafeteria</span><i>VI</i></a></li>
+        <li><a class="menu__item" href="#pedido"><span>Pedido</span><i>VII</i></a></li>
+      </ol>
+      <div class="menu__acoes">
+        <a class="pilula pilula--linha" href="#cafeteria">Cafeteria</a>
+        <a class="pilula pilula--cheia" href="https://wa.me/5514991257193?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20do%20caf%C3%A9." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+      </div>
+      <a class="menu__contato" href="https://www.instagram.com/cafe.tresflores/" target="_blank" rel="noopener">@cafe.tresflores</a>
+    </div>
+  </nav>
+
+  <main id="conteudo" tabindex="-1">
+    <!-- o filme: as cenas reais do Reel da fazenda (lavoura, colheita, grãos, torra, xícara, pôr do sol), presas à rolagem -->
+    <div class="trilha" data-trilha="0">
+      <div class="tela">
+        <div class="palco">
+          <picture>
+            <source media="(max-aspect-ratio: 4/5)" srcset="/img/galeria-retrato.webp" width="608" height="1080">
+            <img class="palco__foto" src="/img/galeria.webp" width="1916" height="1080" fetchpriority="high"
+              alt="A lavoura de café vista do alto, em fileiras que descem a encosta.">
+          </picture>
+          <canvas class="palco__filme" aria-hidden="true"></canvas>
+        </div>
+        <div class="sombra" aria-hidden="true"></div>
+
+        <div class="textos">
+        <section class="hero" id="topo" aria-label="Três Flores, cafés especiais">
+          <p class="hero__texto">Café especial cultivado em Dois Córregos, SP, <em class="junto">por uma família</em>.</p>
+          <h1 class="hero__titulo"><span class="linha">Sabor, tradição</span> <span class="linha">e <em>família</em></span></h1>
+        </section>
+
+        <section class="cena" id="fazenda" data-cap="2" data-de="0.12" data-ate="0.9" data-veu="pe" aria-labelledby="fazenda-titulo">
+          <h2 class="cena__frase" id="fazenda-titulo">Da nossa <em>fazenda</em>.</h2>
+          <p class="cena__apoio">Cultivado em Dois Córregos, no interior de São Paulo, e levado a gente de todo o Brasil.</p>
+        </section>
+
+        <section class="cena" id="colheita" data-cap="3" data-de="0.12" data-ate="0.9" data-veu="pe" aria-labelledby="colheita-titulo">
+          <h2 class="cena__frase" id="colheita-titulo">Começa <em>no pé</em>.</h2>
+          <p class="cena__apoio">Por trás de cada grão, o trabalho e a dedicação de quem cuida da lavoura.</p>
+        </section>
+
+        <section class="cena" id="graos" data-cap="4" data-de="0.12" data-ate="0.9" data-veu="pe" aria-labelledby="graos-titulo">
+          <h2 class="cena__frase" id="graos-titulo">Grão <em>por grão</em>.</h2>
+          <p class="cena__apoio">Da lavoura até a sua xícara, cada etapa com o cuidado de quem planta.</p>
+        </section>
+
+        <section class="cena" id="torra" data-cap="5" data-de="0.12" data-ate="0.9" data-veu="pe" aria-labelledby="torra-titulo">
+          <h2 class="cena__frase" id="torra-titulo">O aroma <em>começa aqui</em>.</h2>
+          <p class="cena__apoio">Em grãos ou torrado e moído, do jeito que você prepara em casa.</p>
+        </section>
+
+        <section class="cena cena--legenda" id="cafes" data-cap="6" data-de="0.2" data-ate="0.95" data-pouso="0.6" data-veu="pe" aria-labelledby="cafes-titulo">
+          <h2 class="cena__frase" id="cafes-titulo">Quatro jeitos de <em>levar para casa</em>.</h2>
+          <div class="cena__apoio">
+            <p>Em grãos, torrado e moído, drip coffee e cápsulas compatíveis com Dolce Gusto.</p>
+            <a class="pilula pilula--cheia" href="#loja" aria-haspopup="dialog">Ver os cafés</a>
+          </div>
+        </section>
+
+        <section class="cena" id="cafeteria" data-cap="7" data-de="0.15" data-ate="0.95" data-veu="pe" aria-labelledby="cafeteria-titulo">
+          <h2 class="cena__frase" id="cafeteria-titulo">Também <em>na xícara</em>.</h2>
+          <div class="cena__apoio">
+            <p>Na Coffee By May, a nossa cafeteria, o café da fazenda chega servido. Endereço e horário: [preencher].</p>
+            <a class="pilula pilula--linha" href="https://www.instagram.com/coffee.bymay/" target="_blank" rel="noopener" data-acao="cafeteria">Conhecer a cafeteria</a>
+          </div>
+        </section>
+
+        <section class="cena cena--clube" id="pedido" data-cap="8" data-de="0.25" data-ate="fim" data-pouso="1" aria-labelledby="pedido-titulo">
+          <p class="clube__texto">Da nossa fazenda para a sua xícara. Peça em grãos, moído, drip ou cápsulas.</p>
+          <h2 class="clube__titulo" id="pedido-titulo">Para a sua <em>xícara</em></h2>
+          <a class="pilula pilula--cheia clube__botao" href="https://wa.me/5514991257193?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20do%20caf%C3%A9." target="_blank" rel="noopener" data-acao="whatsapp">Pedir pelo WhatsApp</a>
+        </section>
+        </div>
+      </div>
+    </div>
+
+    <footer class="rodape">
+      <a class="rodape__marca" href="#topo" aria-label="Três Flores Cafés Especiais, voltar ao início">
+        <svg class="marca__icone" viewBox="0 0 24 24" aria-hidden="true">
+        <g class="marca__flor"><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4"/><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4" transform="rotate(72 12 12)"/><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4" transform="rotate(144 12 12)"/><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4" transform="rotate(216 12 12)"/><ellipse cx="12" cy="6.2" rx="2.5" ry="4.4" transform="rotate(288 12 12)"/></g>
+        <circle class="marca__miolo" cx="12" cy="12" r="1.7"/>
+      </svg>
+        <span>Três Flores</span>
+      </a>
+      <p class="rodape__frase">Café especial cultivado em Dois Córregos, SP. Da nossa fazenda para a sua xícara.</p>
+      <nav class="rodape__links" aria-label="Rodapé">
+        <a href="#loja" aria-haspopup="dialog">Cafés</a>
+        <a href="#cafeteria">Cafeteria</a>
+        <a href="https://www.instagram.com/cafe.tresflores/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/5514991257193?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20do%20caf%C3%A9." target="_blank" rel="noopener">WhatsApp (14) 99125-7193</a>
+      </nav>
+      <p class="rodape__aviso">Prévia de site feita pela Oficina em Conexão. Imagens e textos tirados do Instagram da marca.</p>
+      <p class="rodape__direitos">© 2026 Três Flores Cafés Especiais</p>
+    </footer>
+  </main>
+
+  <div class="loja" id="loja" role="dialog" aria-modal="true" aria-labelledby="loja-titulo" hidden data-lenis-prevent>
+    <div class="loja__fundo" data-fecha></div>
+    <button class="loja__fechar" type="button" data-fecha aria-label="Fechar os cafés">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+    </button>
+    <div class="loja__corpo">
+      <header class="loja__topo">
+        <p class="loja__rotulo"><b>●</b> Cafés Três Flores</p>
+        <h2 class="loja__titulo" id="loja-titulo">Quatro jeitos de <em>levar para casa</em>.</h2>
+        <p class="loja__apoio">O pedido é feito pelo WhatsApp. Preços e entrega: [preencher].</p>
+      </header>
+      <ul class="loja__grade">
+        <li class="garrafa">
+          <img class="garrafa__foto" src="/img/loja-cafe/graos.webp" width="640" height="960" loading="lazy" decoding="async" alt="Mãos em concha seguram grãos de café torrados.">
+          <div class="garrafa__linha"><h3 class="garrafa__nome">Em grãos</h3><p class="garrafa__preco">R$ [preencher]</p></div>
+          <p class="garrafa__uva">Grãos inteiros</p>
+          <p class="garrafa__texto">Para moer na hora, do jeito que você prepara.</p>
+          <a class="pilula pilula--cheia garrafa__comprar" href="https://wa.me/5514991257193?text=Ol%C3%A1!%20Quero%20pedir%20o%20caf%C3%A9%20Em%20gr%C3%A3os." target="_blank" rel="noopener" data-acao="comprar">Pedir</a>
+        </li>
+        <li class="garrafa">
+          <img class="garrafa__foto" src="/img/loja-cafe/moido.webp" width="640" height="960" loading="lazy" decoding="async" alt="Pacote vermelho do café ao lado de uma garrafa térmica servindo uma xícara.">
+          <div class="garrafa__linha"><h3 class="garrafa__nome">Torrado e moído</h3><p class="garrafa__preco">R$ [preencher]</p></div>
+          <p class="garrafa__uva">Pacote</p>
+          <p class="garrafa__texto">Pronto para o coador ou a cafeteira de casa.</p>
+          <a class="pilula pilula--cheia garrafa__comprar" href="https://wa.me/5514991257193?text=Ol%C3%A1!%20Quero%20pedir%20o%20caf%C3%A9%20Torrado%20e%20mo%C3%ADdo." target="_blank" rel="noopener" data-acao="comprar">Pedir</a>
+        </li>
+        <li class="garrafa">
+          <img class="garrafa__foto" src="/img/loja-cafe/drip.webp" width="640" height="960" loading="lazy" decoding="async" alt="Sachê de drip coffee preso na borda de uma xícara de vidro, com água quente caindo.">
+          <div class="garrafa__linha"><h3 class="garrafa__nome">Drip coffee</h3><p class="garrafa__preco">R$ [preencher]</p></div>
+          <p class="garrafa__uva">Sachê individual</p>
+          <p class="garrafa__texto">O café coado na própria xícara, para levar a qualquer lugar.</p>
+          <a class="pilula pilula--cheia garrafa__comprar" href="https://wa.me/5514991257193?text=Ol%C3%A1!%20Quero%20pedir%20o%20caf%C3%A9%20Drip%20coffee." target="_blank" rel="noopener" data-acao="comprar">Pedir</a>
+        </li>
+        <li class="garrafa">
+          <img class="garrafa__foto" src="/img/loja-cafe/capsulas.webp" width="640" height="960" loading="lazy" decoding="async" alt="Caixas de cápsulas de cappuccino e chocolate quente, com duas cápsulas na frente.">
+          <div class="garrafa__linha"><h3 class="garrafa__nome">Cápsulas</h3><p class="garrafa__preco">R$ [preencher]</p></div>
+          <p class="garrafa__uva">Compatíveis com Dolce Gusto</p>
+          <p class="garrafa__texto">Cappuccino e chocolate quente, prontos em cápsula.</p>
+          <a class="pilula pilula--cheia garrafa__comprar" href="https://wa.me/5514991257193?text=Ol%C3%A1!%20Quero%20pedir%20o%20caf%C3%A9%20C%C3%A1psulas." target="_blank" rel="noopener" data-acao="comprar">Pedir</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="veu" aria-hidden="true"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
