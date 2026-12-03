@@ -8,8 +8,8 @@
 // O toque sem arrasto (um clique) e o de dois dedos (pinça) passam direto, sem preventDefault: cancelar o touchend
 // mataria o clique de todo botão, e a pinça é do navegador.
 
-const AVANCO = 0.3; // telas de folga entre o alvo e a página (o Lenis amortece a 6/s: ~1,8 tela/s no máximo)
-const INERCIA = 2.4; // telas, no máximo, que a página anda sozinha depois de o dedo soltar
+const AVANCO = 0.9; // telas de folga entre o alvo e a página (~5 telas/s no máximo: freia o exagero sem prender o gesto)
+const INERCIA = 3.5; // telas, no máximo, que a página anda sozinha depois de o dedo soltar
 const GANHO = 2; // a inércia do toque rende o dobro da do Lenis (|v|^1,7)
 
 export function criarGuia({ lenis }) {

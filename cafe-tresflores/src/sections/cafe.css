@@ -25,7 +25,6 @@
 .hero__logo {
   position: absolute; left: 50%; top: calc(150 * var(--u)); translate: -50% 0;
   width: calc(470 * var(--u)); height: auto;
-  filter: drop-shadow(0 2px 18px rgb(0 0 0 / 0.55));
 }
 .hero__texto {
   left: 50%; translate: -50% 0; bottom: auto; top: calc(300 * var(--u));
@@ -39,8 +38,7 @@
 .produto {
   display: flex; align-items: center; gap: calc(12 * var(--u));
   padding: calc(8 * var(--u)) calc(18 * var(--u)) calc(8 * var(--u)) calc(8 * var(--u));
-  border-radius: 999px; background: rgb(18 7 8 / 0.62); border: 1px solid rgb(241 223 191 / 0.22);
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-radius: 999px; background: rgb(18 7 8 / 0.8); border: 1px solid rgb(241 223 191 / 0.22);
   color: var(--branco); text-decoration: none;
   transition: background-color var(--rapido) var(--curva), border-color var(--rapido) var(--curva), scale var(--rapido) var(--curva);
 }

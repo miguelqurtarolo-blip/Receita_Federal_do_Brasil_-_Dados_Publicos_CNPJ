@@ -36,15 +36,15 @@ const PARADA = [0.8];
 const FUSAO = 0.15; // telas de fusão numa emenda
 const SALTO = 1.5; // link para mais longe que isso (em telas) corta pelo véu
 const HERO_SAI = 0.03; // telas: os textos do hero saem com o primeiro gesto
-const VEL = 2.5; // toque: telas por segundo que o filme anda atrás da rolagem (até o dobro, quando atrasa)
-const CORTE = 6; // toque: telas de atraso a partir das quais o filme corta pelo véu até a rolagem
+const VEL = 5; // toque: telas por segundo que o filme anda atrás da rolagem (até o dobro, quando atrasa)
+const CORTE = 8; // toque: telas de atraso a partir das quais o filme corta pelo véu até a rolagem
 
 // a tela em pé usa os quadros recortados; a troca acontece ao virar o aparelho
 const RETRATO = matchMedia('(max-aspect-ratio: 4/5)');
 const TOQUE = matchMedia('(hover: none) and (pointer: coarse)').matches;
 const pasta = (c) => (RETRATO.matches ? `filme/retrato/${c.base}` : `filme/${c.base}`);
 // no celular, a janela de quadros decodificados é menor (memória do iPhone)
-const opcoes = () => (RETRATO.matches || TOQUE ? { janela: 10, sobra: 16 } : {});
+const opcoes = () => (RETRATO.matches || TOQUE ? { janela: 18, sobra: 28 } : { janela: 20, sobra: 32 });
 
 export function criarFilme({ lenis }) {
   const veu = document.querySelector('.veu');
@@ -106,7 +106,7 @@ export function criarFilme({ lenis }) {
       const { canvas } = t;
       const cw = canvas.clientWidth, ch = canvas.clientHeight;
       if (!cw || !ch) continue;
-      const largura = t.caps[0].cap.largura || (RETRATO.matches ? 608 : 1440);
+      const largura = t.caps[0].cap.largura || (RETRATO.matches ? 406 : 1280);
       const escala = Math.max(1, Math.min(devicePixelRatio || 1, 2, largura / cw));
       const w = Math.round(cw * escala), h = Math.round(ch * escala);
       if (w === canvas.width && h === canvas.height) continue;
@@ -172,15 +172,15 @@ export function criarFilme({ lenis }) {
     const partes = el.children;
     if (imediato || REDUZIDO) {
       gsap.set(el, { autoAlpha: sim ? 1 : 0 });
-      gsap.set(partes, { autoAlpha: sim ? 1 : 0, y: 0, filter: 'none' });
+      gsap.set(partes, { autoAlpha: sim ? 1 : 0, y: 0 });
       return;
     }
     if (sim) {
       gsap.set(el, { autoAlpha: 1 });
-      gsap.fromTo(partes, { autoAlpha: 0, y: 18, filter: 'blur(8px)' },
-        { autoAlpha: 1, y: 0, filter: 'blur(0px)', duration: 1, ease: 'uv-out', stagger: 0.09, overwrite: true });
+      gsap.fromTo(partes, { autoAlpha: 0, y: 18 },
+        { autoAlpha: 1, y: 0, duration: 0.8, ease: 'uv-out', stagger: 0.09, overwrite: true });
     } else {
-      gsap.to(partes, { autoAlpha: 0, y: -8, filter: 'blur(6px)', duration: 0.35, ease: 'uv-in', overwrite: true,
+      gsap.to(partes, { autoAlpha: 0, y: -8, duration: 0.3, ease: 'uv-in', overwrite: true,
         onComplete: () => gsap.set(el, { autoAlpha: 0 }) });
     }
   }

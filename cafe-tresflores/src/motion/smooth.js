@@ -7,7 +7,7 @@ import { REDUZIDO } from './ease.js';
 
 export function criarScroll() {
   if (REDUZIDO) return null;
-  const lenis = new Lenis({ lerp: 0.1, wheelMultiplier: 1, smoothWheel: true, syncTouch: true, syncTouchLerp: 0.075 });
+  const lenis = new Lenis({ lerp: 0.12, wheelMultiplier: 1, smoothWheel: true, syncTouch: true, syncTouchLerp: 0.12 });
   gsap.ticker.add((t) => lenis.raf(t * 1000));
   gsap.ticker.lagSmoothing(0);
   return lenis;

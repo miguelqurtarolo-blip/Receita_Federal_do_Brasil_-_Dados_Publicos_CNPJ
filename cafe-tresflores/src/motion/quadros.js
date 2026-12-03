@@ -6,7 +6,7 @@
 // 16, 8, 4, 2, 1): quem rola antes de terminar vê o quadro pronto mais próximo, e a página nunca trava.
 // Antes do primeiro gesto da pessoa, só desce o começo de cada capítulo e a passada grossa (liberaQuadros solta o
 // resto): a página abre leve no 4G e quem sai sem rolar não baixa o filme.
-const DECODES = 4; // decodificações ao mesmo tempo (fora da thread principal)
+const DECODES = 6; // decodificações ao mesmo tempo (fora da thread principal)
 const PRIMEIROS = 16; // quadros do começo que descem antes do primeiro gesto, além de um a cada 8
 
 let livre = false;
