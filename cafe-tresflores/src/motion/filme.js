@@ -21,18 +21,18 @@ import { clamp, REDUZIDO } from './ease.js';
 // 24 fps dele numa rolagem normal. Mais telas por clipe deixam a troca de quadros espaçada e o filme parece travar.
 const CAPITULOS = [
   // Três Flores: oito trechos do Reel da fazenda, todos em corte seco (sem emenda)
-  { trilha: 0, base: 'c1', telas: 3.0 }, // a lavoura vista do alto (o hero é o quadro 0)
-  { trilha: 0, base: 'c2', telas: 2.5 }, // a fazenda: as fileiras ao sol, a colheitadeira ao fundo
-  { trilha: 0, base: 'c3', telas: 2.5 }, // colheita: a mão no galho carregado
-  { trilha: 0, base: 'c4', telas: 2.4 }, // grãos: da saca para a tigela
-  { trilha: 0, base: 'c5', telas: 2.5 }, // torra: o tambor girando
-  { trilha: 0, base: 'c6', telas: 3.2 }, // cafés: grãos caindo no escuro, com o botão da vitrine
-  { trilha: 0, base: 'c7', telas: 2.8 }, // cafeteria: porta-filtro e espresso
-  { trilha: 0, base: 'c8', telas: 2.8 }, // pedido: o pôr do sol sobre a lavoura
+  { trilha: 0, base: 'c1', telas: 2.0 }, // a lavoura vista do alto (o hero é o quadro 0)
+  { trilha: 0, base: 'c2', telas: 1.7 }, // a fazenda: as fileiras ao sol, a colheitadeira ao fundo
+  { trilha: 0, base: 'c3', telas: 1.7 }, // colheita: a mão no galho carregado
+  { trilha: 0, base: 'c4', telas: 1.7 }, // grãos: da saca para a tigela
+  { trilha: 0, base: 'c5', telas: 1.7 }, // torra: o tambor girando
+  { trilha: 0, base: 'c6', telas: 1.9 }, // cafés: grãos caindo no escuro, com o botão da vitrine
+  { trilha: 0, base: 'c7', telas: 1.9 }, // cafeteria: porta-filtro e espresso
+  { trilha: 0, base: 'c8', telas: 1.9 }, // pedido: o pôr do sol sobre a lavoura
 ];
 // telas paradas no último quadro de cada trilho antes do que vem depois (a galeria do fim, antes do rodapé). O motor
 // aceita mais de um trilho, com seções de página entre eles; a Uvra usa um só, para o filme correr sem interrupção.
-const PARADA = [1.2];
+const PARADA = [0.8];
 const FUSAO = 0.15; // telas de fusão numa emenda
 const SALTO = 1.5; // link para mais longe que isso (em telas) corta pelo véu
 const HERO_SAI = 0.03; // telas: os textos do hero saem com o primeiro gesto
@@ -48,7 +48,7 @@ const opcoes = () => (RETRATO.matches || TOQUE ? { janela: 10, sobra: 16 } : {})
 
 export function criarFilme({ lenis }) {
   const veu = document.querySelector('.veu');
-  const heroPartes = [...document.querySelectorAll('.legenda--hero, .hero__texto, .hero__titulo')];
+  const heroPartes = [...document.querySelectorAll('.hero__logo, .hero__texto, .hero__produtos, .hero__titulo')];
 
   // ---- trilhos: cada um com a sua tela, o seu canvas e os seus capítulos (ini/fim em telas, dentro do trilho)
   const trilhos = [...document.querySelectorAll('.trilha')].map((el, k) => {
@@ -165,7 +165,7 @@ export function criarFilme({ lenis }) {
   function hero(sim, imediato) {
     if (imediato || REDUZIDO) { gsap.set(heroPartes, { autoAlpha: sim ? 1 : 0, y: 0 }); return; }
     if (sim) gsap.to(heroPartes, { autoAlpha: 1, y: 0, duration: 0.9, ease: 'uv-out', stagger: 0.05, overwrite: true });
-    else gsap.to(heroPartes, { autoAlpha: 0, y: (k) => (k === 2 ? 28 : -10), duration: 0.4, ease: 'uv-in', stagger: 0.03, overwrite: true });
+    else gsap.to(heroPartes, { autoAlpha: 0, y: (k) => (k === 3 ? 28 : -10), duration: 0.4, ease: 'uv-in', stagger: 0.03, overwrite: true });
   }
 
   function cena(el, sim, imediato) {
