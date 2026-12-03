@@ -29,7 +29,7 @@
   opacity: 0;
   transition: opacity 0.5s var(--out);
 }
-.topo.is-solto .topo__barra { max-width: 760px; margin-top: 14px; }
+.topo.is-solto .topo__barra { max-width: 820px; margin-top: 14px; }
 .topo.is-solto .topo__barra::before { opacity: 1; }
 .topo.is-fora .topo__barra { transform: translateY(calc(-100% - 40px)); }
 
@@ -90,3 +90,5 @@
   .topo.is-solto .topo__barra { max-width: none; margin-top: 10px; padding: 0 4px 0 8px; margin-left: 10px; margin-right: 10px; }
   .topo__marca { font-size: 28px; margin-right: auto; }
 }
+.topo__link { white-space: nowrap; }
+@media (max-width: 1100px) { .topo__link { padding: 9px 11px; font-size: 14px; } }
