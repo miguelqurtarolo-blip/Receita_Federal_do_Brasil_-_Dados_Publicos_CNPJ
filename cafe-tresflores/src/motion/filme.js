@@ -11,7 +11,7 @@
 // de rolagem, teclado), para nunca pular partes do filme no dedo.
 // Celular em pé: os mesmos capítulos recortados no meio em 9:16 (public/filme/retrato, 608 × 1080).
 import gsap from 'gsap';
-import { capitulo, liberaQuadros } from './quadros.js';
+import { capitulo, liberaQuadros, focaFilme } from './quadros.js';
 import { clamp, REDUZIDO } from './ease.js';
 
 // cada capítulo é um clipe; telas = quanto de rolagem ele ocupa (a curva de movimento deixa o ritmo constante).
@@ -38,6 +38,8 @@ const SALTO = 1.5; // link para mais longe que isso (em telas) corta pelo véu
 const HERO_SAI = 0.03; // telas: os textos do hero saem com o primeiro gesto
 const VEL = 5; // toque: telas por segundo que o filme anda atrás da rolagem (até o dobro, quando atrasa)
 const CORTE = 8; // toque: telas de atraso a partir das quais o filme corta pelo véu até a rolagem
+// ?medir na URL: registra, a cada quadro, o quadro pedido e o desenhado (para a auditoria de travamentos)
+const MEDIR = /[?&]medir\b/.test(location.search) ? (window.__filme = []) : null;
 
 // a tela em pé usa os quadros recortados; a troca acontece ao virar o aparelho
 const RETRATO = matchMedia('(max-aspect-ratio: 4/5)');
@@ -62,7 +64,7 @@ export function criarFilme({ lenis }) {
   });
   const caps = CAPITULOS.map((c, n) => {
     const t = trilhos[c.trilha];
-    const o = { ...c, n, t, ini: t.total, fim: t.total + c.telas, cap: capitulo(pasta(c), opcoes()) };
+    const o = { ...c, n, t, ini: t.total, fim: t.total + c.telas, cap: capitulo(pasta(c), { ...opcoes(), ini: t.total, telas: c.telas }) };
     t.total += c.telas;
     t.caps.push(o);
     return o;
@@ -106,12 +108,16 @@ export function criarFilme({ lenis }) {
       const { canvas } = t;
       const cw = canvas.clientWidth, ch = canvas.clientHeight;
       if (!cw || !ch) continue;
+      // o canvas nunca passa do tamanho do próprio quadro: ampliar dentro dele (testado na v5 com 2x no celular) dobrava
+      // o custo de cada desenho e derrubava o celular para ~35 quadros/s, sem ganhar detalhe (o Reel é 720p)
       const largura = t.caps[0].cap.largura || (RETRATO.matches ? 406 : 1280);
       const escala = Math.max(1, Math.min(devicePixelRatio || 1, 2, largura / cw));
       const w = Math.round(cw * escala), h = Math.round(ch * escala);
       if (w === canvas.width && h === canvas.height) continue;
       canvas.width = w;
       canvas.height = h;
+      t.ctx.imageSmoothingEnabled = true;
+      t.ctx.imageSmoothingQuality = 'high'; // mudar o tamanho do canvas zera o contexto
       t.chave = '';
     }
   }
@@ -260,6 +266,7 @@ export function criarFilme({ lenis }) {
   // fusão); parado, assenta no quadro inteiro mais perto em ~0,1 s, para nunca ficar uma imagem dupla na tela.
   function tiqueTrilho(t, dt) {
     avanca(t, dt);
+    if (t.k === 0) focaFilme(t.y);
     const yr = local(t);
     const yb = t.y;
     for (const c of t.caps) {
@@ -286,6 +293,7 @@ export function criarFilme({ lenis }) {
     const prox = t.caps[t.caps.indexOf(c) + 1];
     const fus = prox?.emenda ? clamp((y - (c.fim - FUSAO)) / FUSAO) : 0;
     desenha(t, c, f, prox, fus);
+    if (MEDIR && t.k === 0) MEDIR.push([performance.now(), c.n, Math.round(f), t.chave, local(t) - t.y]);
     if (t.k === 0) t.canvas.classList.toggle('is-topo', c.n === 0 && f < 0.002);
   }
 
@@ -326,7 +334,7 @@ export function criarFilme({ lenis }) {
   // ---- o conjunto de quadros segue a orientação da tela: virar o aparelho troca os capítulos (os do outro conjunto
   // saem da memória) e a foto do hero troca sozinha (<picture>)
   RETRATO.addEventListener('change', () => {
-    for (const c of caps) { c.cap.descarta(); c.cap = capitulo(pasta(c), opcoes()); }
+    for (const c of caps) { c.cap.descarta(); c.cap = capitulo(pasta(c), { ...opcoes(), ini: c.ini, telas: c.telas }); c.cap.carrega(); }
     for (const t of trilhos) { t.chave = ''; t.mostrado = { c: null, f: 0 }; t.canvas.classList.remove('is-pronto'); }
     mede();
   });
@@ -357,6 +365,8 @@ export function criarFilme({ lenis }) {
     else addEventListener('load', () => requestAnimationFrame(salta), { once: true });
   }
   marcos(true);
+  // v5: todos os capítulos entram na fila desde já (só o manifest e o 1º quadro de cada; a fila cuida do resto)
   caps[0].cap.carrega().then(mede);
+  for (const c of caps.slice(1)) c.cap.carrega();
   gsap.ticker.add(tique);
 }
