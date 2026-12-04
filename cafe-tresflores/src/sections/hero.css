@@ -6,7 +6,7 @@
 /* os textos, na altura pequena (100svh): com a barra do Safari aberta, o pé deles continua acima dela */
 .textos { position: absolute; inset: 0 0 auto; height: 100svh; pointer-events: none; }
 
-/* palco: a foto da galeria cobre a tela; o canvas do filme fica por cima dela, na mesma caixa (o quadro 0 do filme
+/* palco: a foto da galeria cobre a tela; os vídeos do filme ficam por cima dela, na mesma caixa (o quadro 0 do filme
    é a própria foto), e a legenda anda presa ao quadro (unidade da foto, --pu) */
 .palco {
   position: absolute; left: 50%; top: 50%;
@@ -15,10 +15,12 @@
 }
 .palco picture { position: absolute; inset: 0; }
 .palco__foto { width: 100%; height: 100%; object-fit: cover; }
-.palco__filme { position: absolute; inset: 0; width: 100%; height: 100%; visibility: hidden; }
-.palco__filme.is-pronto { visibility: visible; }
-/* parado no topo, no 1º quadro, quem aparece é a foto do hero em resolução cheia (o mesmo quadro, mais nítido) */
-.palco__filme.is-pronto.is-topo { visibility: hidden; }
+.palco__video {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+  opacity: 0; transition: opacity 0.6s var(--curva); pointer-events: none;
+}
+/* o capítulo da rolagem aparece por cima do anterior numa fusão (filme.js) */
+.palco__video.is-on { opacity: 1; z-index: 1; }
 
 /* hero: os textos por cima do palco */
 .hero { position: absolute; inset: 0; pointer-events: none; }

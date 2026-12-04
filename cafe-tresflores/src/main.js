@@ -2,7 +2,6 @@
 // aparecia crua por um instante ao recarregar.
 import './motion/rolando.js';
 import { criarScroll } from './motion/smooth.js';
-import { criarGuia } from './motion/guia.js';
 import { scrollbar } from './motion/scrollbar.js';
 import { criarFilme } from './motion/filme.js';
 import { criarLoja } from './motion/loja.js';
@@ -14,7 +13,6 @@ document.documentElement.classList.add('js');
 history.scrollRestoration = 'manual';
 
 const lenis = criarScroll();
-criarGuia({ lenis });
 scrollbar({ lenis });
 criarFilme({ lenis });
 criarLoja({ lenis });

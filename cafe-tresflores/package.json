@@ -7,7 +7,7 @@
     "dev": "vite --port 5360 --strictPort",
     "build": "vite build",
     "preview": "vite preview --port 5360 --strictPort",
-    "quadros": "node scripts/quadros.mjs"
+    "videos": "bash scripts/videos-reel.sh"
   },
   "dependencies": {
     "gsap": "3.15.0",
