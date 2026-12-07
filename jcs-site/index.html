@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>JCS Mecânica Automotiva · Americana SP</title>
+  <meta name="description" content="Oficina mecânica no Jardim Progresso, em Americana SP: diagnóstico computadorizado, motor, câmbio, freios, suspensão, elétrica, ar-condicionado e revisão. Fale pelo WhatsApp.">
+  <meta name="theme-color" content="#1748d0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="pular" href="#servicos">Pular para os serviços</a>
+
+  <header class="nav" data-tema="azul">
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Abrir o menu</span><i></i><i></i></button>
+    <a class="nav__logo larga" href="#inicio" aria-label="JCS, voltar ao início">JCS</a>
+    <a class="nav__cta" href="https://wa.me/5519997128802" target="_blank" rel="noopener">WhatsApp</a>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Menu" hidden>
+    <ul class="menu__lista">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#trabalhos">A oficina</a></li>
+      <li><a href="#estudio">Nossa história</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+      <li><a href="#chegar">Como chegar</a></li>
+    </ul>
+    <p class="menu__pe">Seg. a sex., 7h30 às 17h30 · (19) 3468-4066 · <a href="https://wa.me/5519997128802" target="_blank" rel="noopener">WhatsApp</a></p>
+  </nav>
+
+  <main>
+    <!-- Cena presa: hero → passagem → mapa de serviços. O carro é o mesmo do começo ao fim (canvas .palco). -->
+    <section class="cena" id="inicio" data-cena aria-label="Início">
+      <div class="cena__fixa">
+        <div class="abertura" aria-hidden="true"><div class="abertura__faixa"></div></div>
+
+        <div class="hero">
+          <p class="hero__marca larga" aria-hidden="true"><span>J</span><span>C</span><span>S</span></p>
+          <div class="hero__vaga" aria-hidden="true"></div>
+          <div class="hero__cupula" aria-hidden="true"></div>
+          <div class="hero__texto">
+            <h1 class="hero__titulo larga">Mecânica de alto padrão<br>em Americana.</h1>
+            <a class="botao botao--claro" href="https://wa.me/5519997128802" target="_blank" rel="noopener"><span>Chamar no WhatsApp</span><i class="botao__seta" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="mapa fundo-claro" id="servicos">
+          <div class="mapa__papel" aria-hidden="true"></div>
+          <div class="mapa__vaga" aria-hidden="true"></div>
+          <h2 class="mapa__titulo larga">Do motor<br>ao airbag.</h2>
+          <ol class="mapa__lista" aria-label="Serviços">
+            <li class="servico" data-zona="lavagem" data-ancora="0.30,0.42" data-lado="d">
+              <h3 class="servico__nome larga">Diagnóstico computadorizado</h3>
+              <p>Scanner e testes para achar a causa real da falha, não só o sintoma.</p>
+              <span class="servico__preco">Nacionais e importados</span>
+            </li>
+            <li class="servico" data-zona="ppf" data-ancora="-0.44,0.22" data-lado="e">
+              <h3 class="servico__nome larga">Motor, câmbio e embreagem</h3>
+              <p>Revisão completa de motor, câmbio, transmissão, embreagem e escapamento.</p>
+              <span class="servico__preco">Gasolina, etanol e diesel leve</span>
+            </li>
+            <li class="servico" data-zona="rodas" data-ancora="0.30,-0.44" data-lado="d">
+              <h3 class="servico__nome larga">Freios e suspensão</h3>
+              <p>Freios com ABS, suspensão, direção, pneus e alinhamento.</p>
+              <span class="servico__preco">Pneus e alinhamento</span>
+            </li>
+            <li class="servico" data-zona="eletrica" data-ancora="-0.44,-0.33" data-lado="e">
+              <h3 class="servico__nome larga">Elétrica e eletrônica</h3>
+              <p>Bateria, sistema elétrico e diagnóstico de falhas eletrônicas.</p>
+              <span class="servico__preco">Bateria e iluminação</span>
+            </li>
+            <li class="servico" data-zona="interior" data-ancora="-0.02,0.20" data-lado="d">
+              <h3 class="servico__nome larga">Ar-condicionado e airbag</h3>
+              <p>Ar-condicionado, airbag e os sistemas de dentro do carro.</p>
+              <span class="servico__preco">Conforto e segurança</span>
+            </li>
+            <li class="servico" data-zona="motor" data-ancora="-0.30,-0.05" data-lado="e">
+              <h3 class="servico__nome larga">Revisão, óleo e filtros</h3>
+              <p>Troca de óleo e filtros no intervalo certo para o uso do seu carro, não só pelo calendário.</p>
+              <span class="servico__preco">Manutenção preventiva</span>
+            </li>
+          </ol>
+          <svg class="mapa__fio" aria-hidden="true"><path pathLength="1000"/><circle r="4"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao trabalhos" id="trabalhos" data-cena aria-labelledby="trabalhos-titulo">
+      <div class="trabalhos__fixa">
+        <p class="trabalhos__palavra larga" aria-hidden="true">Oficina</p>
+        <h2 class="trabalhos__titulo larga" id="trabalhos-titulo">O dia a dia<br>da JCS.</h2>
+        <ul class="trabalhos__trilho">
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/01"></div><figcaption><b>Volvo S60 T6</b><span>Suspensão</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/02"></div><figcaption><b>Discovery Sport</b><span>Diagnóstico</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/03"></div><figcaption><b>Braço de suspensão</b><span>Peça conferida antes de montar</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/04"></div><figcaption><b>Diego</b><span>À frente da JCS</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/05"></div><figcaption><b>Discovery Sport</b><span>Motor</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/06"></div><figcaption><b>A oficina</b><span>Jardim Progresso, Americana</span></figcaption></figure></li>
+        </ul>
+        <a class="botao botao--escuro trabalhos__mais" href="https://www.instagram.com/jcs_mecanica/" target="_blank" rel="noopener"><span>Ver mais no Instagram</span><i class="botao__seta" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="secao estudio" id="estudio" aria-labelledby="estudio-titulo">
+      <div class="estudio__foto" data-foto="estudio/01" role="img" aria-label="José Carlos e o filho Diego se abraçando na oficina"></div>
+      <div class="estudio__legenda">
+        <p class="estudio__rotulo">Nossa história</p>
+        <h2 class="estudio__titulo larga" id="estudio-titulo">Do pai<br>para o filho.</h2>
+        <p class="estudio__texto">JCS são as iniciais de José Carlos Schiavon, que montou a oficina em Americana. Hoje quem está à frente é o Diego, filho dele, que cresceu dentro da oficina. São mais de 37 anos de experiência em mecânica.</p>
+        <p class="estudio__texto estudio__valores">Transparência · Tecnologia · Atendimento de verdade</p>
+      </div>
+    </section>
+
+    <section class="secao parede" id="avaliacoes" aria-labelledby="parede-titulo">
+      <div class="parede__topo">
+        <h2 class="parede__titulo larga" id="parede-titulo">O que dizem<br>no Google.</h2>
+        <p class="parede__nota">4,7 no Google · 110 avaliações</p>
+      </div>
+      <ul class="parede__mural parede__mural--tres">
+        <li class="polaroide" style="--x: 3%; --y: 6%; --r: -5deg"><div class="polaroide__foto" data-foto="parede/01"></div><p>“Oficina de extrema confiança e qualidade no serviço prestado!”</p><b>Cliente no Google</b></li>
+        <li class="polaroide" style="--x: 37%; --y: 0%; --r: 4deg"><div class="polaroide__foto" data-foto="parede/02"></div><p>“Excelente oficina, grande Diego e equipe.”</p><b>Cliente no Google</b></li>
+        <li class="polaroide" style="--x: 71%; --y: 8%; --r: -3deg"><div class="polaroide__foto" data-foto="parede/03"></div><p>“A melhor oficina da região de Americana, os melhores profissionais, preço justo.”</p><b>Cliente no Google</b></li>
+      </ul>
+      <p class="parede__dica" aria-hidden="true">Arraste as fotos</p>
+    </section>
+
+    <section class="secao duvidas fundo-claro" id="duvidas" aria-labelledby="duvidas-titulo">
+      <h2 class="duvidas__titulo larga" id="duvidas-titulo">Dúvidas</h2>
+      <div class="duvidas__lista">
+        <details class="duvida"><summary><span>Vocês atendem carros importados?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>Sim. A JCS trabalha com veículos nacionais e importados.</p></div></details>
+        <details class="duvida"><summary><span>Fazem diagnóstico de falha eletrônica?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>Sim, com diagnóstico computadorizado. Primeiro a gente encontra a causa da falha, depois passa o orçamento.</p></div></details>
+        <details class="duvida"><summary><span>Atendem motor a diesel?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>Atendemos motores a gasolina, etanol e diesel leve.</p></div></details>
+        <details class="duvida"><summary><span>Qual o horário de atendimento?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>Segunda a sexta, das 7h30 às 17h30. Sábado: [preencher].</p></div></details>
+        <details class="duvida"><summary><span>Como faço um orçamento?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>Chame no WhatsApp (19) 99712-8802 com o modelo, o ano e o que o carro está apresentando, ou ligue para (19) 3468-4066.</p></div></details>
+        <details class="duvida"><summary><span>Quais as formas de pagamento?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>[preencher]</p></div></details>
+      </div>
+    </section>
+
+    <section class="secao chegar" id="chegar" aria-labelledby="chegar-titulo">
+      <div class="chegar__grade">
+        <h2 class="chegar__titulo larga" id="chegar-titulo">Como<br>chegar.</h2>
+        <div class="chegar__info">
+          <p class="chegar__rotulo">Endereço</p>
+          <p class="chegar__dado">Rua João Truzzi, 154<br>Jardim Progresso, Americana SP<br>CEP 13477-220</p>
+          <p class="chegar__rotulo">Horário</p>
+          <p class="chegar__dado">Segunda a sexta, 7h30 às 17h30</p>
+          <p class="chegar__rotulo">Telefone</p>
+          <p class="chegar__dado"><a href="tel:+551934684066">(19) 3468-4066</a></p>
+          <div class="chegar__acoes">
+            <a class="botao botao--claro" href="https://maps.app.goo.gl/HHjnD7zwhzQGqydJ7" target="_blank" rel="noopener"><span>Abrir no Google Maps</span><i class="botao__seta" aria-hidden="true"></i></a>
+            <a class="botao botao--escuro chegar__ligar" href="tel:+551934684066"><span>Ligar agora</span><i class="botao__seta" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fecho" id="agendar" data-fecho aria-labelledby="fecho-titulo">
+      <div class="fecho__card">
+        <h2 class="fecho__titulo larga" id="fecho-titulo"><span>Seu carro</span> <span>em mãos</span> <span>de confiança.</span></h2>
+        <div class="fecho__vaga" aria-hidden="true"></div>
+        <div class="fecho__acoes">
+          <a class="botao botao--claro" href="https://wa.me/5519997128802" target="_blank" rel="noopener"><span>Chamar no WhatsApp</span><i class="botao__seta" aria-hidden="true"></i></a>
+          <p>Ou ligue: <a href="tel:+551934684066">(19) 3468-4066</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="secao rodape">
+    <div class="rodape__grade">
+      <div class="rodape__marca">
+        <p class="larga">JCS</p>
+        <p>JCS Mecânica Automotiva. Mecânica de alto padrão em Americana, do pai para o filho.</p>
+      </div>
+      <div><h3>Serviços</h3><ul><li><a href="#servicos">Diagnóstico computadorizado</a></li><li><a href="#servicos">Motor, câmbio e embreagem</a></li><li><a href="#servicos">Freios e suspensão</a></li><li><a href="#servicos">Elétrica e eletrônica</a></li><li><a href="#servicos">Ar-condicionado e airbag</a></li><li><a href="#servicos">Revisão, óleo e filtros</a></li></ul></div>
+      <div><h3>Oficina</h3><p>Rua João Truzzi, 154<br>Jardim Progresso, Americana SP</p><p>Seg. a sex., 7h30 às 17h30</p></div>
+      <div><h3>Contato</h3><ul><li><a href="https://wa.me/5519997128802" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="tel:+551934684066">(19) 3468-4066</a></li><li><a href="https://www.instagram.com/jcs_mecanica/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/jcsmecanicaautomotiva/" target="_blank" rel="noopener">Facebook</a></li><li><a href="mailto:jcsautomecanica@gmail.com">jcsautomecanica@gmail.com</a></li></ul></div>
+    </div>
+    <div class="rodape__fim">
+      <p>© 2026 JCS Mecânica Automotiva · CNPJ [preencher]</p>
+      <p>Modelo 3D: <a href="https://sketchfab.com/3d-models/aston-martin-db11-0ce56f01b1ff40b3a4e36bc56873dbc7" target="_blank" rel="noopener">“Aston Martin db11”</a>, de <a href="https://sketchfab.com/BlackSnow02" target="_blank" rel="noopener">Black Snow</a>, licença <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY 4.0</a></p>
+    </div>
+    <p class="rodape__nome larga" aria-hidden="true">JCS</p>
+  </footer>
+
+  <canvas class="palco" aria-hidden="true"></canvas>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
