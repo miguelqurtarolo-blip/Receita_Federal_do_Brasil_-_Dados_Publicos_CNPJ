@@ -92,3 +92,11 @@ ol, ul { list-style: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; transition-delay: 0s !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* CT Amorim, sem a peça 3D: o anel vermelho do logo nos títulos e na capitular; as outras vagas somem */
+.sem-peca .vaga--o, .sem-peca .vaga--rodape, .sem-peca .vaga--capitular {
+  border-radius: 50%; box-shadow: inset 0 0 0 0.24em var(--acento);
+}
+.sem-peca .vaga--capitular { box-shadow: inset 0 0 0 calc(40 * var(--su)) var(--acento); transform: scale(0.82); }
+.sem-peca .vaga:not(.vaga--o):not(.vaga--rodape):not(.vaga--capitular) { display: none; }
+.sem-peca .historia__cabeca, .sem-peca .estrutura__cabeca, .sem-peca .planos__cabeca, .sem-peca .depoimentos__cabeca { padding-right: 0; }

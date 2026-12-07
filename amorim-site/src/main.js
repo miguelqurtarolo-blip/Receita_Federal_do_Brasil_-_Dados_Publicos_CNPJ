@@ -13,7 +13,6 @@ import { horarios } from './motion/horarios.js';
 import { duvidas } from './motion/duvidas.js';
 import { contato } from './motion/contato.js';
 import { vida } from './motion/vida.js';
-import { criarPercurso } from './motion/percurso.js';
 
 const html = document.documentElement;
 const canvas = document.querySelector('.peca');
@@ -32,13 +31,11 @@ vida();
 
 // a peça 3D: o contexto é criado já, antes de esperar as fontes. Sem WebGL2, a página fica inteira, com um anel
 // desenhado no lugar da peça (classe .sem-peca).
-let percurso = null;
-try {
-  percurso = criarPercurso({ canvas, reduzido: REDUZIDO });
-} catch (erro) {
-  console.warn('Kilo: sem a peça 3D.', erro);
-  html.classList.add('sem-peca');
-}
+// CT Amorim: a peça 3D (shader de raymarching) foi desligada. Em PCs com Windows, a compilação do shader travava
+// a placa de vídeo e derrubava o navegador. No lugar dela, um anel desenhado em CSS (classe .sem-peca).
+const percurso = null;
+html.classList.add('sem-peca');
+canvas?.remove();
 
 function medir() {
   frase.medir();
@@ -69,7 +66,6 @@ fontes.then(() => {
   entradas.ligar();
   percurso?.entrar();
   requestAnimationFrame(quadro);
-  requestAnimationFrame(() => canvas.classList.add('is-pronta'));
   window.__kilo = { percurso, lenis };
 });
 
