@@ -1,0 +1,34 @@
+/* Prova viva: um vídeo de treino e fotos reais em grade, mais quatro fatos do CT. Fotos em cor: é o CT de verdade. */
+.vida__grade {
+  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: calc(16 * var(--su));
+  grid-template-areas: 'v a a' 'v b b';
+}
+.vida__item { display: grid; gap: 10px; align-content: start; }
+.vida__item--video { grid-area: v; }
+.vida__item--largo:nth-child(2) { grid-area: a; }
+.vida__item--largo:nth-child(3) { grid-area: b; }
+.vida__quadro { overflow: clip; background: var(--cartao); aspect-ratio: 4 / 5; }
+.vida__item--video .vida__quadro { aspect-ratio: auto; height: 100%; min-height: 100%; }
+.vida__item--video { grid-template-rows: 1fr auto; }
+.vida__item--largo .vida__quadro { aspect-ratio: 16 / 8.4; }
+.vida__quadro img, .vida__quadro video { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.2s var(--entra); }
+@media (hover: hover) { html:not(.is-scrolling) .vida__item:hover img { transform: scale(1.04); } }
+.vida__item figcaption { font-size: 13px; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: var(--apoio); }
+.vida__provas {
+  list-style: none; margin: calc(48 * var(--su)) 0 0; padding: calc(22 * var(--su)) 0 0; border-top: 1px solid var(--fio);
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(20 * var(--su));
+}
+.vida__provas b { display: block; font: 800 calc(34 * var(--su)) / 1 var(--f-display); text-transform: uppercase; color: var(--tinta); }
+.vida__provas span { display: block; margin-top: 6px; font-size: 15px; color: var(--apoio); max-width: 26ch; }
+.vida__mais { margin-top: calc(34 * var(--su)); font-size: 15px; font-weight: 500; }
+.vida__mais a { color: var(--acento); }
+@media (max-width: 760px) {
+  .vida__grade { grid-template-columns: 1fr 1fr; gap: 10px; grid-template-areas: 'v v' 'a a' 'b b'; }
+  .vida__item--video .vida__quadro { aspect-ratio: 4 / 5; height: auto; }
+  .vida__item:last-child { grid-column: 1 / -1; }
+  .vida__item:last-child .vida__quadro { aspect-ratio: 4 / 3; }
+  .vida__item figcaption { font-size: 12px; letter-spacing: 0.06em; }
+  .vida__provas { grid-template-columns: 1fr 1fr; gap: 22px 14px; }
+  .vida__provas b { font-size: 26px; }
+  .vida__provas span { font-size: 14px; }
+}

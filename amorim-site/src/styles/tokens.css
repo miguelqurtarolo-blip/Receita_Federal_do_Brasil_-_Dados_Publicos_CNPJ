@@ -15,7 +15,7 @@
   --peca: #171718;            /* cor da borracha */
   --peca-luz: #ffffff;        /* caixas de luz do estúdio */
   --peca-contra: #ffffff;     /* contraluz que desenha a borda */
-  --peca-halo: 0.075;         /* luz no fundo, atrás da peça (0 desliga) */
+  --peca-halo: 0;         /* luz no fundo, atrás da peça (0 desliga) */
 
   --f-display: 'Big Shoulders L', 'Big Shoulders Stencil Variable', 'Arial Narrow', Impact, sans-serif;
   --f-texto: 'Geist Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;

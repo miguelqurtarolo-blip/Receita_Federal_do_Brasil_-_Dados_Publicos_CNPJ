@@ -34,8 +34,12 @@ function corLinear(texto, padrao) {
 
 export function criarPercurso({ canvas, reduzido = false }) {
   const celular = matchMedia('(max-width: 760px)').matches;
-  const peca = criarPeca(canvas, { dprMax: 2 });
-  peca.material.passos = celular ? 64 : 80;
+  // leveza (CT Amorim): a peça é desenhada em no máximo 1,25 px por px de CSS (1 no celular), com menos passos de
+  // raio, e começa em qualidade menor em aparelho fraco. A diferença de nitidez quase não aparece; a fluidez, sim.
+  const fraco = (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4;
+  const peca = criarPeca(canvas, { dprMax: celular ? 1 : 1.25 });
+  peca.material.passos = celular ? 48 : 56;
+  if (fraco) peca.definirQualidade(0.75);
   const N = FORMAS.length;
 
   let paradas = [], vw = 1, vh = 1;
@@ -204,7 +208,7 @@ export function criarPercurso({ canvas, reduzido = false }) {
     // aparelho lento: desenha em menos pixels (uma vez a cada tantos quadros, para não ficar trocando)
     if (--folga < 0) {
       lento = lento * 0.9 + dt * 0.1;
-      if (lento > 0.024 && peca.qualidade > 0.56) { peca.definirQualidade(peca.qualidade * 0.8); folga = 120; lento = 0.016; }
+      if (lento > 0.019 && peca.qualidade > 0.45) { peca.definirQualidade(peca.qualidade * 0.8); folga = 60; lento = 0.016; }
     } else lento = 0.016;
   }
 

@@ -7,5 +7,5 @@ export const TOQUE = matchMedia('(hover: none)').matches;
 
 export function criarScroll() {
   if (REDUZIDO) return null;
-  return new Lenis({ lerp: 0.11, wheelMultiplier: 1, smoothWheel: true, syncTouch: false, autoRaf: false });
+  return new Lenis({ lerp: 0.16, wheelMultiplier: 1, smoothWheel: true, syncTouch: false, autoRaf: false });
 }
