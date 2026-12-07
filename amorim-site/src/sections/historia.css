@@ -1,0 +1,36 @@
+/* História: a foto do Felipe presa à esquerda e a linha do tempo à direita, com a medalha 3D ao lado do título. */
+.historia__miolo { display: grid; grid-template-columns: 5fr 7fr; gap: calc(72 * var(--su)); align-items: start; }
+.historia__foto { position: sticky; top: calc(var(--barra) + 28px); }
+.historia__foto .foto__quadro { aspect-ratio: 4 / 5; }
+.historia__foto img { filter: grayscale(0.15) contrast(1.04); }
+.historia__cabeca { position: relative; padding-right: calc(200 * var(--su)); margin-bottom: calc(28 * var(--su)); }
+.historia__cabeca .rotulo { color: var(--acento); }
+.vaga--historia {
+  position: absolute; right: 0; top: calc(-10 * var(--su));
+  width: calc(190 * var(--su)); height: calc(190 * var(--su)); --foco: 0.3;
+}
+.historia__abre { max-width: 56ch; font-size: 19px; line-height: 1.5; }
+.linha { list-style: none; margin: calc(48 * var(--su)) 0 0; padding: 0; border-left: 1px solid var(--fio); }
+.linha__item { position: relative; padding: 0 0 calc(34 * var(--su)) calc(32 * var(--su)); }
+.linha__item::before {
+  content: ''; position: absolute; left: -6px; top: 4px; width: 11px; height: 11px; border-radius: 50%;
+  background: var(--fundo); box-shadow: inset 0 0 0 2px var(--tinta);
+}
+.linha__item--fim::before { background: var(--acento); box-shadow: none; }
+.linha__item:last-child { padding-bottom: 0; }
+.linha__quando { font-size: 13px; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: var(--apoio); }
+.linha__item h3 { margin-top: 6px; font: 800 calc(34 * var(--su)) / 1 var(--f-display); text-transform: uppercase; }
+.linha__item p:last-child { margin-top: 8px; max-width: 54ch; color: var(--apoio); }
+@media (max-width: 1000px) {
+  .historia__miolo { grid-template-columns: 1fr; }
+  .historia__foto { position: static; max-width: 520px; }
+}
+@media (max-width: 760px) {
+  .historia__miolo { gap: 36px; }
+  .historia__cabeca { padding-right: 100px; }
+  .vaga--historia { width: 96px; height: 96px; top: 0; right: -6px; --foco: 0.25; }
+  .historia__abre { font-size: 17px; }
+  .linha { margin-top: 32px; }
+  .linha__item { padding: 0 0 26px 22px; }
+  .linha__item h3 { font-size: 27px; }
+}
