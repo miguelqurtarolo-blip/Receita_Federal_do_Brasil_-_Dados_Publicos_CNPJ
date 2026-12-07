@@ -3,347 +3,254 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Mayara Freitas · Psicóloga on-line · CRP 06/236525</title>
+  <title>Mayara Freitas · Psicóloga · Atendimento on-line · CRP 06/236525</title>
   <meta name="description" content="Atendimento psicológico on-line para adultos com a psicóloga Mayara Freitas (CRP 06/236525), em terapia cognitivo-comportamental. Agendamento pelo WhatsApp.">
   <meta name="robots" content="noindex, nofollow">
-  <meta property="og:title" content="Mayara Freitas · Psicóloga on-line">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mayara Freitas · Psicóloga">
   <meta property="og:description" content="Entre o que se pensa e o que se vive. Atendimento psicológico on-line para adultos.">
-  <meta name="theme-color" content="#cfe9f6">
+  <meta property="og:image" content="/img/og.jpg">
+  <meta name="theme-color" content="#F6F2EC">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <!-- primeiro quadro: só o céu, nunca o HTML sem estilo; o corpo aparece quando o CSS, as fontes e as imagens da
-       hero chegaram (main.js põe .is-pronto) e a abertura monta a paisagem -->
-  <style>
-    html { background: #cfe9f6; scrollbar-width: none; }
-    html::-webkit-scrollbar { display: none; }
-    html:not(.is-pronto) body { opacity: 0; }
-  </style>
-  <link rel="preload" as="image" href="/img/montanhas.webp" type="image/webp">
-  <link rel="preload" as="image" href="/img/colina-1.webp" type="image/webp">
-  <link rel="preload" as="image" href="/img/colina-2.webp" type="image/webp">
-  <link rel="preload" as="image" href="/img/colina-3.webp" type="image/webp">
-  <link rel="preload" as="image" href="/img/mayara-call.webp" type="image/webp">
-  <link rel="preload" as="image" href="/img/paciente.webp" type="image/webp">
+  <link rel="preload" as="image" href="/img/mayara-1080.webp" imagesrcset="/img/mayara-720.webp 720w, /img/mayara-1080.webp 1080w" imagesizes="(min-width: 960px) 40vw, 100vw" type="image/webp">
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="marca" viewBox="0 0 72 32">
-      <path fill="#2c5a1e" d="M0 32C8.6 24.4 14.6 8.6 25.2 7.3 34.6 6.1 42 17.2 50.4 26.4L55.6 32Z"/>
-      <path fill="#9db526" d="M24.8 32C33 24.9 41.4 13.6 51.2 13.6 60.4 13.6 66.4 23.6 72 32Z"/>
-    </symbol>
-    <symbol id="seta" viewBox="0 0 20 20">
-      <path d="M3.5 10h12.5M11 4.8 16.2 10 11 15.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-  </svg>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-
-  <header class="nav" data-nav>
-    <a class="nav__logo" href="#topo" data-go="topo" aria-label="Mayara Freitas, início">
-      <span class="nav__word">Mayara Freitas</span>
-      <span class="nav__sub">Psicóloga · CRP 06/236525</span>
-    </a>
-    <nav class="nav__links" aria-label="Seções">
-      <a href="#como-funciona" data-go="como">Como funciona</a>
-      <a href="#especialidades" data-go="esp">Áreas</a>
-      <a href="#sobre" data-go="psi">Sobre</a>
-      <a href="#atendimento" data-go="val">Atendimento</a>
-      <a href="#duvidas" data-go="faq">Dúvidas</a>
-    </nav>
-    <div class="nav__actions">
-      <a class="btn btn--light btn--sm nav__entrar" href="https://www.instagram.com/psi.mayarafreitass/" target="_blank" rel="noopener">Instagram</a>
-      <a class="btn btn--dark btn--sm" href="https://wa.me/message/ZTZPL7WLUZJVI1" target="_blank" rel="noopener">Agendar <svg class="btn__arrow" width="18" height="18" aria-hidden="true"><use href="#seta"/></svg></a>
-      <button class="nav__menu" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-open><span></span><span></span></button>
+  <header class="topo" data-topo>
+    <div class="topo__in">
+      <a class="marca" href="#inicio" aria-label="Mayara Freitas, início">
+        <span class="marca__nome">Mayara Freitas</span>
+        <span class="marca__sub">Psicóloga · CRP 06/236525</span>
+      </a>
+      <nav class="menu" aria-label="Seções">
+        <a href="#sobre">Sobre</a>
+        <a href="#abordagem">Abordagem</a>
+        <a href="#atendimento">Atendimento</a>
+        <a href="#temas">Temas</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="botao botao--peq" href="https://wa.me/message/ZTZPL7WLUZJVI1" target="_blank" rel="noopener">Agendar</a>
     </div>
   </header>
 
-  <div class="menu vidro" data-menu hidden>
-    <nav aria-label="Menu">
-      <a href="#como-funciona" data-go="como">Como funciona</a>
-      <a href="#especialidades" data-go="esp">Áreas</a>
-      <a href="#sobre" data-go="psi">Sobre</a>
-      <a href="#atendimento" data-go="val">Atendimento</a>
-      <a href="#duvidas" data-go="faq">Dúvidas</a>
-      <a href="https://www.instagram.com/psi.mayarafreitass/" target="_blank" rel="noopener">Instagram</a>
-    </nav>
-    <button class="menu__close" type="button" aria-label="Fechar menu" data-menu-close><span></span><span></span></button>
-  </div>
+  <main id="conteudo">
 
-  <main>
-  <div class="palco" data-palco>
-  <div class="world" data-world>
-    <div class="sky" aria-hidden="true"></div>
-    <div class="layer layer--nuvens" aria-hidden="true"><img src="/img/nuvens.webp" alt="" width="1600" height="1067"></div>
-    <div class="layer layer--montanhas" data-layer="montanhas" aria-hidden="true"><img src="/img/montanhas.webp" alt="" width="1600" height="1067"></div>
-    <div class="layer layer--c1" data-layer="c1" aria-hidden="true"><img src="/img/colina-1.webp" alt="" width="1600" height="1067"></div>
-    <div class="layer layer--c2" data-layer="c2" aria-hidden="true"><img src="/img/colina-2.webp" alt="" width="1600" height="1067"></div>
-    <div class="layer layer--c3" data-layer="c3" aria-hidden="true"><img src="/img/colina-3.webp" alt="" width="1600" height="1067"></div>
-
-    <!-- 1 · hero -->
-    <section class="hero" id="topo" data-scene="hero" aria-labelledby="hero-titulo">
-      <div class="hero__copy" data-hero-copy>
-        <h1 class="hero__titulo" id="hero-titulo" data-split>Entre o que se pensa<br>e o que se vive.</h1>
-        <p class="hero__lead">Atendimento psicológico on-line para adultos. Um espaço para entender o que você vive e pensar os próximos passos, no seu tempo.</p>
-        <div class="hero__cta">
-          <a class="btn btn--dark btn--lg" href="https://wa.me/message/ZTZPL7WLUZJVI1" target="_blank" rel="noopener">Agendar pelo WhatsApp <svg class="btn__arrow" width="18" height="18" aria-hidden="true"><use href="#seta"/></svg></a>
-          <a class="btn btn--light btn--lg" href="#sobre" data-go="psi">Conhecer a Mayara <img class="btn__avatar" src="/img/mayara-avatar.webp" alt="" width="88" height="88"></a>
+    <!-- Início -->
+    <section class="hero" id="inicio">
+      <div class="hero__texto">
+        <p class="sobretitulo">Psicologia clínica · On-line</p>
+        <h1 class="hero__titulo">Entre o que se pensa e o que se vive.</h1>
+        <p class="hero__lead">Psicoterapia on-line para adultos, com base na terapia cognitivo-comportamental. Um espaço de escuta atenta, com método e no seu tempo.</p>
+        <div class="hero__acoes">
+          <a class="botao" href="https://wa.me/message/ZTZPL7WLUZJVI1" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+          <a class="link-seta" href="#atendimento">Como funciona o atendimento</a>
         </div>
-      </div>
-      <p class="hero__esp" data-hero-esp>Terapia cognitivo-comportamental · Atendimento on-line para adultos</p>
-    </section>
-
-    <!-- a chamada: os dois vídeos da hero, que viram o app do "Como funciona" -->
-    <div class="call" data-call>
-      <div class="call__chip vidro" data-call-chip>Atendimento on-line · CRP 06/236525</div>
-      <div class="call__frame" data-call-frame>
-        <img class="call__fill" src="/img/mayara-call-fundo.webp" alt="" width="480" height="640">
-        <div class="call__room" data-call-room>
-          <img class="call__room-img" src="/img/mayara-call.webp" alt="Mayara Freitas, psicóloga, numa chamada de vídeo" width="768" height="1024">
-          <div class="call__label vidro-escuro" data-call-label>Mayara Freitas · Psicóloga</div>
-        </div>
-
-        <div class="app" data-app aria-label="Como funciona o agendamento">
-          <div class="app__bar">
-            <div class="app__brand vidro"><span>Mayara Freitas</span></div>
-            <ol class="app__steps vidro" data-app-steps>
-              <li class="is-on"><b>1</b><span>Conte o que está vivendo</span></li>
-              <li><b>2</b><span>Combine o horário</span></li>
-              <li><b>3</b><span>Sessão por vídeo</span></li>
-              <i class="app__steps-pill" data-app-pill aria-hidden="true"></i>
-            </ol>
-            <div class="app__me vidro"><span class="app__me-slot" data-me-slot></span><span>Você</span></div>
-          </div>
-
-          <div class="app__state app__state--1" data-state="1">
-            <div class="ask vidro">
-              <p class="ask__step">Passo 1 de 3</p>
-              <h3 class="ask__q">O que te trouxe até aqui?</h3>
-              <ul class="ask__chips" data-chips="tema">
-                <li>Ansiedade</li><li>Decisões e mudanças</li><li>Relacionamentos</li><li>Autoestima</li>
-                <li>Trabalho e rotina</li><li>Autoconhecimento</li><li>Outra coisa</li>
-              </ul>
-              <p class="ask__sub">Já fez terapia antes?</p>
-              <ul class="ask__chips ask__chips--row" data-chips="com">
-                <li>Sim</li><li>Não</li><li>Já, mas parei</li>
-              </ul>
-              <div class="ask__foot">
-                <div class="ask__bar"><i data-ask-bar></i></div>
-                <span class="ask__go">Continuar <svg width="16" height="16" aria-hidden="true"><use href="#seta"/></svg></span>
-              </div>
-            </div>
-          </div>
-
-          <div class="app__state app__state--2" data-state="2">
-            <div class="pick">
-              <article class="pick__card vidro" data-pick="mayara">
-                <img data-src="/img/mayara-rosto.webp" alt="" width="240" height="240">
-                <div class="pick__txt">
-                  <h3>Mayara Freitas</h3>
-                  <p>Terapia cognitivo-comportamental</p>
-                  <p class="pick__for">Qual período você prefere?</p>
-                </div>
-                <ul class="pick__slots"><li>Manhã</li><li data-slot>Tarde</li><li>Noite</li></ul>
-                <span class="pick__check" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              </article>
-            </div>
-            <div class="pick__confirm vidro" data-pick-confirm>
-              <span>Preferência: <b>tarde</b>, com Mayara Freitas</span>
-              <span class="pick__go">Enviar</span>
-            </div>
-          </div>
-
-          <div class="app__state app__state--3" data-state="3">
-            <div class="live__time vidro-escuro"><i aria-hidden="true"></i><span data-live-time>00:00</span></div>
-            <div class="live__controls vidro" aria-hidden="true">
-              <span class="live__btn"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3.5a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0v-5a3 3 0 0 0-3-3Z M6 11.2a6 6 0 0 0 12 0 M12 17.2v3.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-              <span class="live__btn"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="3.5" y="6.5" width="12" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.5 10.5l5-3v9l-5-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
-              <span class="live__btn"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 5.5h14v10H10l-5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
-              <span class="live__btn live__btn--end"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 14.5c4.4-4 11.6-4 16 0l-2 2.3-3-1.2v-2.2a10 10 0 0 0-6 0v2.2l-3 1.2z" fill="currentColor"/></svg></span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="call__self" data-call-self>
-        <img src="/img/paciente.webp" alt="O paciente na chamada" width="768" height="1024">
-        <div class="call__label call__label--self vidro-escuro" data-self-label>Você</div>
-      </div>
-    </div>
-
-    <!-- 2 · como funciona -->
-    <section class="como" id="como-funciona" data-scene="como" aria-labelledby="como-titulo">
-      <h2 class="titulo como__titulo" id="como-titulo" data-split>Do primeiro oi <span class="nw">à primeira sessão.</span></h2>
-      <div class="como__passos" data-como-passos>
-        <p data-passo="1">Mande uma mensagem pelo WhatsApp contando, do seu jeito, o que te trouxe. Não precisa saber dar nome a tudo.</p>
-        <p data-passo="2">Combine com a Mayara o dia e o horário das sessões, e tire as dúvidas sobre valores e formato antes de começar.</p>
-        <p data-passo="3">A sessão acontece por vídeo, de onde você estiver, num lugar reservado. O sigilo é dever ético da psicóloga.</p>
-      </div>
-    </section>
-
-  </div>
-  </div>
-
-  <!-- 3 · áreas -->
-  <section class="esp secao" id="especialidades" aria-labelledby="esp-titulo">
-    <div class="secao__head">
-      <h2 class="titulo" id="esp-titulo" data-split>Para o que<br>você está vivendo.</h2>
-      <p class="secao__nota" data-reveal>Alguns dos temas que podem ser trabalhados na terapia. [confirmar a lista com a Mayara]</p>
-    </div>
-    <div class="esp__grade">
-      <article class="esp__card" data-reveal>
-        <img src="/img/esp-ansiedade.webp" loading="lazy" alt="Lagoa parada com névoa ao amanhecer, entre colinas verdes" width="1600" height="1067">
-        <div class="esp__copy"><h3 class="esp__nome">Ansiedade</h3><p>Para quando a cabeça corre na frente e o futuro ocupa o lugar do presente.</p></div>
-      </article>
-      <article class="esp__card" data-reveal>
-        <img src="/img/esp-luto.webp" loading="lazy" alt="Uma árvore sozinha na crista de uma colina" width="1600" height="1067">
-        <div class="esp__copy"><h3 class="esp__nome">Autoconhecimento</h3><p>Para entender o que você pensa, sente e repete, e de onde isso vem.</p></div>
-      </article>
-      <article class="esp__card" data-reveal>
-        <img src="/img/esp-adolescentes.webp" loading="lazy" alt="Uma bicicleta deitada na grama, na beira de uma estrada de terra entre colinas" width="1600" height="1067">
-        <div class="esp__copy"><h3 class="esp__nome">Decisões e mudanças</h3><p>Para pensar com calma as escolhas e a direção que faz sentido para você.</p></div>
-      </article>
-      <article class="esp__card" data-reveal>
-        <img src="/img/esp-casais.webp" loading="lazy" alt="Duas cadeiras lado a lado no alto de um morro, de frente para o vale" width="1600" height="1067">
-        <div class="esp__copy"><h3 class="esp__nome">Relacionamentos</h3><p>Para olhar as relações com mais clareza e dizer o que precisa ser dito.</p></div>
-      </article>
-      <article class="esp__card" data-reveal data-lado="direita">
-        <img src="/img/esp-burnout.webp" loading="lazy" alt="Uma rede vazia na sombra de uma árvore, com as colinas ao fundo" width="1600" height="1067">
-        <div class="esp__copy"><h3 class="esp__nome">Trabalho e rotina</h3><p>Para quando o ritmo do mundo tomou o seu e o descanso não descansa.</p></div>
-      </article>
-      <article class="esp__card" data-reveal>
-        <img src="/img/esp-depressao.webp" loading="lazy" alt="O sol abrindo entre as nuvens sobre uma colina" width="1600" height="1067">
-        <div class="esp__copy"><h3 class="esp__nome">Autoestima</h3><p>Para tirar as máscaras e se reconhecer na própria história.</p></div>
-      </article>
-    </div>
-  </section>
-
-  <!-- 4 · sobre -->
-  <section class="psi secao" id="sobre" aria-labelledby="psi-titulo">
-    <div class="sobre">
-      <figure class="sobre__foto" data-reveal>
-        <img src="/img/mayara-retrato.webp" loading="lazy" alt="Mayara Freitas, psicóloga, de blazer bege, com a mão apoiada no queixo" width="1080" height="1349">
-        <figcaption class="psi__tag vidro">
-          <h3>Mayara Freitas</h3>
-          <p class="psi__abord">Psicóloga · CRP 06/236525</p>
-        </figcaption>
-      </figure>
-      <div class="sobre__copy">
-        <h2 class="titulo" id="psi-titulo" data-split>Quem vai<br>te escutar.</h2>
-        <p data-reveal>Sou a Mayara Freitas, psicóloga com registro no Conselho Regional de Psicologia de São Paulo (CRP 06/236525). Atendo adultos on-line, com a terapia cognitivo-comportamental como base.</p>
-        <p data-reveal>Penso a terapia como um contraponto ao ritmo que o mundo impõe: um espaço que respeita o seu tempo. Escutar, para mim, é tentar compreender antes de julgar, minimizar ou oferecer uma solução.</p>
-        <p data-reveal>Na TCC, olhamos juntos para a relação entre o que você pensa, o que sente e o que faz, para entender o que se repete e pensar outros caminhos.</p>
-        <dl class="sobre__ficha" data-reveal>
-          <div><dt>Abordagem</dt><dd>Terapia cognitivo-comportamental (TCC)</dd></div>
+        <dl class="hero__dados">
+          <div><dt>Registro</dt><dd>CRP 06/236525</dd></div>
           <div><dt>Público</dt><dd>Adultos</dd></div>
           <div><dt>Formato</dt><dd>On-line, por vídeo</dd></div>
-          <div><dt>Formação</dt><dd>[preencher]</dd></div>
         </dl>
       </div>
-    </div>
-  </section>
+      <figure class="hero__foto">
+        <img src="/img/mayara-1080.webp" srcset="/img/mayara-720.webp 720w, /img/mayara-1080.webp 1080w" sizes="(min-width: 960px) 40vw, 100vw" width="1080" height="1349" alt="Retrato da psicóloga Mayara Freitas, de blazer bege, em fundo cinza claro.">
+      </figure>
+    </section>
 
-  <!-- 5 · dúvidas -->
-  <section class="faq secao" id="duvidas" aria-labelledby="faq-titulo">
-    <div class="secao__head">
-      <h2 class="titulo" id="faq-titulo" data-split>Perguntas<br>frequentes.</h2>
-      <p class="secao__nota" data-reveal>Se a sua dúvida não estiver aqui, pergunte pelo WhatsApp antes de agendar.</p>
-    </div>
-    <div class="faq__lista">
-      <details class="faq__item" data-reveal open>
-        <summary><span>Como funciona a terapia on-line?</span><i aria-hidden="true"></i></summary>
-        <p>As sessões acontecem por chamada de vídeo, num horário combinado. Você precisa de internet estável, fone de ouvido e um lugar reservado, onde possa falar à vontade. O atendimento on-line segue as mesmas regras éticas do presencial.</p>
-      </details>
-      <details class="faq__item" data-reveal>
-        <summary><span>Quanto tempo dura cada sessão e com que frequência?</span><i aria-hidden="true"></i></summary>
-        <p>[preencher: duração da sessão e frequência combinada]</p>
-      </details>
-      <details class="faq__item" data-reveal>
-        <summary><span>Quanto custa?</span><i aria-hidden="true"></i></summary>
-        <p>[preencher: valor da sessão e formas de pagamento]</p>
-      </details>
-      <details class="faq__item" data-reveal>
-        <summary><span>Quantas sessões vou precisar?</span><i aria-hidden="true"></i></summary>
-        <p>Não há um número fixo. Cada processo tem o seu tempo, e isso é conversado ao longo do caminho.</p>
-      </details>
-      <details class="faq__item" data-reveal>
-        <summary><span>O que eu falo fica em sigilo?</span><i aria-hidden="true"></i></summary>
-        <p>Sim. O sigilo é um dever previsto no Código de Ética Profissional do Psicólogo e vale também para o atendimento on-line.</p>
-      </details>
-      <details class="faq__item" data-reveal>
-        <summary><span>Atende adolescentes?</span><i aria-hidden="true"></i></summary>
-        <p>O atendimento on-line é voltado para adultos.</p>
-      </details>
-      <details class="faq__item" data-reveal>
-        <summary><span>Emite recibo para reembolso do plano de saúde?</span><i aria-hidden="true"></i></summary>
-        <p>[preencher]</p>
-      </details>
-      <details class="faq__item" data-reveal>
-        <summary><span>E se eu estiver em crise?</span><i aria-hidden="true"></i></summary>
-        <p>A terapia on-line não é um serviço de urgência. Se você estiver em risco ou pensando em se machucar, ligue 188 (CVV, gratuito, 24 horas), 192 (SAMU) ou procure o pronto-socorro mais próximo.</p>
-      </details>
-    </div>
-  </section>
+    <!-- Sobre -->
+    <section class="secao" id="sobre">
+      <div class="grade">
+        <header class="secao__cab">
+          <p class="sobretitulo">Sobre</p>
+          <h2>Mayara Freitas</h2>
+          <p class="credencial">Psicóloga · CRP 06/236525<br>Conselho Regional de Psicologia de São Paulo</p>
+        </header>
+        <div class="secao__corpo prosa">
+          <p class="destaque">Sou psicóloga e atendo adultos on-line, com a terapia cognitivo-comportamental como base do meu trabalho.</p>
+          <p>Acredito que a terapia pode ser um contraponto ao ritmo acelerado do dia a dia: um espaço que respeita o seu tempo, onde dá para olhar com calma para o que você pensa, sente e faz.</p>
+          <p>Para mim, escutar é tentar compreender antes de julgar, minimizar ou oferecer solução. É dessa escuta que nasce o trabalho em conjunto, com objetivos combinados entre nós e revistos ao longo do processo.</p>
+          <p class="pendente">[preencher: formação, ano de conclusão e cursos complementares]</p>
+        </div>
+      </div>
+    </section>
 
-  <!-- 6 · atendimento: o painel de vidro no céu, que vai esquentando até o fim da tarde do rodapé -->
-  <section class="val" id="atendimento" aria-labelledby="val-titulo">
-    <div class="val__nuvens" aria-hidden="true"><img src="/img/nuvens.webp" loading="lazy" alt="" width="1600" height="1067"></div>
-    <div class="val__painel vidro" data-reveal>
-      <h2 class="titulo val__titulo" id="val-titulo" data-split>Atendimento on-line<br>para adultos.</h2>
-      <div class="val__precos">
-        <div class="val__item">
-          <p class="val__nome">Abordagem</p>
-          <p class="val__num">TCC</p>
-          <p class="val__det">Terapia cognitivo-comportamental.</p>
-        </div>
-        <div class="val__item">
-          <p class="val__nome">Formato</p>
-          <p class="val__num">On-line</p>
-          <p class="val__det">Sessões individuais por vídeo, de onde você estiver.</p>
-        </div>
-      </div>
-      <div class="val__pe">
-        <p>Valores, duração e formas de pagamento: [preencher]. Este atendimento não substitui o socorro de urgência: em crise, ligue 188 (CVV) ou 192 (SAMU).</p>
-        <div class="val__acoes">
-          <a class="btn btn--dark" href="https://wa.me/message/ZTZPL7WLUZJVI1" target="_blank" rel="noopener">Agendar pelo WhatsApp <svg class="btn__arrow" width="18" height="18" aria-hidden="true"><use href="#seta"/></svg></a>
-          <a class="val__empresas" href="https://www.instagram.com/psi.mayarafreitass/" target="_blank" rel="noopener">Ver o Instagram <svg width="16" height="16" aria-hidden="true"><use href="#seta"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- Citação -->
+    <section class="citacao" aria-label="Citação">
+      <blockquote>
+        <p>“Escutar é tentar compreender antes de julgar, minimizar ou oferecer solução.”</p>
+      </blockquote>
+    </section>
 
-  <!-- 6 · fecho e rodapé: a mesma paisagem no fim da tarde -->
-  <section class="fim" id="contato" data-fecho aria-labelledby="fim-titulo">
-    <div class="paisagem paisagem--tarde" aria-hidden="true">
-      <img class="paisagem__montanhas" src="/img/montanhas.webp" loading="lazy" alt="" width="1600" height="1067">
-      <img class="paisagem__c1" src="/img/colina-1.webp" loading="lazy" alt="" width="1600" height="1067">
-    </div>
-    <div class="fim__copy">
-      <h2 class="titulo fim__titulo" id="fim-titulo" data-split>Quando quiser começar,<br>é só chamar.</h2>
-      <div class="fim__cta" data-reveal>
-        <a class="btn btn--dark btn--lg" href="https://wa.me/message/ZTZPL7WLUZJVI1" target="_blank" rel="noopener">Agendar pelo WhatsApp <svg class="btn__arrow" width="18" height="18" aria-hidden="true"><use href="#seta"/></svg></a>
-        <a class="btn btn--light btn--lg" href="https://www.instagram.com/psi.mayarafreitass/" target="_blank" rel="noopener">@psi.mayarafreitass <img class="btn__avatar" src="/img/mayara-avatar.webp" alt="" width="88" height="88"></a>
-      </div>
-    </div>
-    <footer class="fim__painel vidro">
-      <div class="fim__topo">
-        <nav class="fim__links" aria-label="Rodapé">
-          <a href="#como-funciona" data-go="como">Como funciona</a>
-          <a href="#especialidades" data-go="esp">Áreas</a>
-          <a href="#sobre" data-go="psi">Sobre</a>
-          <a href="#duvidas" data-go="faq">Dúvidas</a>
-          <a href="#atendimento" data-go="val">Atendimento</a>
-        </nav>
-        <div class="fim__contato">
-          <a href="https://wa.me/message/ZTZPL7WLUZJVI1" target="_blank" rel="noopener">WhatsApp: agendamento e informações</a>
-          <a href="https://www.instagram.com/psi.mayarafreitass/" target="_blank" rel="noopener">Instagram @psi.mayarafreitass</a>
+    <!-- Abordagem -->
+    <section class="secao" id="abordagem">
+      <div class="grade">
+        <header class="secao__cab">
+          <p class="sobretitulo">Abordagem</p>
+          <h2>Terapia cognitivo-comportamental</h2>
+        </header>
+        <div class="secao__corpo">
+          <p class="prosa destaque">A TCC é uma abordagem com base científica que observa a relação entre pensamentos, emoções e comportamentos, e como ela se repete no dia a dia.</p>
+          <ol class="pontos">
+            <li>
+              <h3>Compreender</h3>
+              <p>Identificar, junto com você, os pensamentos e padrões que aparecem nas situações que hoje pesam.</p>
+            </li>
+            <li>
+              <h3>Combinar</h3>
+              <p>Definir objetivos claros para a terapia, em conjunto, e acompanhar como eles evoluem.</p>
+            </li>
+            <li>
+              <h3>Praticar</h3>
+              <p>Levar para a rotina o que é trabalhado nas sessões, com recursos que fazem sentido para a sua vida.</p>
+            </li>
+          </ol>
         </div>
       </div>
-      <p class="fim__marca" aria-hidden="true">Mayara Freitas</p>
-    </footer>
-    <div class="paisagem paisagem--tarde paisagem--frente" aria-hidden="true">
-      <img class="paisagem__c3" src="/img/colina-3.webp" loading="lazy" alt="" width="1600" height="1067">
-    </div>
-    <p class="fim__legal">© 2026 Mayara Freitas · Psicóloga · CRP 06/236525 · Atendimento on-line para adultos · Este site não oferece atendimento de urgência: em crise, ligue 188 (CVV) ou 192 (SAMU).</p>
-  </section>
+    </section>
+
+    <!-- Atendimento -->
+    <section class="secao secao--tom" id="atendimento">
+      <div class="grade">
+        <header class="secao__cab">
+          <p class="sobretitulo">Atendimento on-line</p>
+          <h2>Como funciona</h2>
+          <p class="secao__apoio">As sessões acontecem por videochamada, com o mesmo cuidado ético e o mesmo sigilo do atendimento presencial.</p>
+        </header>
+        <div class="secao__corpo">
+          <ol class="passos">
+            <li>
+              <span class="passos__n">01</span>
+              <div>
+                <h3>Primeiro contato</h3>
+                <p>Você me chama pelo WhatsApp. Respondo dúvidas sobre o atendimento e combinamos um horário.</p>
+              </div>
+            </li>
+            <li>
+              <span class="passos__n">02</span>
+              <div>
+                <h3>Primeira sessão</h3>
+                <p>Conversamos sobre o que trouxe você até aqui e sobre o que espera da terapia.</p>
+              </div>
+            </li>
+            <li>
+              <span class="passos__n">03</span>
+              <div>
+                <h3>Sessões regulares</h3>
+                <p>Encontros com dia e horário fixos, por vídeo. Duração de <span class="pendente">[preencher]</span> minutos.</p>
+              </div>
+            </li>
+            <li>
+              <span class="passos__n">04</span>
+              <div>
+                <h3>Acompanhamento</h3>
+                <p>De tempos em tempos, revisamos juntos os objetivos e a frequência das sessões.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="preparo">
+            <h3>Para a sessão on-line</h3>
+            <ul>
+              <li>Um lugar reservado, onde você se sinta à vontade para falar.</li>
+              <li>Conexão de internet estável e, se possível, fone de ouvido.</li>
+              <li>Celular ou computador com câmera.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Temas -->
+    <section class="secao" id="temas">
+      <div class="grade">
+        <header class="secao__cab">
+          <p class="sobretitulo">Temas</p>
+          <h2>O que pode ser trabalhado</h2>
+          <p class="secao__apoio">Alguns dos temas que costumam chegar ao consultório. Se o seu não estiver aqui, vale perguntar.</p>
+        </header>
+        <ul class="temas">
+          <li><h3>Ansiedade</h3><p>Preocupação constante, tensão e pensamentos voltados para o que ainda não aconteceu.</p></li>
+          <li><h3>Autoconhecimento</h3><p>Entender melhor seus padrões, escolhas e a forma como você se relaciona consigo.</p></li>
+          <li><h3>Autoestima</h3><p>A maneira como você se vê, se cobra e se trata no dia a dia.</p></li>
+          <li><h3>Relacionamentos</h3><p>Vínculos afetivos, familiares e de amizade, limites e comunicação.</p></li>
+          <li><h3>Trabalho e rotina</h3><p>Cobrança, sobrecarga e o equilíbrio entre a vida profissional e a pessoal.</p></li>
+          <li><h3>Mudanças e decisões</h3><p>Momentos de transição, dúvidas sobre caminhos e recomeços.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Dúvidas -->
+    <section class="secao secao--tom" id="duvidas">
+      <div class="grade">
+        <header class="secao__cab">
+          <p class="sobretitulo">Dúvidas</p>
+          <h2>Perguntas frequentes</h2>
+        </header>
+        <div class="secao__corpo faq">
+          <details>
+            <summary>A terapia on-line funciona como a presencial?</summary>
+            <p>O atendimento on-line é regulamentado pelo Conselho Federal de Psicologia e segue as mesmas normas éticas do presencial. Muda o formato: a sessão acontece por videochamada, de onde você estiver.</p>
+          </details>
+          <details>
+            <summary>Quanto tempo dura cada sessão e com que frequência?</summary>
+            <p>As sessões duram <span class="pendente">[preencher]</span> minutos. A frequência mais comum é semanal, e pode ser revista ao longo do processo.</p>
+          </details>
+          <details>
+            <summary>Qual é o valor da sessão?</summary>
+            <p><span class="pendente">[preencher: valor e formas de pagamento]</span> Para mais detalhes, fale comigo pelo WhatsApp.</p>
+          </details>
+          <details>
+            <summary>Quantas sessões vou precisar?</summary>
+            <p>Não existe um número fixo. Isso depende de cada pessoa e dos objetivos combinados, e é conversado ao longo do processo.</p>
+          </details>
+          <details>
+            <summary>O que eu falar fica entre nós?</summary>
+            <p>Sim. O sigilo é um dever da psicóloga previsto no Código de Ética Profissional, e vale igualmente para o atendimento on-line.</p>
+          </details>
+          <details>
+            <summary>Você atende adolescentes ou casais?</summary>
+            <p>O atendimento é voltado a adultos, de forma individual.</p>
+          </details>
+          <details>
+            <summary>Você emite recibo para reembolso do plano de saúde?</summary>
+            <p><span class="pendente">[preencher]</span></p>
+          </details>
+          <details>
+            <summary>E se eu estiver em crise?</summary>
+            <p>Este atendimento não é um serviço de urgência. Em situação de crise, ligue 188 (CVV, 24 horas, gratuito) ou 192 (SAMU), ou procure o pronto-socorro mais próximo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+      <div class="contato__in">
+        <p class="sobretitulo sobretitulo--claro">Agendamento</p>
+        <h2>Quando fizer sentido para você, estou por aqui.</h2>
+        <p>Informações e agendamento pelo WhatsApp.</p>
+        <div class="contato__acoes">
+          <a class="botao botao--claro" href="https://wa.me/message/ZTZPL7WLUZJVI1" target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+          <a class="link-seta link-seta--claro" href="https://www.instagram.com/psi.mayarafreitass/" target="_blank" rel="noopener">Instagram @psi.mayarafreitass</a>
+        </div>
+      </div>
+    </section>
+
+    <aside class="aviso" aria-label="Aviso importante">
+      <p><strong>Este site não oferece atendimento de urgência.</strong> Em situação de crise, ligue <a href="tel:188">188</a> (CVV, 24 horas) ou <a href="tel:192">192</a> (SAMU), ou procure o pronto-socorro mais próximo.</p>
+    </aside>
   </main>
 
+  <footer class="rodape">
+    <div class="rodape__in">
+      <div>
+        <p class="rodape__nome">Mayara Freitas</p>
+        <p>Psicóloga · CRP 06/236525<br>Atendimento on-line para adultos</p>
+      </div>
+      <p class="rodape__legal">© 2026 Mayara Freitas. O registro pode ser consultado no Cadastro Nacional de Psicólogos do Conselho Federal de Psicologia.</p>
+    </div>
+  </footer>
+
+  <a class="flutuante" href="https://wa.me/message/ZTZPL7WLUZJVI1" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">Agendar pelo WhatsApp</a>
 
   <script type="module" src="/src/main.js"></script>
 </body>
