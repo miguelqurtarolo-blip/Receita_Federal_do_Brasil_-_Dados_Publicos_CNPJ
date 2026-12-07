@@ -1,0 +1,8 @@
+Aqui entram as fotos de origem (PNG ou JPG), com o mesmo nome do prompt de arquivos/receitas/prompts/:
+  carta-gel-cereja carta-francesinha carta-alongamento-chiclete carta-blindagem-nude
+  carta-nail-art-lilas carta-pe-chiclete carta-baby-boomer carta-cromado          as oito cartas do baralho (quadradas)
+  galeria-cerejas galeria-xadrez galeria-tartaruga galeria-flores                 a galeria (quadradas)
+  colecao-limao colecao-tangerina colecao-cereja                                  a coleção (deitadas, 3:2)
+  equipe-carol equipe-bia equipe-lu equipe-dani                                   a equipe (em pé, 2:3)
+  fio-de-esmalte (em pé) autoclave-kit (quadrada) salao-bancada (deitada) vale-presente agende-celular (quadradas)
+Depois, da raiz do projeto: node arquivos/fonte/imagens.mjs   (ver arquivos/receitas/LEIA.md)

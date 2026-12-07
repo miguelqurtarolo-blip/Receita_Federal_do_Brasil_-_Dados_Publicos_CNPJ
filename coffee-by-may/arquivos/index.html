@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Drip · Esmalteria e nail bar</title>
+  <meta name="description" content="Drip nail bar: manicure, pedicure, esmaltação em gel, alongamento e nail art com horário marcado, material esterilizado e mais de 180 cores na cartela.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="./gota.svg" type="image/svg+xml">
+  <!-- Primeira pintura: a página nasce na cor certa e com o tema escolhido (?tema=chiclete|lilas|vinho|tangerina).
+       A folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS. O que entra com animação só se
+       esconde com o JS no ar (classe .js); se ele não subir em 4 s, a trava cai e a página aparece inteira. -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var tema = new URLSearchParams(location.search).get('tema');
+      if (/^(chiclete|lilas|vinho|tangerina)$/.test(tema || '')) d.dataset.tema = tema;
+      d.classList.add('js');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      if (matchMedia('(hover: none)').matches) d.classList.add('toque');
+      setTimeout(function () { if (!window.__dripViva) d.classList.remove('js'); }, 4000);
+    })();
+  </script>
+  <style>
+    html { background: #f6f3ee; color: #1b1416; }
+    html[data-tema="lilas"] { background: #f3f0f5; }
+    html[data-tema="vinho"] { background: #f4eee6; }
+    html[data-tema="tangerina"] { background: #f7f2ec; }
+    body { margin: 0; }
+    .js .hero [data-titulo]:not(.is-pronto), .js .hero [data-entra]:not(.is-dentro), .js .carta { opacity: 0; }
+  </style>
+  <link rel="preload" as="image" href="./img/carta-gel-cereja-480.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/src/styles/site.css">
+</head>
+<body>
+  <a class="pular" href="#sobre">Pular para o conteúdo</a>
+
+  <!-- @secao icones -->
+
+  <!-- @secao topo -->
+
+  <main id="principal">
+    <!-- @secao baralho -->
+
+    <!-- @secao hero -->
+
+    <!-- @secao sobre -->
+
+    <!-- @secao colecao -->
+
+    <!-- @secao avaliacoes -->
+
+    <!-- @secao servicos -->
+
+    <!-- @secao cartela -->
+
+    <!-- @secao cuidado -->
+
+    <!-- @secao galeria -->
+
+    <!-- @secao equipe -->
+
+    <!-- @secao clube -->
+
+    <!-- @secao faixa -->
+
+    <!-- @secao contato -->
+  </main>
+
+  <!-- @secao rodape -->
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

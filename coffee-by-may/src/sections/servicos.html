@@ -1,0 +1,88 @@
+<section class="manifesto" id="servicos" aria-labelledby="manifesto-texto">
+  <p class="rotulo manifesto__rotulo" data-entra>Cardápio</p>
+  <div class="manifesto__pilha" data-vaga="pilha">
+    <span class="balao balao--tinta manifesto__balao manifesto__balao--a" data-balao>Feito na casa</span>
+    <span class="balao balao--lilas manifesto__balao manifesto__balao--b" data-balao>Inteligência artesanal</span>
+  </div>
+  <p class="manifesto__texto" id="manifesto-texto" data-titulo data-acende>Da soda italiana <span class="miudo miudo--foto"><img src="./img/miudo-soda-96.webp" width="96" height="96" alt="" loading="lazy"></span> ao croissant da tarde, <span class="miudo miudo--foto"><img src="./img/miudo-croissant-96.webp" width="96" height="96" alt="" loading="lazy"></span> um cardápio <span class="cor">para sair do óbvio,</span> <span class="miudo miudo--foto"><img src="./img/miudo-morango-96.webp" width="96" height="96" alt="" loading="lazy"></span> pensado nos mínimos detalhes.</p>
+</section>
+
+<section class="cardapio" id="cardapio" aria-labelledby="cardapio-titulo">
+  <div class="cardapio__texto">
+    <h2 class="titulo" id="cardapio-titulo" data-titulo>O cardápio <br><span class="cor">da casa.</span></h2>
+    <p class="cardapio__corpo" data-entra>Combos para a pausa do dia, salgados, doces, frappés, sodas italianas e o cardápio especial de Natal. Peça na cafeteria ou pelo delivery.</p>
+    <ul class="cardapio__icones" aria-hidden="true" data-entra>
+      <li style="--x: 6%; --y: 18%; --r: -8deg"><svg><use href="#i-xicara"/></svg></li>
+      <li style="--x: 28%; --y: 2%; --r: 6deg"><svg><use href="#i-cereja"/></svg></li>
+      <li style="--x: 50%; --y: 26%; --r: -4deg"><svg><use href="#i-coracao"/></svg></li>
+      <li style="--x: 72%; --y: 6%; --r: 10deg"><svg><use href="#i-brilho"/></svg></li>
+      <li style="--x: 16%; --y: 62%; --r: 4deg"><svg><use href="#i-flor"/></svg></li>
+      <li style="--x: 40%; --y: 70%; --r: -10deg"><svg><use href="#i-xicara"/></svg></li>
+      <li style="--x: 64%; --y: 58%; --r: 8deg"><svg><use href="#i-cereja"/></svg></li>
+      <li style="--x: 86%; --y: 44%; --r: -6deg"><svg><use href="#i-coracao"/></svg></li>
+    </ul>
+    <div class="cardapio__botoes" data-entra>
+      <button class="botao botao--escuro" type="button" data-ir-precos><span>Ver lista completa</span></button>
+      <a class="botao botao--claro" href="https://wa.me/5514991332535?text=Oi%21%20Pode%20me%20mandar%20o%20card%C3%A1pio%20do%20Coffee%20By%20May%3F" target="_blank" rel="noopener"><span>Pedir o cardápio</span></a>
+    </div>
+  </div>
+
+  <div class="pasta" data-pasta data-entra>
+    <div class="pasta__abas" role="tablist" aria-label="Cardápio">
+      <button class="pasta__aba" role="tab" id="aba-servicos" aria-controls="painel-servicos" aria-selected="true" type="button">Destaques <span class="pasta__conta">8</span></button>
+      <button class="pasta__aba" role="tab" id="aba-precos" aria-controls="painel-precos" aria-selected="false" tabindex="-1" type="button">Lista <span class="pasta__conta">14</span></button>
+    </div>
+    <div class="pasta__corpo">
+      <div class="pasta__painel" role="tabpanel" id="painel-servicos" aria-labelledby="aba-servicos">
+        <ol class="grade" data-vaga="grade">
+          <li class="servico"><div class="servico__foto" data-slot style="--cor: var(--c-chiclete)"></div><p class="servico__nome">Combo 1: meio misto + soda italiana</p><p class="servico__preco">R$ 19,90</p></li>
+          <li class="servico"><div class="servico__foto" data-slot style="--cor: var(--c-cereja)"></div><p class="servico__nome">Soda italiana</p><p class="servico__preco">troque pela Coca-Cola no Combo 2</p></li>
+          <li class="servico"><div class="servico__foto" data-slot style="--cor: var(--c-oliva)"></div><p class="servico__nome">Combo 2: croissant Mediterrâneo + soda italiana</p><p class="servico__preco">R$ 39,90</p></li>
+          <li class="servico"><div class="servico__foto" data-slot style="--cor: var(--c-vinho)"></div><p class="servico__nome">Panetone para presente</p><p class="servico__preco">sob encomenda · [preencher]</p></li>
+          <li class="servico"><div class="servico__foto" data-slot style="--cor: var(--c-tangerina)"></div><p class="servico__nome">Panetone recheado</p><p class="servico__preco">sob encomenda · [preencher]</p></li>
+          <li class="servico"><div class="servico__foto" data-slot style="--cor: var(--c-lilas)"></div><p class="servico__nome">Taça recheada de Natal</p><p class="servico__preco">sob encomenda · [preencher]</p></li>
+          <li class="servico"><div class="servico__foto" data-slot style="--cor: var(--c-garrafa)"></div><p class="servico__nome">Guirlanda de brownie</p><p class="servico__preco">sob encomenda · [preencher]</p></li>
+          <li class="servico"><div class="servico__foto" data-slot style="--cor: var(--c-limao)"></div><p class="servico__nome">Confraternização</p><p class="servico__preco">reserve a data pelo WhatsApp</p></li>
+        </ol>
+      </div>
+      <div class="pasta__painel" role="tabpanel" id="painel-precos" aria-labelledby="aba-precos" hidden>
+        <div class="precos">
+          <div class="precos__grupo">
+            <h3>Combos</h3>
+            <ul>
+              <li><span>Combo 1: meio misto + soda italiana</span><i></i><span>R$ 19,90</span><small></small></li>
+              <li><span>Combo 2: croissant Mediterrâneo + soda italiana</span><i></i><span>R$ 39,90</span><small>soda ou Coca-Cola</small></li>
+              <li><span>Combo 3: café + pão de queijo</span><i></i><span>[preencher]</span><small></small></li>
+            </ul>
+          </div>
+          <div class="precos__grupo">
+            <h3>Salgados</h3>
+            <ul>
+              <li><span>Misto Melt</span><i></i><span>[preencher]</span><small></small></li>
+              <li><span>Croissant Mediterrâneo</span><i></i><span>[preencher]</span><small></small></li>
+              <li><span>Pão com ovo</span><i></i><span>[preencher]</span><small></small></li>
+            </ul>
+          </div>
+          <div class="precos__grupo">
+            <h3>Bebidas</h3>
+            <ul>
+              <li><span>Café espresso</span><i></i><span>[preencher]</span><small></small></li>
+              <li><span>Soda italiana</span><i></i><span>[preencher]</span><small></small></li>
+              <li><span>Frappé</span><i></i><span>[preencher]</span><small></small></li>
+            </ul>
+          </div>
+          <div class="precos__grupo">
+            <h3>Natal, sob encomenda</h3>
+            <ul>
+              <li><span>Panetone recheado</span><i></i><span>[preencher]</span><small></small></li>
+              <li><span>Chocotone</span><i></i><span>[preencher]</span><small></small></li>
+              <li><span>Guirlanda de brownie</span><i></i><span>[preencher]</span><small></small></li>
+              <li><span>Cheesecake de frutas vermelhas</span><i></i><span>[preencher]</span><small></small></li>
+              <li><span>Rosca natalina</span><i></i><span>[preencher]</span><small></small></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
