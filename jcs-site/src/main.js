@@ -1,70 +1,28 @@
+// JCS v2: site leve, sem 3D. Só fonte, revelar ao rolar e o link do WhatsApp com a mensagem pronta.
 import '@fontsource-variable/archivo/standard.css';
-import './styles/tokens.css';
-import './styles/base.css';
-import './sections/nav.css';
-import './sections/botao.css';
-import './sections/cena.css';
-import './sections/secoes.css';
+import './estilo.css';
 
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { CELULAR, REDUZIDO } from './motion/ease.js';
-import { criarScroll } from './motion/smooth.js';
-import { criarGuia } from './motion/guia.js';
-import { scrollbar } from './motion/scrollbar.js';
-import { criarPalco } from './gl/palco.js';
-import { cena } from './motion/cena.js';
-import { abertura } from './motion/abertura.js';
-import { trabalhos } from './motion/trabalhos.js';
-import { parede } from './motion/parede.js';
-import { duvidas } from './motion/duvidas.js';
-import { fecho } from './motion/fecho.js';
-import { nav } from './motion/nav.js';
-import { fotos } from './motion/fotos.js';
+const WA = '5519997128802';
+const linkWA = (texto) => `https://wa.me/${WA}?text=${encodeURIComponent(texto)}`;
 
-document.documentElement.classList.add('js');
-history.scrollRestoration = 'manual';
+document.querySelectorAll('[data-wa]').forEach((a) => {
+  a.href = linkWA(a.dataset.wa || 'Olá, vim pelo site da JCS. Meu carro é: ');
+  a.target = '_blank';
+  a.rel = 'noopener';
+});
 
-async function iniciar() {
-  const lenis = criarScroll();
-  criarGuia({ lenis });
-  scrollbar({ lenis });
-  fotos();
-  duvidas();
-
-  const [palco] = await Promise.all([criarPalco(document.querySelector('.palco'), { celular: CELULAR }), document.fonts.ready]);
-  gsap.ticker.add((_, dt) => palco.quadro(Math.min(dt, 50) / 1000));
-
-  const c = cena(palco);
-  nav({ lenis, cena: c });
-  abertura(palco, c);
-  trabalhos();
-  parede();
-  fecho(palco);
-
-  // o palco só desenha quando a cena presa ou o fecho estão na tela; em cada um, o carro mora numa caixa diferente
-  const e = palco.estado;
-  const secCena = document.querySelector('.cena'), secFecho = document.querySelector('.fecho');
-  const vagas = { hero: document.querySelector('.hero__vaga'), mapa: document.querySelector('.mapa__vaga'), fecho: document.querySelector('.fecho__vaga') };
-  const naTela = (s) => { const r = s.getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; };
-  let ondeAnt = '';
-  function onde() {
-    const nc = naTela(secCena), nf = naTela(secFecho);
-    const agora = nc ? 'cena' : nf ? 'fecho' : '';
-    e.ativo = !!agora;
-    if (agora === ondeAnt) return;
-    ondeAnt = agora;
-    if (agora === 'cena') { e.vagaA = vagas.hero; e.vagaB = vagas.mapa; ScrollTrigger.update(); }
-    if (agora === 'fecho') { e.vagaA = vagas.fecho; e.vagaB = null; e.mistura = 0; e.desenho = 0; e.zona = null; }
-  }
-  gsap.ticker.add(onde, false, true);
-  onde();
-
-  // o brilho da pintura segue o cursor no hero (só mouse)
-  if (!REDUZIDO && matchMedia('(pointer: fine)').matches) {
-    addEventListener('pointermove', (ev) => palco.apontar((ev.clientX / innerWidth) * 2 - 1, (ev.clientY / innerHeight) * 2 - 1), { passive: true });
-  }
-
-  ScrollTrigger.refresh();
+// revelar ao rolar (só opacidade e deslocamento curto; nada preso à rolagem)
+const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const els = document.querySelectorAll('.revela');
+if (reduzido || !('IntersectionObserver' in window)) els.forEach((el) => el.classList.add('is-visivel'));
+else {
+  const io = new IntersectionObserver((ents) => ents.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-visivel'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  els.forEach((el) => io.observe(el));
 }
-iniciar();
+
+// barra do celular some sobre o rodapé, para não cobrir o contato
+const barra = document.querySelector('.barra');
+const rodape = document.querySelector('.rodape');
+if (barra && rodape && 'IntersectionObserver' in window) {
+  new IntersectionObserver(([e]) => barra.classList.toggle('is-oculta', e.isIntersecting)).observe(rodape);
+}
