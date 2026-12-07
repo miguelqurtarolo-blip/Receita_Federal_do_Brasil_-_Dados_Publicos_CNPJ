@@ -67,7 +67,7 @@ ol, ul { list-style: none; }
 /* a peça 3D: por cima da página, transparente, sem roubar clique */
 .peca {
   position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: 5; pointer-events: none;
-  opacity: 0; transition: opacity 0.5s linear;
+  overflow: hidden; contain: strict; opacity: 0; transition: opacity 0.5s linear;
 }
 .peca.is-pronta { opacity: 1; }
 

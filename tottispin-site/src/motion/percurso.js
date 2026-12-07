@@ -34,8 +34,7 @@ function corLinear(texto, padrao) {
 
 export function criarPercurso({ canvas, reduzido = false }) {
   const celular = matchMedia('(max-width: 760px)').matches;
-  const peca = criarPeca(canvas, { dprMax: 2 });
-  peca.material.passos = celular ? 64 : 80;
+  const peca = criarPeca(canvas);
   const N = FORMAS.length;
 
   let paradas = [], vw = 1, vh = 1;
@@ -66,8 +65,7 @@ export function criarPercurso({ canvas, reduzido = false }) {
     // meio da rolagem, e a peça daria um salto a cada vez
     if (innerWidth !== vw) vh = innerHeight;
     vw = innerWidth;
-    peca.medir(canvas.clientWidth, canvas.clientHeight);
-    const max = Math.max(0, document.documentElement.scrollHeight - innerHeight);
+        const max = Math.max(0, document.documentElement.scrollHeight - innerHeight);
     const lista = [];
     for (const el of document.querySelectorAll('[data-vaga]')) {
       const w = el.offsetWidth, h = el.offsetHeight;
@@ -197,15 +195,12 @@ export function criarPercurso({ canvas, reduzido = false }) {
     q = quat.mul(quat.deEuler(iy + balanco[0] + tomba, ix + balanco[1] + giro, 0), q);
     quat.matriz(q, item.rot);
     item.x = x; item.y = y; item.raio = raio; item.alfa = alfa;
+    // sem 3D ao vivo, a volta, o balanço e o mouse viram giro no plano
+    item.ang = rolo + giro * 0.5 + balanco[1] * 0.6 + ix * 0.5 + tomba * 0.3;
 
     const fora = y < -raio * 3 || y > vh + raio * 3;
     peca.desenhar(fora ? [] : [item], borracha);
 
-    // aparelho lento: desenha em menos pixels (uma vez a cada tantos quadros, para não ficar trocando)
-    if (--folga < 0) {
-      lento = lento * 0.9 + dt * 0.1;
-      if (lento > 0.024 && peca.qualidade > 0.56) { peca.definirQualidade(peca.qualidade * 0.8); folga = 120; lento = 0.016; }
-    } else lento = 0.016;
   }
 
   lerMaterial();
