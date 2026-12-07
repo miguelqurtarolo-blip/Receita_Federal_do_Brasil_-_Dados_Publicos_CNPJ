@@ -1,0 +1,68 @@
+<section class="mod" id="modalidades" data-cena aria-labelledby="mod-titulo">
+  <div class="mod__palco" data-palco>
+    <div class="mod__quadro" data-passo-atual="0">
+      <h2 class="rotulo mod__rotulo" id="mod-titulo">Turmas</h2>
+
+      <div class="mod__faixa" aria-hidden="true">
+        <div class="mod__nums">
+          <span class="mod__giga is-ativo"><span>01</span></span>
+          <span class="mod__giga"><span>02</span></span>
+          <span class="mod__giga"><span>03</span></span>
+        </div>
+        <div class="mod__nomes">
+          <span class="mod__giga is-ativo"><span>Início</span></span>
+          <span class="mod__giga"><span>Jovens</span></span>
+          <span class="mod__giga"><span>Adultos</span></span>
+        </div>
+      </div>
+
+      <!-- a peça pousa aqui e troca de forma a cada turma (uma forma por passo, na ordem) -->
+      <span class="vaga vaga--mod" data-vaga="modalidades" data-formas="tenis raquete trofeu" data-preso></span>
+
+      <div class="mod__baixo">
+        <div class="mod__textos">
+          <article class="mod__passo is-ativo">
+            <h3>Para quem está começando</h3>
+            <p>Nunca jogou? A academia mantém turmas regulares e recebe aluno iniciante em qualquer mês do ano. A primeira aula serve para pegar o jeito da raquete, da bola e da quadra.</p>
+          </article>
+          <article class="mod__passo">
+            <h3>Crianças e juvenis</h3>
+            <p>Foi com os juvenis que a Tottispin fez o nome: atletas que chegaram aos 7 anos, aos 12, e cresceram na quadra. Tem lugar para quem quer só brincar de tênis e para quem quer competir.</p>
+          </article>
+          <article class="mod__passo">
+            <h3>Adultos e ranking</h3>
+            <p>Aula para todos os níveis e, para quem gosta de jogo, o Ranking anual da academia, com cinco categorias, do Principiante ao Avançado, e o Interequipes no segundo semestre.</p>
+          </article>
+        </div>
+        <div class="mod__listas">
+          <ul class="mod__lista is-ativo">
+            <li style="--i:0">Entra em qualquer mês</li>
+            <li style="--i:1">Todas as idades</li>
+            <li style="--i:2">Raquete para a aula [preencher]</li>
+            <li style="--i:3">Horários [preencher]</li>
+          </ul>
+          <ul class="mod__lista">
+            <li style="--i:0">Turmas por idade [preencher]</li>
+            <li style="--i:1">Técnica, jogo e torneio</li>
+            <li style="--i:2">Idade mínima [preencher]</li>
+            <li style="--i:3">Horários [preencher]</li>
+          </ul>
+          <ul class="mod__lista">
+            <li style="--i:0">Aula em grupo ou particular [preencher]</li>
+            <li style="--i:1">Ranking com 5 categorias</li>
+            <li style="--i:2">Interequipes Manetoni</li>
+            <li style="--i:3">Das 6h às 22h</li>
+          </ul>
+        </div>
+        <div class="mod__nav">
+          <button class="mod__ir" type="button" data-ir="-1" aria-label="Turma anterior" disabled>
+            <svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3M7 3.5 2.5 8 7 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Anterior</span>
+          </button>
+          <button class="mod__ir" type="button" data-ir="1" aria-label="Próxima turma">
+            <span>Próxima</span><svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,44 @@
+/* Depoimentos: três falas lado a lado, cada uma sob um fio; o kettlebell 3D ao lado do título. */
+.depoimentos__cabeca { position: relative; }
+.vaga--depoimentos {
+  position: absolute; right: calc(70 * var(--su)); top: calc(-104 * var(--su));
+  width: calc(216 * var(--su)); height: calc(216 * var(--su)); --foco: 0.24;
+}
+.depoimentos__grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(40 * var(--su)); }
+.fala { display: flex; flex-direction: column; gap: 28px; padding-top: 22px; border-top: 1px solid var(--fio); }
+.fala blockquote { font-size: 20px; line-height: 1.4; letter-spacing: -0.005em; flex: 1; }
+.fala blockquote::before { content: '“'; display: block; height: 0.5em; margin-bottom: 0.1em; font: 800 64px/1 var(--f-display); color: var(--acento); }
+html[data-tema='brasa'] .fala blockquote::before { color: var(--tinta); }
+.fala figcaption { display: grid; gap: 2px; }
+.fala figcaption b { font-size: 15px; font-weight: 600; }
+.fala figcaption span { font-size: 13px; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: var(--apoio); }
+@media (max-width: 900px) {
+  .depoimentos__grade { grid-template-columns: 1fr; gap: 26px; }
+  .fala { gap: 18px; }
+}
+@media (max-width: 760px) {
+  .depoimentos__cabeca { padding-right: 104px; }
+  .vaga--depoimentos { right: -8px; top: -30px; width: 108px; height: 108px; --foco: 0.2; }
+  .fala blockquote { font-size: 18px; }
+}
+/* Os cartões contam fatos da academia (sem aspas) e uma foto larga abre a seção */
+.fala--fato blockquote::before { content: none; }
+.fala__data { font-size: 13px; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: var(--acento); margin-bottom: -14px; }
+.comunidade__foto { margin-bottom: calc(44 * var(--su)); }
+.comunidade__foto .foto__quadro { aspect-ratio: 16 / 9; }
+.comunidade__foto img { object-position: 50% 68%; filter: none; }
+.comunidade__nota { margin-top: calc(40 * var(--su)); font-size: 15px; color: var(--apoio); }
+@media (max-width: 760px) { .comunidade__foto .foto__quadro { aspect-ratio: 4 / 3; } .fala__data { margin-bottom: -6px; } }
+
+/* Tottispin: torneios e avaliações usam a mesma seção, com o troféu e a medalha 3D ao lado do título */
+.depoimentos .secao__cabeca .secao__sub { max-width: 46ch; }
+.vaga--avaliacoes {
+  position: absolute; right: calc(70 * var(--su)); top: calc(-104 * var(--su));
+  width: calc(216 * var(--su)); height: calc(216 * var(--su)); --foco: 0.24;
+}
+.avaliacoes .comunidade__foto img { object-position: 50% 40%; }
+.torneios .comunidade__foto img { object-position: 50% 45%; }
+@media (max-width: 760px) {
+  .avaliacoes .depoimentos__cabeca { padding-right: 104px; }
+  .vaga--avaliacoes { right: -8px; top: -30px; width: 108px; height: 108px; --foco: 0.2; }
+}

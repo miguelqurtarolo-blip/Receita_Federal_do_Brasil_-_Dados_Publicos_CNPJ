@@ -1,0 +1,46 @@
+<section class="contato secao" id="contato" data-fecho>
+  <div class="miolo contato__miolo">
+    <header class="contato__cabeca">
+      <h2 class="titulo contato__titulo"><span class="mascara"><span class="sobe">A primeira bola</span></span><span class="mascara"><span class="sobe" style="--i:1">é na quadra</span></span></h2>
+      <p class="secao__sub marco" style="--i:2">Escolha a turma e o período. O pedido sai pronto no WhatsApp da academia, e o horário é combinado por lá. Prefere ligar? (19) 3424-4037.</p>
+      <span class="vaga vaga--contato" data-vaga="contato" data-forma="tenis" data-pose="-18 30 8" data-voo="0.6 1"></span>
+    </header>
+    <form class="pedido marco" style="--i:2" novalidate>
+      <div class="pedido__campos">
+        <label class="campo">
+          <span class="campo__rotulo">Seu nome</span>
+          <input type="text" name="nome" autocomplete="name" required placeholder="Como a gente chama você">
+          <span class="campo__erro" aria-live="polite"></span>
+        </label>
+        <label class="campo">
+          <span class="campo__rotulo">WhatsApp</span>
+          <input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" required placeholder="(00) 00000-0000">
+          <span class="campo__erro" aria-live="polite"></span>
+        </label>
+        <fieldset class="escolha">
+          <legend class="campo__rotulo">Turma</legend>
+          <div class="escolha__opcoes">
+            <label><input type="radio" name="modalidade" value="para iniciante" checked><span>Iniciante</span></label>
+            <label><input type="radio" name="modalidade" value="para criança ou juvenil"><span>Criança ou juvenil</span></label>
+            <label><input type="radio" name="modalidade" value="para adulto"><span>Adulto</span></label>
+            <label><input type="radio" name="modalidade" value="ranking"><span>Ranking</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="escolha">
+          <legend class="campo__rotulo">Período</legend>
+          <div class="escolha__opcoes">
+            <label><input type="radio" name="periodo" value="Manhã" checked><span>Manhã</span></label>
+            <label><input type="radio" name="periodo" value="Tarde"><span>Tarde</span></label>
+            <label><input type="radio" name="periodo" value="Noite"><span>Noite</span></label>
+          </div>
+        </fieldset>
+        <button class="botao botao--cheio botao--largo" type="submit">Agendar aula experimental<svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      </div>
+      <div class="pedido__feito" role="status" aria-hidden="true">
+        <p class="pedido__feito-titulo">Pedido pronto</p>
+        <p class="pedido__feito-texto">Envie a mensagem que abriu no WhatsApp. A academia responde por lá para combinar o horário.</p>
+        <button class="elo pedido__de-novo" type="button"><span>Fazer outro pedido</span></button>
+      </div>
+    </form>
+  </div>
+</section>
