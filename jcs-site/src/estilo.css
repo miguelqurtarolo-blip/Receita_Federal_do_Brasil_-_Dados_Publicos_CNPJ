@@ -72,30 +72,33 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero__titulo { font-size: clamp(36px, 5vw, 68px); margin-top: 14px; }
 .hero__titulo em { font-style: normal; color: #8fb0ff; }
 .hero__sub { margin-top: 18px; font-size: clamp(17px, 1.7vw, 21px); color: rgba(255, 255, 255, 0.8); max-width: 44ch; }
+.so-cel { display: none; }
+@media (max-width: 900px) { .so-desk { display: none; } .so-cel { display: inline; } }
 .hero__acoes { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
 .hero__foto { position: relative; aspect-ratio: 4 / 5; border-radius: var(--raio); background: var(--grafite) center / cover no-repeat; overflow: hidden; }
 .hero__foto::after { content: "Foto da oficina, do Instagram da JCS"; position: absolute; left: 12px; bottom: 12px; font-size: 12px; background: rgba(0, 0, 0, 0.55); padding: 4px 8px; border-radius: 6px; }
-.provas { margin-top: 36px; display: grid; grid-template-columns: repeat(4, minmax(0, max-content)); gap: 12px 28px; justify-content: start; }
-.prova { max-width: 150px; }
+.provas { margin-top: 36px; display: grid; grid-template-columns: repeat(3, minmax(0, max-content)); gap: 12px 32px; justify-content: start; }
+.prova { max-width: 170px; }
 .prova b { display: block; white-space: nowrap; font-size: clamp(18px, 1.6vw, 22px); font-stretch: 125%; font-weight: 850; }
 .prova span { font-size: 14px; color: rgba(255, 255, 255, 0.7); }
 @media (max-width: 900px) {
   .hero__grade { grid-template-columns: 1fr; }
   .hero__foto { aspect-ratio: 16 / 11; order: -1; }
-  .provas { grid-template-columns: 1fr 1fr; }
-  .hero__acoes .botao { flex: 1 1 100%; }
+  .provas { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 16px; }
+  .prova b { font-size: 16px; font-stretch: 100%; letter-spacing: -0.01em; }
+  .prova span { font-size: 13px; }
+  .hero__acoes .botao { flex: 1 1 40%; padding: 0 14px; font-size: 15px; }
+  .hero__acoes .botao--wa { flex-basis: 100%; }
 }
 
 /* 2. sintomas */
 .sintomas { background: var(--papel); }
 .sintomas__grade { margin-top: 36px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-.sintoma { display: flex; flex-direction: column; gap: 10px; padding: 22px; background: var(--branco); border: 1px solid var(--linha); border-radius: var(--raio); transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; }
+.sintoma { display: flex; flex-direction: column; gap: 8px; padding: 22px; background: var(--branco); border: 1px solid var(--linha); border-radius: var(--raio); transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; }
 .sintoma__icone { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--azul-claro); color: var(--azul); }
 .sintoma__icone svg { width: 24px; height: 24px; }
 .sintoma h3 { font-size: 19px; line-height: 1.2; font-weight: 800; }
 .sintoma p { font-size: 15px; color: var(--cinza); }
-.sintoma__faz { font-size: 14px; color: var(--tinta) !important; }
-.sintoma__faz b { color: var(--azul); }
 .sintoma__wa { margin-top: auto; padding-top: 8px; font-weight: 700; font-size: 15px; color: var(--azul); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
 .sintoma__wa::after { content: "→"; transition: transform 0.2s; }
 @media (hover: hover) {
@@ -104,7 +107,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .sintomas__outro { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; font-size: 17px; }
 @media (max-width: 1080px) { .sintomas__grade { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .sintomas__grade { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  .sintomas__grade { grid-template-columns: 1fr; gap: 10px; margin-top: 28px; }
+  .sintoma { display: grid; grid-template-columns: 40px 1fr; column-gap: 14px; row-gap: 2px; padding: 16px; }
+  .sintoma__icone { width: 40px; height: 40px; grid-row: span 3; }
+  .sintoma h3 { font-size: 17px; }
+  .sintoma p { font-size: 14px; }
+  .sintoma__wa { padding-top: 2px; min-height: 36px; font-size: 14px; }
+}
 
 /* 3. como funciona */
 .passos { background: var(--azul); color: var(--branco); }
@@ -137,15 +147,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .nota b { font-size: clamp(48px, 6vw, 72px); font-stretch: 125%; font-weight: 900; line-height: 1; }
 .nota span { font-size: 15px; color: rgba(255, 255, 255, 0.75); }
 .estrelas { color: #ffc24a; letter-spacing: 2px; font-size: 20px; }
-.avaliacoes { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.avaliacoes { margin-top: 28px; display: grid; grid-template-columns: repeat(2, 1fr); max-width: 900px; gap: 14px; }
 .avaliacao { padding: 22px; border-radius: var(--raio); background: var(--grafite); border: 1px solid rgba(255, 255, 255, 0.1); }
 .avaliacao p { font-size: 18px; line-height: 1.4; }
 .avaliacao small { display: block; margin-top: 12px; font-size: 13px; color: rgba(255, 255, 255, 0.6); }
 .historia { margin-top: clamp(56px, 8vw, 96px); display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
 .historia__foto { aspect-ratio: 720 / 860; border-radius: var(--raio); background: var(--grafite) center / cover no-repeat; }
 .historia__texto p { margin-top: 16px; font-size: 18px; color: rgba(255, 255, 255, 0.82); max-width: 52ch; }
-.valores { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
-.valores li { padding: 8px 14px; border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 999px; font-size: 14px; font-weight: 700; }
 @media (max-width: 900px) { .avaliacoes, .historia { grid-template-columns: 1fr; } .historia__foto { max-height: 70vh; } }
 
 /* 6. serviços */
@@ -159,14 +167,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* 7. prático */
 .pratico { background: var(--branco); }
-.pratico__grade { margin-top: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.pratico__grade { margin-top: 36px; }
 .cartao { padding: 26px; border-radius: var(--raio); background: var(--papel); }
-.cartao dl { margin: 0; display: grid; gap: 16px; }
+.cartao dl { margin: 0; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 20px 56px; }
 .cartao dt { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cinza); }
 .cartao dd { margin: 4px 0 0; font-size: 18px; }
 .cartao__acoes { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
 .botao--escuro { background: var(--tinta); color: var(--branco); }
-@media (max-width: 800px) { .pratico__grade { grid-template-columns: 1fr; } }
+@media (max-width: 800px) { .cartao dl { grid-template-columns: 1fr; } }
 
 /* 8. dúvidas */
 .duvidas__lista { margin-top: 32px; display: grid; gap: 10px; max-width: 860px; }
