@@ -1,69 +1,35 @@
-<section class="mod" id="modalidades" data-cena aria-labelledby="mod-titulo">
-  <div class="mod__palco" data-palco>
-    <div class="mod__quadro" data-passo-atual="0">
-      <h2 class="rotulo mod__rotulo" id="mod-titulo">Modalidades</h2>
-
-      <div class="mod__faixa" aria-hidden="true">
-        <div class="mod__nums">
-          <span class="mod__giga is-ativo"><span>01</span></span>
-          <span class="mod__giga"><span>02</span></span>
-          <span class="mod__giga"><span>03</span></span>
+<section class="turmas secao" id="modalidades">
+  <div class="miolo">
+    <header class="secao__cabeca turmas__cabeca">
+      <p class="rotulo marco">Modalidades</p>
+      <h2 class="titulo"><span class="mascara"><span class="sobe">Um tatame,</span></span><span class="mascara"><span class="sobe" style="--i:1">três caminhos</span></span></h2>
+      <p class="secao__sub marco" style="--i:2">Do adulto que nunca treinou ao atleta de campeonato, e das crianças à luta em pé. Cada turma com o seu ritmo.</p>
+    </header>
+    <div class="turmas__grade">
+      <article class="turma marco" style="--i:0">
+        <div class="turma__foto"><img src="./fotos/aula.webp" alt="Felipe Amorim ensinando uma posição no tatame" width="900" height="1200" loading="lazy" decoding="async"></div>
+        <div class="turma__corpo">
+          <p class="turma__num">01</p>
+          <h3>Jiu-jitsu adulto</h3>
+          <p>Fundamentos para quem está começando e treino forte para quem compete, com o Felipe no tatame. Mulheres são bem-vindas.</p>
         </div>
-        <div class="mod__nomes">
-          <span class="mod__giga is-ativo"><span>Adulto</span></span>
-          <span class="mod__giga"><span>Kids</span></span>
-          <span class="mod__giga"><span>Boxe</span></span>
+      </article>
+      <article class="turma turma--kids marco" style="--i:1">
+        <div class="turma__foto turma__foto--tipo" aria-hidden="true"><span>Kids</span></div>
+        <div class="turma__corpo">
+          <p class="turma__num">02</p>
+          <h3>Jiu-jitsu kids</h3>
+          <p>Turma própria para crianças, com disciplina, respeito e coordenação. A primeira graduação da turma foi em novembro de 2026.</p>
         </div>
-      </div>
-
-      <!-- a peça pousa aqui e troca de forma a cada modalidade (uma forma por passo, na ordem) -->
-      <span class="vaga vaga--mod" data-vaga="modalidades" data-formas="faixa escudo luva" data-preso></span>
-
-      <div class="mod__baixo">
-        <div class="mod__textos">
-          <article class="mod__passo is-ativo">
-            <h3>Jiu-jitsu adulto</h3>
-            <p>Do primeiro dia no tatame ao atleta de campeonato, com o Felipe na beira do tatame. Quem nunca treinou começa pela base: postura, quedas, defesa e saída de baixo.</p>
-          </article>
-          <article class="mod__passo">
-            <h3>Jiu-jitsu kids</h3>
-            <p>Turma própria para crianças, com disciplina, respeito e coordenação antes de qualquer competição. Em novembro de 2026, o CT fez a primeira graduação da turma kids.</p>
-          </article>
-          <article class="mod__passo">
-            <h3>Muay thai e boxe</h3>
-            <p>Desde outubro de 2026, com o professor Matheus, da Impact Fight. Aulas às segundas e quintas, às 19h.</p>
-          </article>
+      </article>
+      <article class="turma marco" style="--i:2">
+        <div class="turma__foto"><img src="./fotos/muaythai.webp" alt="Turma de muay thai e boxe no CT" width="900" height="1125" loading="lazy" decoding="async"></div>
+        <div class="turma__corpo">
+          <p class="turma__num">03</p>
+          <h3>Muay thai e boxe</h3>
+          <p>Com o professor Matheus, da Impact Fight, às segundas e quintas, às 19h. Condicionamento, técnica e luta em pé.</p>
         </div>
-        <div class="mod__listas">
-          <ul class="mod__lista is-ativo">
-            <li style="--i:0">Para quem nunca treinou</li>
-            <li style="--i:1">Do começo ao competidor</li>
-            <li style="--i:2">Graduação de faixas</li>
-            <li style="--i:3">Mulheres são bem-vindas</li>
-            <li style="--i:4">Horários [preencher]</li>
-          </ul>
-          <ul class="mod__lista">
-            <li style="--i:0">Turma só de crianças</li>
-            <li style="--i:1">Graduação própria</li>
-            <li style="--i:2">Idade mínima [preencher]</li>
-            <li style="--i:3">Horários [preencher]</li>
-          </ul>
-          <ul class="mod__lista">
-            <li style="--i:0">Muay thai</li>
-            <li style="--i:1">Boxe</li>
-            <li style="--i:2">Prof. Matheus, Impact Fight</li>
-            <li style="--i:3">Seg e qui, 19h</li>
-          </ul>
-        </div>
-        <div class="mod__nav">
-          <button class="mod__ir" type="button" data-ir="-1" aria-label="Modalidade anterior" disabled>
-            <svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3M7 3.5 2.5 8 7 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Anterior</span>
-          </button>
-          <button class="mod__ir" type="button" data-ir="1" aria-label="Próxima modalidade">
-            <span>Próxima</span><svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-          </button>
-        </div>
-      </div>
+      </article>
     </div>
   </div>
 </section>
