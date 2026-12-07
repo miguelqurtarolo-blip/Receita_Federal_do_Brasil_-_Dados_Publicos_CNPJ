@@ -1,0 +1,67 @@
+/* Arquitetura: a moldura de linho com as duas janelas por cima da foto presa */
+.arq { position: relative; z-index: 1; background: var(--claro); }
+.arq__area { position: relative; height: calc(3.6 * var(--vh)); }
+.arq__tela { position: sticky; top: 0; height: var(--vh); overflow: clip; }
+.arq__palco { position: absolute; inset: 0; color: var(--fg); transform-origin: 50% 0; will-change: transform; }
+.arq__fundo { position: absolute; inset: 0; overflow: clip; }
+.arq__foto { position: absolute; inset: 0 0 auto; height: 110%; object-fit: cover; } /* sobra embaixo para a foto subir com a tela presa */
+.arq__veu { position: absolute; inset: auto 0 0; height: 60%; background: linear-gradient(rgb(0 0 0 / 0), rgb(0 0 0 / 0.45)); }
+.arq__textos { position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding-top: calc(48 * var(--u)); padding-bottom: calc(64 * var(--u)); }
+.arq__topo { display: flex; flex-direction: column; gap: calc(28 * var(--u)); }
+.arq__titulo { white-space: nowrap; line-height: 0.8; text-align: center; margin-inline: calc(-0.5 * var(--m)); }
+.arq__sub { grid-column: 4 / 8; }
+.arq__pe { align-items: end; }
+.arq__citacao { grid-column: 2 / 6; display: flex; flex-direction: column; gap: calc(48 * var(--u)); }
+.arq__frase .h5 { line-height: 1.04; }
+.arq__autor { display: flex; flex-direction: column; margin-left: calc(var(--cel) + var(--g)); }
+.arq__autor .leve { opacity: 0.8; }
+.arq__botao { grid-column: 8 / 10; justify-self: center; }
+
+.arq__janelas { position: absolute; inset: 0; z-index: 3; pointer-events: none; transform-origin: 50% 50%; will-change: transform; }
+.arq__painel { position: absolute; top: 0; bottom: 0; width: 50.05%; background: var(--claro); }
+.arq__painel--e { left: 0; }
+.arq__painel--d { right: 0; }
+.flor--arq-e { width: calc(560 * var(--u)); left: calc(-150 * var(--u) - var(--m)); bottom: calc(-170 * var(--u)); rotate: -140deg; }
+.flor--arq-d { width: calc(380 * var(--u)); right: calc(-90 * var(--u) - var(--m)); bottom: calc(-110 * var(--u)); rotate: 58deg; }
+
+.arq__marca { position: absolute; left: 0; right: 0; pointer-events: none; }
+.arq__marca--janelas { top: 0; height: calc(1.45 * var(--vh)); }
+.arq__marca--foto { top: calc(1.45 * var(--vh)); bottom: 0; }
+
+@media (max-width: 991px) {
+  .arq__janelas, .arq__marca--janelas { display: none; }
+  .arq__marca--foto { top: 0; }
+  .arq__area { height: auto; }
+  .arq__tela { position: relative; height: calc(1.25 * var(--vh)); }
+  .arq__foto { height: 100%; }
+  .arq__citacao { grid-column: 1 / -1; }
+  .arq__autor { margin-left: 0; }
+  .arq__botao { grid-column: 1 / -1; justify-self: start; margin-top: 24px; }
+  .arq__sub { grid-column: 1 / -1; }
+}
+
+/* Sanfona */
+.sanfona { position: relative; z-index: 1; background: var(--claro); color: var(--fg); overflow: clip; }
+.sanfona__corpo { position: relative; z-index: 2; }
+.sanfona__folga { height: calc(48 * var(--u)); }
+.sanfona__folga--m { height: calc(64 * var(--u)); }
+.sanfona__folga--g { height: calc(160 * var(--u)); }
+.sanfona__rotulo { grid-column: 4 / 8; }
+.sanfona__lista { grid-column: 2 / 10; display: flex; flex-direction: column; }
+.item { transition: opacity var(--dur-m) var(--out); }
+:where(html:not(.is-scrolling):not(.toque)) .sanfona__lista:has(.item__botao:hover) .item:not(:has(.item__botao:hover)):not(.is-aberto) { opacity: 0.2; }
+.item__botao { width: 100%; display: flex; justify-content: center; align-items: flex-start; gap: 6px; padding: 4px 0; color: var(--fg); }
+.item__nome { line-height: 1; }
+.item__icone { display: block; width: 18px; height: 18px; margin-top: 0.06em; }
+.item__icone svg { width: 100%; height: 100%; rotate: 0deg; }
+.item__conteudo { height: 0; overflow: hidden; }
+.item__dentro { display: flex; flex-direction: column; align-items: center; gap: calc(32 * var(--u)); padding: calc(32 * var(--u)) 0 calc(48 * var(--u)); }
+.item__dentro .p1 { max-width: 520px; }
+.item__fio { display: block; width: min(100%, calc(6 * var(--cel) + 5 * var(--g))); height: 1px; background: var(--linha); }
+.flor--sanfona { width: calc(520 * var(--u)); top: calc(-40 * var(--u)); right: calc(-150 * var(--u) - var(--m)); rotate: 45deg; }
+
+@media (max-width: 991px) {
+  .sanfona__rotulo, .sanfona__lista { grid-column: 1 / -1; }
+  .flor--sanfona { width: calc(200 * var(--u)); top: calc(-60 * var(--u)); right: calc(-90 * var(--u)); }
+  .sanfona__folga--g { height: calc(120px + env(safe-area-inset-bottom)); }
+}

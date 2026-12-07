@@ -1,0 +1,59 @@
+/* Cartões dos pinos: seguem o cursor no computador, sobem como folha no celular */
+.dicas { position: fixed; inset: 0; z-index: 1500; pointer-events: none; }
+.dicas__fundo { position: absolute; inset: 0; display: none; background: rgb(0 0 0 / 0.45); pointer-events: auto; }
+.dica { position: absolute; left: 0; top: 0; visibility: hidden; }
+.dica.is-ativa, .dica.is-folha { visibility: visible; }
+.dica__cartao {
+  --tip-x: 28px;
+  --tip-y: -50%;
+  position: relative;
+  width: calc(2 * var(--cel) + 2 * var(--g));
+  min-width: 250px;
+  aspect-ratio: 4 / 5;
+  padding: calc(24 * var(--u));
+  min-height: 0;
+  border-radius: 4px;
+  background: var(--claro);
+  color: var(--fg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  transform: translateX(var(--tip-x)) translateY(var(--tip-y));
+  scale: 0.8;
+  opacity: 0;
+  transition: scale var(--dur-s) var(--in), opacity var(--dur-s) var(--in);
+  box-shadow: 0 36px 36px rgb(0 0 0 / 0.07), 0 9px 20px rgb(0 0 0 / 0.08), 0 81px 48px rgb(0 0 0 / 0.04);
+}
+.dica.is-ativa .dica__cartao { scale: 1; opacity: 1; transition: scale var(--dur-m) var(--out), opacity var(--dur-m) var(--out), transform var(--dur-m) var(--out); }
+.dica.is-esquerda .dica__cartao { --tip-x: calc(-100% - 20px); }
+.dica__titulo, .dica__texto { position: relative; z-index: 1; }
+.dica__titulo { padding: 8px 8px 0; }
+.dica__texto { padding: 0 8px 8px; }
+.dica__fecha { display: none; position: absolute; right: 14px; top: 14px; z-index: 2; width: 40px; height: 40px; place-items: center; }
+.dica__fecha svg { width: 14px; height: 14px; rotate: 45deg; }
+
+/* moldura dos cartões: fio com os quatro cantos cavados em quarto de círculo */
+.moldura { position: absolute; inset: 8px; border: 1px solid var(--linha); border-radius: 0; pointer-events: none; z-index: 0; }
+.moldura i { position: absolute; width: 16px; height: 16px; overflow: hidden; }
+.moldura i::before { content: ''; position: absolute; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--linha); background: var(--bg); }
+.moldura i:nth-child(1) { left: -1px; top: -1px; } .moldura i:nth-child(1)::before { left: -16px; top: -16px; }
+.moldura i:nth-child(2) { right: -1px; top: -1px; } .moldura i:nth-child(2)::before { right: -16px; top: -16px; }
+.moldura i:nth-child(3) { left: -1px; bottom: -1px; } .moldura i:nth-child(3)::before { left: -16px; bottom: -16px; }
+.moldura i:nth-child(4) { right: -1px; bottom: -1px; } .moldura i:nth-child(4)::before { right: -16px; bottom: -16px; }
+
+/* celular: a folha */
+.dicas.is-folha { pointer-events: auto; }
+.dica.is-folha { position: fixed; left: 0; right: 0; bottom: 0; top: auto; transform: none !important; display: none; }
+.dica.is-folha .dica__cartao {
+  width: auto;
+  margin: 12px;
+  aspect-ratio: auto;
+  min-height: min(52vh, 420px);
+  transform: none;
+  scale: 1;
+  opacity: 1;
+  transition: none;
+  padding: 28px 24px;
+}
+.dica.is-folha .dica__fecha { display: grid; }

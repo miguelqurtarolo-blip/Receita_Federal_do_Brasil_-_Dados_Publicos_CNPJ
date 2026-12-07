@@ -1,0 +1,88 @@
+/* Tokens da Solua. Tudo em papéis (fundo, seção, tinta...), nunca pelo nome da cor: ?tema= troca a paleta inteira.
+   Unidade de desenho --u: 1 px de um quadro de 1600 de largura. Acompanha a tela até 1600 e para aí (não cresce em
+   tela grande); no celular, quadro de 416. */
+
+:root {
+  /* paleta "mata" (padrão): verde da mata, areia, linho */
+  /* May Golden Club: azul-marinho do clube, areia, linho e o dourado da marca */
+  --escuro: #14203a;
+  --secao: #ece1cb;
+  --claro: #f7f3ea;
+  --tinta: #16223b;
+  --branco: #ffffff;
+  --acento: #b8913f;
+  --tinta-rgb: 22 34 59;
+
+  --u: min(calc(100vw / 1600), 1px);
+  --vh: 100svh; /* o JS troca pela altura real da janela (fixa enquanto a barra do celular mexe) */
+  --m: calc(48 * var(--u)); /* margem lateral */
+  --g: calc(16 * var(--u)); /* vão da grade */
+  --cel: calc((100vw - 2 * var(--m) - 9 * var(--g)) / 10); /* uma coluna das 10 */
+  --cel-v: calc(96 * var(--u));
+  --raio-arco: 50vw; /* o semicírculo do topo das seções em arco */
+
+  --display: 'Imbue Variable', 'Didot', 'Bodoni 72', serif;
+  --script: 'Imperial Script', 'Snell Roundhand', cursive;
+  --sans: 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif;
+
+  /* curvas da casa (as mesmas do motion, em CSS) */
+  --io: cubic-bezier(0.76, 0, 0.24, 1);
+  --out: cubic-bezier(0.25, 1, 0.5, 1);
+  --in: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --dur-s: 0.45s;
+  --dur-m: 0.85s;
+  --dur-l: 1.3s;
+}
+
+html[data-tema='mar'] {
+  --escuro: #0d2333;
+  --secao: #dce5e2;
+  --claro: #f5f4ef;
+  --tinta: #10283a;
+  --acento: #c96a3a;
+  --tinta-rgb: 16 40 58;
+}
+html[data-tema='terra'] {
+  --escuro: #33160e;
+  --secao: #ecd9c5;
+  --claro: #f8f2ea;
+  --tinta: #2b1810;
+  --acento: #2f5a44;
+  --tinta-rgb: 43 24 16;
+}
+html[data-tema='noite'] {
+  --escuro: #111317;
+  --secao: #dcd6cb;
+  --claro: #f3f1ec;
+  --tinta: #15171b;
+  --acento: #b38a4d;
+  --tinta-rgb: 21 23 27;
+}
+
+@media (max-width: 991px) {
+  :root {
+    --u: min(calc(100vw / 416), 1.6px);
+    --m: calc(24 * var(--u));
+    --g: calc(16 * var(--u));
+    --cel: calc((100vw - 2 * var(--m) - 3 * var(--g)) / 4);
+    --cel-v: calc(80 * var(--u));
+  }
+}
+
+/* superfícies: cada uma diz a cor do texto e das linhas (o topo fixo copia a da seção que passa atrás dele) */
+.t-foto { --fg: var(--branco); --fg-2: rgb(255 255 255 / 0.72); --linha: rgb(255 255 255 / 0.35); --bg: var(--escuro); }
+.t-escuro { --fg: var(--claro); --fg-2: color-mix(in srgb, var(--claro) 70%, transparent); --linha: color-mix(in srgb, var(--claro) 28%, transparent); --bg: var(--escuro); }
+.t-claro { --fg: var(--tinta); --fg-2: rgb(var(--tinta-rgb) / 0.64); --linha: rgb(var(--tinta-rgb) / 0.18); --bg: var(--claro); }
+.t-secao { --fg: var(--tinta); --fg-2: rgb(var(--tinta-rgb) / 0.64); --linha: rgb(var(--tinta-rgb) / 0.2); --bg: var(--secao); }
+
+/* May Golden Club: sem as flores de flamboyant da demo (não são do clube) */
+.flor { display: none !important; }
+.hero__meio { flex: none; white-space: nowrap; opacity: .9; }
+@media (max-width: 991px) {
+  .rodape__end, .rodape__info { max-width: 100%; min-width: 0; }
+  .rodape__end p, .rodape__info p, .rodape__info a { white-space: normal; overflow-wrap: anywhere; }
+  .rodape__end p { text-align: center; }
+  .rodape__end .nav-item__txt { white-space: normal; text-align: center; }
+  .fecho__foto { object-position: 24% 50%; }
+}

@@ -1,0 +1,89 @@
+/* O litoral do alto */
+.local { position: relative; z-index: 1; color: var(--fg); background: var(--claro); }
+.local__fundo { position: relative; overflow: clip; }
+.local__img { will-change: transform; }
+.local__foto { width: 100%; height: auto; transform-origin: 50% 100%; }
+.local__veu { position: absolute; left: 0; right: 0; pointer-events: none; }
+.local__veu--topo { top: -1px; height: 34%; background: linear-gradient(var(--claro) 0%, color-mix(in srgb, var(--claro) 55%, transparent) 38%, transparent 100%); }
+.local__veu--pe { bottom: 0; height: 45%; background: linear-gradient(rgb(0 0 0 / 0), rgb(0 0 0 / 0.38)); }
+.local__nuvens { position: absolute; left: 0; right: 0; top: calc(-140 * var(--u)); height: 46%; pointer-events: none; overflow: clip; }
+.nuvens { position: absolute; left: 0; right: 0; overflow: visible; }
+.nuvens__trilho { display: flex; width: max-content; animation: nuvens-correm 40s linear infinite; animation-play-state: paused; }
+.local.is-visivel .nuvens__trilho { animation-play-state: running; will-change: transform; }
+.nuvens__trilho img { flex: none; height: 100%; width: auto; max-width: none; }
+.nuvens--1 { top: 0; height: calc(330 * var(--u)); opacity: 0.95; }
+.nuvens--1 .nuvens__trilho { height: 100%; animation-duration: 46s; }
+.nuvens--2 { top: calc(130 * var(--u)); height: calc(250 * var(--u)); opacity: 0.85; }
+.nuvens--2 .nuvens__trilho { height: 100%; animation-duration: 34s; animation-delay: -12s; }
+.nuvens--2 img { transform: scaleX(-1); }
+.nuvens--3 { top: calc(260 * var(--u)); height: calc(170 * var(--u)); opacity: 0.7; }
+.nuvens--3 .nuvens__trilho { height: 100%; animation-duration: 26s; animation-delay: -7s; }
+@keyframes nuvens-correm { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+.local__info { position: absolute; inset: auto 0 calc(96 * var(--u)); z-index: 2; }
+.local__desc { width: calc(2 * var(--cel) + var(--g)); margin-left: calc(var(--cel) + var(--g)); display: flex; flex-direction: column; gap: 8px; }
+.local__linha { height: calc(120 * var(--u)); margin-bottom: 24px; display: flex; }
+.local__linha .linha-v { margin-inline: 0; }
+.local__tampa {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  z-index: 3;
+  height: var(--m);
+  background: var(--secao);
+  clip-path: polygon(var(--m) 0, calc(100% - var(--m)) 0, 100% 101%, 0 101%);
+}
+
+/* Tipos de residência */
+.tipos { position: relative; z-index: 1; background: var(--secao); color: var(--fg); }
+.tipos__slider { position: relative; height: var(--vh); }
+.tipos__slide {
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-template-rows: 1fr auto auto;
+  column-gap: var(--g);
+  padding-top: calc(48 * var(--u));
+  padding-bottom: calc(96 * var(--u));
+}
+.slide.is-atual.tipos__slide, .slide.is-saindo.tipos__slide { display: grid; }
+.tipos__foto { grid-column: 4 / 8; grid-row: 1 / 3; justify-self: center; width: calc(3 * var(--cel) + 2 * var(--g)); height: 100%; max-height: calc(var(--vh) * 0.68); align-self: start; }
+.tipos__foto .img-w { height: 100%; }
+.tipos__dados { grid-column: 2 / 4; grid-row: 1; align-self: center; display: flex; flex-direction: column; gap: calc(32 * var(--u)); margin: 0; }
+.tipos__dado { display: flex; flex-direction: column; gap: 8px; }
+.tipos__dado dd { margin: 0; white-space: nowrap; }
+.tipos__lado { grid-column: 8 / 10; grid-row: 1; align-self: center; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; max-width: 320px; }
+.tipos__nome { grid-column: 1 / -1; grid-row: 2; align-self: end; position: relative; z-index: 2; margin-top: calc(-0.42em); white-space: nowrap; }
+.tipos__pag { position: absolute; left: 0; right: 0; bottom: calc(28 * var(--u)); z-index: 3; }
+
+/* O tamanho das casas */
+.info { position: relative; z-index: 1; background: var(--secao); color: var(--fg); overflow: clip; }
+.info__corpo { position: relative; z-index: 2; padding-top: calc(48 * var(--u)); padding-bottom: calc(96 * var(--u)); display: flex; flex-direction: column; }
+.info__folga { height: calc(48 * var(--u)); }
+.info__folga--g { height: calc(140 * var(--u)); }
+.info__rotulo { grid-column: 4 / 8; }
+.info__lead { grid-column: 2 / 10; }
+.info__desc { grid-column: 4 / 8; max-width: 420px; justify-self: center; }
+.info__simbolo { display: flex; justify-content: center; margin-top: calc(32 * var(--u)); }
+.flor--info { left: calc(-110 * var(--u) - var(--m)); bottom: calc(-60 * var(--u)); scale: 1 -1; width: calc(460 * var(--u)); }
+
+@media (max-width: 991px) {
+  .local__foto { height: calc(1.1 * var(--vh)); object-fit: cover; }
+  .local__nuvens { top: calc(-60 * var(--u)); height: 30%; }
+  .nuvens--1 { height: calc(170 * var(--u)); }
+  .nuvens--2 { top: calc(70 * var(--u)); height: calc(130 * var(--u)); }
+  .nuvens--3 { top: calc(130 * var(--u)); height: calc(90 * var(--u)); }
+  /* no celular, o canto de baixo é do texto e do selo fixo: a flor entra pelo canto de cima, à direita */
+  .flor--info { width: calc(190 * var(--u)); left: auto; right: calc(-72 * var(--u)); bottom: auto; top: calc(-36 * var(--u)); scale: -1 1; }
+  .local__desc { width: auto; margin-left: 0; }
+  .tipos__slider { height: auto; min-height: var(--vh); padding-bottom: 96px; }
+  .tipos__slide { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto auto; row-gap: 24px; padding-top: calc(96 * var(--u)); }
+  .tipos__foto { grid-column: 1 / -1; grid-row: 1; width: 78%; height: auto; aspect-ratio: 3 / 4; max-height: none; }
+  .tipos__nome { grid-column: 1 / -1; grid-row: 2; white-space: normal; }
+  .tipos__dados { grid-column: 1 / -1; grid-row: 3; align-self: start; flex-direction: row; gap: 32px; }
+  .tipos__lado { grid-column: 1 / -1; grid-row: 4; align-self: start; max-width: none; }
+  .tipos__slide { grid-template-rows: auto auto auto auto; padding-bottom: 120px; }
+  .tipos__pag { bottom: 24px; }
+  .info__rotulo, .info__lead, .info__desc { grid-column: 1 / -1; }
+}

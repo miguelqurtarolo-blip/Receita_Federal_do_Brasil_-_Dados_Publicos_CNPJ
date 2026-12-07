@@ -1,0 +1,48 @@
+/* Interiores (em arco, por cima das comodidades presas) */
+.interiores { margin-top: calc(-1 * (var(--raio-arco) + var(--vh))); z-index: 2; overflow: clip; }
+.interiores__corpo { position: relative; }
+.interiores__folga { height: calc(272 * var(--u)); }
+.interiores__folga--pe { height: calc(120 * var(--u)); }
+.interiores__titulo { grid-column: 3 / 9; display: flex; flex-direction: column; align-items: center; position: relative; z-index: 2; }
+.interiores__a { margin-top: -0.98em; margin-left: 0.9em; transform: rotate(-12deg); line-height: 1; position: relative; z-index: 1; }
+.interiores__a .a1 { display: inline-block; }
+
+.interiores__colunas { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); column-gap: var(--g); margin-top: calc(-120 * var(--u)); position: relative; z-index: 1; }
+.interiores__esq { grid-column: 1 / 5; padding-top: calc(320 * var(--u)); display: flex; flex-direction: column; gap: calc(20 * var(--u)); }
+.interiores__bloco {
+  position: relative;
+  margin-left: calc(-1 * var(--m));
+  background: var(--escuro);
+  padding: calc(96 * var(--u)) calc(var(--cel) * 0.55) calc(96 * var(--u)) calc(var(--m) + var(--cel) * 0.75);
+}
+.interiores__foto-e { position: relative; z-index: 1; aspect-ratio: 4 / 5; }
+.flor--interior { width: calc(300 * var(--u)); top: calc(-110 * var(--u)); right: calc(-120 * var(--u)); z-index: 2; }
+.interiores__lista { display: flex; flex-direction: column; margin-left: calc(var(--cel) * 0.75); }
+.interiores__dir { grid-column: 6 / 11; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: var(--g); align-content: start; row-gap: calc(28 * var(--u)); }
+.interiores__foto-d { grid-column: 2 / 6; margin-right: calc(-1 * var(--m)); aspect-ratio: 4 / 3; }
+.interiores__lead { grid-column: 1 / 5; }
+.interiores__lead .h5 { line-height: 1.04; }
+.interiores__desc { grid-column: 3 / 6; max-width: 330px; margin-top: calc(36 * var(--u)); }
+.interiores__botao { grid-column: 2 / 4; margin-top: calc(48 * var(--u)); }
+
+.galeria { position: relative; width: calc(8 * var(--cel) + 7 * var(--g)); margin: calc(220 * var(--u)) auto 0; }
+.galeria__lista { aspect-ratio: 16 / 9; height: auto; }
+.galeria__slide { position: absolute; inset: 0; margin: 0; }
+.galeria__slide.is-atual { position: absolute; }
+.galeria__slide .img-w { height: 100%; }
+.galeria__pag { margin-top: 16px; }
+
+@media (max-width: 991px) {
+  .interiores__folga { height: calc(220 * var(--u)); }
+  .interiores__titulo { grid-column: 1 / -1; }
+  .interiores__colunas { grid-template-columns: 1fr; margin-top: calc(64 * var(--u)); row-gap: calc(64 * var(--u)); }
+  .interiores__esq, .interiores__dir { grid-column: 1 / -1; padding-top: 0; }
+  .interiores__bloco { margin-inline: calc(-1 * var(--m)); padding: calc(64 * var(--u)) calc(64 * var(--u)); }
+  .interiores__lista { margin-left: 0; }
+  .flor--interior { width: calc(170 * var(--u)); top: calc(-70 * var(--u)); right: calc(-30 * var(--u)); }
+  .interiores__dir { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .interiores__foto-d { grid-column: 1 / -1; margin-inline: 0 calc(-1 * var(--m)); }
+  .interiores__lead, .interiores__desc { grid-column: 1 / -1; }
+  .interiores__botao { grid-column: 1 / -1; justify-self: center; }
+  .galeria { width: 100%; margin-top: calc(120 * var(--u)); }
+}

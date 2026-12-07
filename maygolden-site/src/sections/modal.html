@@ -1,0 +1,53 @@
+<!-- Falar com o clube: o cartão cai girando do alto (perspectiva) e assenta; fecha caindo para baixo. Ao enviar, abre a
+     conversa no WhatsApp do clube com a mensagem montada (nada passa por servidor). -->
+<div class="modal t-claro" id="visita" data-modal="visita" role="dialog" aria-modal="true" aria-labelledby="visita-titulo" hidden>
+  <div class="modal__fundo" data-modal-fundo data-fecha-modal></div>
+  <div class="modal__caixa" data-modal-caixa>
+    <button class="modal__fecha" type="button" data-fecha-modal aria-label="Fechar"><svg><use href="#mais"/></svg></button>
+    <div class="modal__esq">
+      <h2 class="modal__titulo a2" id="visita-titulo">Fale com o club</h2>
+      <p class="l1 leve modal__desc">Escolha o assunto e a conversa abre no WhatsApp do clube, com a mensagem pronta. Aulas, day use, torneios, área gourmet ou mesa.</p>
+      <span class="simbolo"><svg><use href="#simbolo"/></svg></span>
+    </div>
+    <form class="form" data-form data-whatsapp="5514991951767" novalidate>
+      <label class="campo" data-campo>
+        <span class="campo__rotulo l1 leve">Nome</span>
+        <input class="campo__entrada" name="nome" type="text" autocomplete="name" required>
+        <span class="campo__erro l1 leve" aria-live="polite">Conte como podemos te chamar</span>
+      </label>
+      <div class="campo campo--escolha" data-escolha>
+        <span class="campo__rotulo l1 leve" id="escolha-rotulo">Assunto</span>
+        <button class="escolha__botao" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="escolha-rotulo escolha-valor" data-escolha-botao>
+          <span class="escolha__valor" id="escolha-valor" data-escolha-valor>Aula experimental</span>
+          <svg class="escolha__seta" aria-hidden="true"><use href="#seta"/></svg>
+        </button>
+        <ul class="escolha__lista" role="listbox" aria-labelledby="escolha-rotulo" tabindex="-1" data-escolha-lista>
+          <li class="escolha__op is-ativa" role="option" aria-selected="true" data-valor="Aula experimental">Aula experimental</li>
+          <li class="escolha__op" role="option" aria-selected="false" data-valor="Beach tennis">Beach tennis</li>
+          <li class="escolha__op" role="option" aria-selected="false" data-valor="Futevôlei">Futevôlei</li>
+          <li class="escolha__op" role="option" aria-selected="false" data-valor="Vôlei de areia">Vôlei de areia</li>
+          <li class="escolha__op" role="option" aria-selected="false" data-valor="Tênis">Tênis</li>
+          <li class="escolha__op" role="option" aria-selected="false" data-valor="Day use">Day use</li>
+          <li class="escolha__op" role="option" aria-selected="false" data-valor="Torneios e Super 8">Torneios e Super 8</li>
+          <li class="escolha__op" role="option" aria-selected="false" data-valor="Área gourmet">Área gourmet</li>
+          <li class="escolha__op" role="option" aria-selected="false" data-valor="Reserva de mesa">Reserva de mesa</li>
+          <li class="escolha__op" role="option" aria-selected="false" data-valor="Lojinha">Lojinha</li>
+        </ul>
+        <input type="hidden" name="assunto" value="Aula experimental" data-escolha-campo>
+      </div>
+      <label class="campo" data-campo data-opcional>
+        <span class="campo__rotulo l1 leve">Dia e horário que prefere (opcional)</span>
+        <input class="campo__entrada" name="quando" type="text" autocomplete="off">
+        <span class="campo__erro l1 leve" aria-live="polite"></span>
+      </label>
+      <button class="pilula form__enviar" type="submit" data-nav-item data-enviar>
+        <span class="pilula__fundo"></span>
+        <span class="nav-item__rotulo"><span class="nav-item__txt l1" data-enviar-rotulo>Abrir no WhatsApp</span><span class="nav-item__txt nav-item__txt--2 l1" aria-hidden="true">Abrir no WhatsApp</span></span>
+      </button>
+      <div class="form__ok" data-form-ok hidden>
+        <p class="h4">Pronto</p>
+        <p class="p1">A conversa abriu no WhatsApp. É só enviar a mensagem para o clube.</p>
+      </div>
+    </form>
+  </div>
+</div>

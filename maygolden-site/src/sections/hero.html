@@ -1,0 +1,76 @@
+<!-- Hero: o nome no céu da foto. A foto é mais alta que a tela: rolando, o texto sobe mais rápido que ela, a foto
+     mostra a piscina e então cresce pela beira da água enquanto o semicírculo de areia sobe por cima (motion/hero.js).
+     As abas trocam a foto do dia pela da noite; os pinos abrem um cartão que segue o cursor. -->
+<section class="hero t-foto" id="topo" aria-labelledby="hero-titulo">
+  <div class="hero__marca" data-fundo="foto"></div>
+  <div class="hero__area" data-hero>
+    <div class="hero__palco">
+      <div class="hero__texto cont" data-hero-texto>
+        <div class="hero__folga"></div>
+        <div class="grade">
+          <div class="hero__logo">
+            <h1 class="h1 centro" id="hero-titulo" data-revela="h">May<br>Golden</h1>
+            <p class="hero__script"><span class="a2" data-revela="a">Club</span></p>
+          </div>
+        </div>
+        <div class="hero__folga"></div>
+        <div class="grade">
+          <div class="hero__frase h5">
+            <span class="hero__frase-lado" data-revela="h">Jogo na areia</span>
+            <span class="hero__meio l2" data-revela="ctn">Dois Córregos · SP</span>
+            <span class="hero__frase-lado" data-revela="h">Chopp no fim do dia</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__fundo" data-hero-fundo>
+        <div class="hero__imagem" data-hero-imagem>
+          <img decoding="async" class="hero__foto" src="/img/hero-dia-1440.webp" srcset="/img/hero-dia-960.webp 960w, /img/hero-dia-1440.webp 1440w" sizes="(max-width: 991px) 240vw, 100vw" width="1440" height="1296" fetchpriority="high"
+            alt="Quadras de areia do May Golden Club no fim da tarde, com a rede alta, a estrutura coberta e as palmeiras">
+          <span class="hero__veu hero__veu--topo"></span>
+          <span class="hero__veu hero__veu--pe"></span>
+          <ul class="pinos" aria-label="Destaques da foto">
+            <li class="pino" style="--x: 22%; --y: 66%">
+              <button class="pino__botao" type="button" data-pino="cobertas" aria-describedby="dica-cobertas">
+                <span class="pino__pulso"></span><span class="pino__pulso"></span>
+                <span class="pino__miolo"><svg class="pino__mais"><use href="#mais"/></svg></span>
+                <span class="so-leitor">Quadras cobertas</span>
+              </button>
+            </li>
+            <li class="pino" style="--x: 62%; --y: 86%">
+              <button class="pino__botao" type="button" data-pino="areia" aria-describedby="dica-areia">
+                <span class="pino__pulso"></span><span class="pino__pulso"></span>
+                <span class="pino__miolo"><svg class="pino__mais"><use href="#mais"/></svg></span>
+                <span class="so-leitor">Areia que não esquenta</span>
+              </button>
+            </li>
+            <li class="pino" style="--x: 88%; --y: 62%">
+              <button class="pino__botao" type="button" data-pino="grava" aria-describedby="dica-grava">
+                <span class="pino__pulso"></span><span class="pino__pulso"></span>
+                <span class="pino__miolo"><svg class="pino__mais"><use href="#mais"/></svg></span>
+                <span class="so-leitor">Seu jogo gravado</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+        <div class="hero__pe">
+          <div class="hero__botao" data-revela="ctn">
+            <div class="circulo" data-circulo data-magnetico>
+              <span class="circulo__rotulo" data-magnetico-dentro>
+                <span class="nav-item" data-nav-item>
+                  <span class="nav-item__rotulo"><span class="nav-item__txt l1">Ver as modalidades</span><span class="nav-item__txt nav-item__txt--2 l1" aria-hidden="true">Ver as modalidades</span></span>
+                </span>
+              </span>
+              <svg class="circulo__anel" viewBox="0 0 208 208" aria-hidden="true">
+                <circle class="base" cx="104" cy="104" r="103.5"/>
+                <circle data-arco cx="104" cy="104" r="103.5" transform="rotate(-120 104 104)"/>
+                <circle data-arco cx="104" cy="104" r="103.5" transform="rotate(60 104 104)"/>
+              </svg>
+              <a class="circulo__link" href="#modalidades" aria-label="Ver as modalidades"></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,68 @@
+<!-- símbolo provisório: o leque de raios do May Golden Club redesenhado em traço; trocar pelo vetor oficial do clube -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="simbolo" viewBox="0 0 40 40">
+    <path d="M5 25a15 15 0 0 1 30 0z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+    <path d="M20 25 7.6 16.6M20 25 11.4 12.6M20 25 15.6 10.4M20 25V10M20 25l4.4-14.6M20 25l8.6-12.4M20 25l12.4-8.4" fill="none" stroke="currentColor" stroke-width="1.1"/>
+    <path d="M3 28.6h34M10 32.4h20" fill="none" stroke="currentColor" stroke-width="1.1"/>
+  </symbol>
+  <symbol id="seta" viewBox="0 0 16 16"><path d="M10.4 3.2 5.6 8l4.8 4.8" fill="none" stroke="currentColor" stroke-width="1.1"/></symbol>
+  <symbol id="mais" viewBox="0 0 16 16"><path d="M8 1.5v13M1.5 8h13" fill="none" stroke="currentColor" stroke-width="1.1"/></symbol>
+</svg>
+
+<!-- topo fixo: cada peça troca de cor conforme a seção que passa atrás dela (motion/tema.js) -->
+<a class="selo t-foto" href="#topo" data-tema-peca aria-label="May Golden Club, voltar ao início">
+  <span class="selo__simbolo simbolo"><svg><use href="#simbolo"/></svg></span>
+  <svg class="selo__giro" viewBox="0 0 136 136" aria-hidden="true">
+    <defs><path id="selo-volta" d="M68 68m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/></defs>
+    <text><textPath href="#selo-volta" textLength="318" lengthAdjust="spacing">MAY GOLDEN CLUB · DOIS CÓRREGOS ·</textPath></text>
+  </svg>
+</a>
+
+<nav class="menu t-foto" data-tema-peca aria-label="Principal">
+  <a class="link menu__principal" href="#modalidades" data-link>
+    <span class="link__rotulo">
+      <span class="link__txt h6">Modalidades<br>e aulas</span>
+      <span class="link__txt link__txt--2 h6" aria-hidden="true">Modalidades<br>e aulas</span>
+    </span>
+  </a>
+  <a class="nav-item menu__item" href="#visita" data-abre-modal="visita" data-nav-item>
+    <span class="nav-item__rotulo"><span class="nav-item__txt l2">WhatsApp</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">WhatsApp</span></span>
+  </a>
+  <a class="nav-item menu__item" href="#como-chegar" data-nav-item>
+    <span class="nav-item__rotulo"><span class="nav-item__txt l2">Como chegar</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Como chegar</span></span>
+  </a>
+  <button class="menu__abre nav-item" type="button" aria-expanded="false" aria-controls="menu-cel" data-menu-cel>
+    <span class="nav-item__rotulo"><span class="nav-item__txt l2" data-menu-rotulo>Menu</span></span>
+    <span class="menu__icone" aria-hidden="true"><i></i><i></i></span>
+  </button>
+</nav>
+
+<div class="barra t-foto" data-tema-peca aria-hidden="true">
+  <div class="barra__trilho" data-barra>
+    <span class="barra__linha"></span>
+    <span class="barra__cheio"></span>
+    <span class="barra__pegador" data-barra-pegador><span class="l1" data-barra-num>00</span></span>
+  </div>
+</div>
+
+<div class="rolar t-foto" data-tema-peca aria-hidden="true">
+  <svg class="rolar__seta" viewBox="0 0 48 12"><path d="M47 6H3.5M7.5 2.2 3.5 6l4 3.8" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+  <span class="l2">Role</span>
+</div>
+
+<!-- menu do celular -->
+<div class="menu-cel t-escuro" id="menu-cel" hidden>
+  <div class="menu-cel__fundo" data-menu-fundo></div>
+  <div class="menu-cel__corpo" data-menu-corpo>
+    <p class="menu-cel__a a2" data-parte="a">Club</p>
+    <p class="menu-cel__titulo h1" data-parte="h">May</p>
+    <ul class="menu-cel__lista">
+      <li data-parte="ctn"><a class="h5" href="#modalidades" data-fecha-menu>Modalidades e aulas</a></li>
+      <li data-parte="ctn"><a class="h5" href="#cardapio" data-fecha-menu>Bar e restaurante</a></li>
+      <li data-parte="ctn"><a class="h5" href="#lojinha" data-fecha-menu>Lojinha</a></li>
+      <li data-parte="ctn"><a class="h5" href="#como-chegar" data-fecha-menu>Como chegar</a></li>
+      <li data-parte="ctn"><a class="h5" href="#visita" data-abre-modal="visita" data-fecha-menu>WhatsApp</a></li>
+    </ul>
+    <span class="simbolo" data-parte="ctn"><svg><use href="#simbolo"/></svg></span>
+  </div>
+</div>

@@ -1,0 +1,80 @@
+<!-- Trilho lateral: três painéis numa faixa que anda para a esquerda presa à rolagem (no computador). O conceito
+     cresce de 0,75 e acende ao entrar; o título "Entre mar e mata" desliza linha a linha em sentidos opostos; no mapa,
+     o traço do litoral se desenha da esquerda para a direita quando o painel entra. No celular, os painéis empilham. -->
+<section class="trilho t-claro" id="clube" data-fundo="claro" data-cena aria-label="O clube">
+  <div class="trilho__area" data-horizontal>
+    <div class="trilho__tela">
+      <div class="trilho__faixa" data-faixa>
+
+        <div class="trilho__painel trilho__conceito" data-conceito>
+          <div class="trilho__conceito-corpo" data-conceito-corpo>
+            <div class="trilho__folga"></div>
+            <div class="trilho__conceito-meio">
+              <div class="grade"><h2 class="trilho__rotulo l1 centro" data-parte="p">O conceito</h2></div>
+              <div class="trilho__folga-p"></div>
+              <div class="grade"><p class="trilho__lead h4 centro" data-parte="p">O May Golden Club é um clube de esportes na areia em Dois Córregos, com quadras, área gourmet, bar e restaurante no mesmo lugar.</p></div>
+            </div>
+            <div class="trilho__conceito-pe">
+              <div class="grade"><p class="trilho__desc p1 centro" data-parte="p">Beach tennis, futevôlei, vôlei de areia e tênis no saibro, com aulas, day use, Super 8 e torneios, e um lugar para ficar com a família e os amigos depois do jogo.</p></div>
+              <span class="simbolo" data-parte="ctn"><svg><use href="#simbolo"/></svg></span>
+            </div>
+          </div>
+          <img class="flor flor--conceito" src="/img/flor-1.webp" alt="" loading="lazy" data-paralaxe="desce">
+        </div>
+
+        <div class="trilho__painel trilho__entre">
+          <div class="trilho__entre-grade">
+            <p class="trilho__legenda c1" data-revela="h">Dois Córregos</p>
+            <h2 class="trilho__titulo h1" data-revela="h">
+              <span class="trilho__titulo-linha" data-linha>Entre</span>
+              <span class="trilho__titulo-linha" data-linha>areia e</span>
+              <span class="trilho__titulo-linha" data-linha>mesa</span>
+            </h2>
+            <div class="trilho__foto"><div class="img-w" data-revela="slide"><img decoding="async" class="foto" src="/img/terraco-900.webp" srcset="/img/terraco-600.webp 600w, /img/terraco-900.webp 900w" sizes="(max-width: 991px) 100vw, 40vw" width="900" height="1200" loading="lazy" alt="Salada Caesar servida na mesa de madeira, com a quadra coberta ao fundo"></div></div>
+            <div class="trilho__texto" data-revela-grupo>
+              <h3 class="h5" data-revela="p">Do jogo para a mesa</h3>
+              <p class="p1" data-revela="p">Depois da partida, a mesa fica a poucos passos da quadra: sucos naturais, porções, pratos e chopp gelado, com vista para o jogo da próxima dupla.</p>
+            </div>
+            <div class="trilho__botao" data-revela="ctn">
+              <div class="circulo" data-circulo data-magnetico>
+                <span class="circulo__rotulo" data-magnetico-dentro>
+                  <span class="nav-item" data-nav-item><span class="nav-item__rotulo"><span class="nav-item__txt l1">Ver o cardápio</span><span class="nav-item__txt nav-item__txt--2 l1" aria-hidden="true">Ver o cardápio</span></span></span>
+                </span>
+                <svg class="circulo__anel" viewBox="0 0 208 208" aria-hidden="true"><circle class="base" cx="104" cy="104" r="103.5"/><circle data-arco cx="104" cy="104" r="103.5" transform="rotate(-120 104 104)"/><circle data-arco cx="104" cy="104" r="103.5" transform="rotate(60 104 104)"/></svg>
+                <a class="circulo__link" href="#cardapio" aria-label="Ver o cardápio"></a>
+              </div>
+            </div>
+          </div>
+          <img class="flor flor--entre" src="/img/flor-2.webp" alt="" loading="lazy">
+        </div>
+
+        <div class="trilho__painel trilho__mapa">
+          <div class="trilho__mapa-topo">
+            <h2 class="trilho__mapa-titulo h3 centro">
+              <span class="trilho__mapa-linha" data-revela="h">Quadra aberta</span>
+              <span class="trilho__mapa-a a2" data-revela="a">todos</span>
+              <span class="trilho__mapa-linha" data-revela="h">os dias da semana</span>
+            </h2>
+          </div>
+          <div class="trilho__mapa-pe">
+            <div class="mapa" data-mapa>
+              <svg class="mapa__traco" viewBox="0 0 1200 170" aria-hidden="true" data-mapa-traco>
+                <path d="M4 132c38-6 62 4 96-10s40-30 74-26 44 34 80 30 52-40 88-38 30 30 70 28 60-26 98-22 46 26 86 22 40-34 84-36 38 20 76 24 54-40 94-42 44 44 84 50 50 4 92-6 62-26 116-28"/>
+              </svg>
+              <ol class="mapa__pontos" data-revela="ctn">
+                <li class="mapa__ponto" style="--x: 8.3%; --y: 71%"><span class="l1">Seg a sex</span><span class="l1 leve">16h às 23h</span></li>
+                <li class="mapa__ponto" style="--x: 29%; --y: 57%"><span class="l1">Sábado</span><span class="l1 leve">8h às 20h</span></li>
+                <li class="mapa__ponto mapa__ponto--casa" style="--x: 50%; --y: 63%"><span class="simbolo"><svg><use href="#simbolo"/></svg></span><span class="so-leitor">May Golden Club</span></li>
+                <li class="mapa__ponto" style="--x: 71%; --y: 55%"><span class="l1">Domingo</span><span class="l1 leve">8h às 18h</span></li>
+                <li class="mapa__ponto" style="--x: 93%; --y: 69%"><span class="l1">Aulas</span><span class="l1 leve">com hora marcada</span></li>
+              </ol>
+            </div>
+          </div>
+          <p class="mapa__dica l1 centro so-cel" aria-hidden="true">← Arraste para ver mais →</p>
+          <img class="flor flor--mapa" src="/img/flor-3.webp" alt="" loading="lazy" data-flor-mapa>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>

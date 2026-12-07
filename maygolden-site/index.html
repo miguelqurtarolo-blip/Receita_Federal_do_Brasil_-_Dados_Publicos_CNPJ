@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>May Golden Club · Beach tennis, futevôlei e vôlei de areia em Dois Córregos</title>
+  <meta name="description" content="May Golden Club, em Dois Córregos (SP): quadras de beach tennis, futevôlei e vôlei de areia, aulas para todos os níveis, day use, torneios, bar e restaurante. Fale pelo WhatsApp.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#14203a">
+  <link rel="icon" href="/marca.svg" type="image/svg+xml">
+  <!-- primeira pintura: nunca a página crua. O tema (?tema=), a cor de fundo e a abertura ligam aqui, antes de qualquer
+       arquivo; a folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS -->
+  <script>
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search);
+      var temas = { mata: '#14203a', mar: '#0d2333', terra: '#33160e', noite: '#111317' };
+      var t = q.get('tema');
+      if (!temas[t]) t = 'mata';
+      d.dataset.tema = t;
+      d.style.backgroundColor = temas[t];
+      d.classList.add('js');
+      var reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (q.has('pronto') || reduzido) { d.classList.add('sem-abertura'); return; }
+      var visitou = false;
+      try { visitou = sessionStorage.getItem('maygolden-visitou') === '1'; } catch (e) {}
+      d.classList.add('abertura-on', (visitou || q.has('curta')) && !q.has('longa') ? 'abertura-curta' : 'abertura-longa');
+      // se o JS não subir em 4 s, a abertura cai e a página aparece normal
+      setTimeout(function () { if (!window.__aberturaViva) { d.classList.remove('abertura-on'); d.classList.add('sem-abertura'); } }, 4000);
+    })();
+  </script>
+  <style>
+    body { margin: 0; }
+    .abertura { display: none; }
+    .abertura-on .abertura { display: block; position: fixed; inset: 0; z-index: 2000; }
+    .abertura-on body { overflow: hidden; }
+    /* nada de transição no primeiro quadro: a trava sai depois de dois quadros (main.js) */
+    html:not(.assentou) *, html:not(.assentou) *::before, html:not(.assentou) *::after { transition: none !important; }
+  </style>
+  <link rel="stylesheet" href="/src/styles/site.css">
+  <link rel="preload" as="image" imagesrcset="/img/hero-dia-960.webp 960w, /img/hero-dia-1440.webp 1440w" imagesizes="(max-width: 991px) 240vw, 100vw" fetchpriority="high">
+</head>
+<body>
+  <!-- @secao abertura -->
+  <!-- @secao topo -->
+  <main id="conteudo">
+    <!-- @secao hero -->
+    <!-- @secao razoes -->
+    <!-- @secao citacao -->
+    <!-- @secao trilho -->
+    <!-- @secao local -->
+    <!-- @secao tipos -->
+    <!-- @secao comodidades -->
+    <!-- @secao interiores -->
+    <!-- @secao arquitetura -->
+    <!-- @secao sanfona -->
+    <!-- @secao fecho -->
+  </main>
+  <!-- @secao modal -->
+  <!-- @secao dicas -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

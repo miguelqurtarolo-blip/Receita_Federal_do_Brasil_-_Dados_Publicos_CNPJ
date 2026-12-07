@@ -1,0 +1,61 @@
+<!-- Três razões: o semicírculo de areia sobe por cima do hero preso (começa uma tela + meia largura antes do fim da
+     área do hero). As palavras do título correm pela borda do semicírculo e se afastam com a rolagem. -->
+<section class="arco razoes-arco t-secao" data-fundo="secao" data-fundo-arco aria-labelledby="razoes-titulo">
+  <svg class="arco__titulo so-desk" viewBox="0 0 1600 800" aria-hidden="true">
+    <path id="arco-razoes" d="M 58 800 A 742 742 0 0 1 1542 800" fill="none"/>
+    <text data-palavras data-espaco="150"><textPath href="#arco-razoes" startOffset="50%" text-anchor="middle">Três razões para jogar no May</textPath></text>
+  </svg>
+  <svg class="arco__titulo arco__titulo--cel so-cel" viewBox="0 0 400 200" aria-hidden="true">
+    <path id="arco-razoes-cel" d="M 24 200 A 176 176 0 0 1 376 200" fill="none"/>
+    <text data-palavras data-espaco="24"><textPath href="#arco-razoes-cel" startOffset="50%" text-anchor="middle">Três razões para jogar no May</textPath></text>
+  </svg>
+  <div class="arco__corpo cont">
+    <h2 class="so-leitor" id="razoes-titulo">Três razões para jogar no May</h2>
+    <div class="selo-linha" data-revela-grupo>
+      <span class="l1" data-revela="p">Areia</span>
+      <span class="simbolo" data-revela="ctn"><svg><use href="#simbolo"/></svg></span>
+      <span class="l1" data-revela="p">Mesa</span>
+    </div>
+    <div class="arco__folga"></div>
+    <div class="divisor"><span class="linha-v" data-revela="linha"></span></div>
+    <div class="arco__folga"></div>
+    <div class="grade"><p class="arco__frase l1 centro" data-revela="p">O seu club<br>premium</p></div>
+  </div>
+</section>
+
+<!-- O slider das razões: a página encaixa nele quando a rolagem para por perto (motion/encaixe.js) -->
+<section class="razoes t-secao" data-fundo="secao" data-encaixe aria-label="Três razões">
+  <div class="slider razoes__slider cont" data-slider>
+    <div class="slider__lista">
+      <article class="slide razoes__slide" data-slide>
+        <div class="razoes__topo"><h3 class="h1 centro" data-revela="h" data-s="h">Cinco quadras</h3></div>
+        <div class="razoes__meio"><div class="razoes__foto img-w" data-revela="slide" data-s="slide" data-s-foto><img decoding="async" class="foto" src="/img/razoes-1-1000.webp" srcset="/img/razoes-1-600.webp 600w, /img/razoes-1-1000.webp 1000w" sizes="(max-width: 991px) 90vw, 28vw" width="1000" height="500" alt="Duas jogadoras de beach tennis em posição na quadra de areia do clube" loading="lazy"></div></div>
+        <div class="razoes__pe">
+          <div class="grade"><p class="razoes__desc p1 centro" data-revela="p" data-s="p">Duas quadras descobertas e três cobertas para beach tennis, futevôlei e vôlei de areia, além da quadra central e de duas quadras de saibro.</p></div>
+          <div class="grade"><p class="razoes__leg l1 centro" data-revela="p" data-s="p">Esporte, lazer<br>e gastronomia</p></div>
+        </div>
+      </article>
+      <article class="slide razoes__slide" data-slide>
+        <div class="razoes__topo"><h3 class="h1 centro" data-s="h">Areia Jundu</h3></div>
+        <div class="razoes__meio"><div class="razoes__foto img-w" data-s="slide" data-s-foto><img decoding="async" class="foto" src="/img/razoes-2-1000.webp" srcset="/img/razoes-2-600.webp 600w, /img/razoes-2-1000.webp 1000w" sizes="(max-width: 991px) 90vw, 28vw" width="1000" height="500" alt="Quadra central de areia cercada pela rede alta, com o clube ao fundo" loading="lazy"></div></div>
+        <div class="razoes__pe">
+          <div class="grade"><p class="razoes__desc p1 centro" data-s="p">A areia das quadras é da Superquadra Jundu: não esquenta no sol e não gruda no corpo, do primeiro saque ao último ponto.</p></div>
+          <div class="grade"><p class="razoes__leg l1 centro" data-s="p">Esporte, lazer<br>e gastronomia</p></div>
+        </div>
+      </article>
+      <article class="slide razoes__slide" data-slide>
+        <div class="razoes__topo"><h3 class="h1 centro" data-s="h">Gravaê</h3></div>
+        <div class="razoes__meio"><div class="razoes__foto img-w" data-s="slide" data-s-foto><img decoding="async" class="foto" src="/img/razoes-3-1000.webp" srcset="/img/razoes-3-600.webp 600w, /img/razoes-3-1000.webp 1000w" sizes="(max-width: 991px) 90vw, 28vw" width="1000" height="500" alt="Caminho entre as quadras de saibro e de areia do clube" loading="lazy"></div></div>
+        <div class="razoes__pe">
+          <div class="grade"><p class="razoes__desc p1 centro" data-s="p">Em todas as quadras, você aperta o botão e o Gravaê guarda o lance que acabou de acontecer, pronto para mandar para a dupla.</p></div>
+          <div class="grade"><p class="razoes__leg l1 centro" data-s="p">Esporte, lazer<br>e gastronomia</p></div>
+        </div>
+      </article>
+    </div>
+    <div class="pag razoes__pag" data-revela="ctn" data-pag>
+      <button class="pag__seta pag__seta--ant" type="button" data-ant aria-label="Razão anterior"><svg><use href="#seta"/></svg><span class="pag__num l1" data-num-atual>01</span></button>
+      <span class="pag__progresso"><span class="pag__cheio" data-progresso></span></span>
+      <button class="pag__seta pag__seta--prox" type="button" data-prox aria-label="Próxima razão"><span class="pag__num l1" data-num-prox>02</span><svg style="rotate:180deg"><use href="#seta"/></svg></button>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,62 @@
+<!-- Comodidades: a foto da noite ocupa a tela presa; as abas à direita trocam a foto (entra pela diagonal) e o texto.
+     Quando a seção seguinte (em arco) sobe por cima, a foto cresce até 2x e o conteúdo apaga. -->
+<div class="comod__area" data-comod-area>
+  <div class="comod__tela">
+    <section class="comod t-foto" data-fundo="foto" data-cena aria-label="Day use, torneios e estrutura">
+      <div class="comod__conteudo" data-comod-conteudo data-abas>
+        <div class="comod__fotos" data-comod-fotos>
+          <div class="comod__foto is-ativa" data-aba-conteudo="fechado"><div class="img-w" data-a="slide"><img decoding="async" class="foto" src="/img/comod-1-1440.webp" srcset="/img/comod-1-960.webp 960w, /img/comod-1-1440.webp 1440w" sizes="(max-width: 991px) 200vw, 100vw" width="1440" height="810" loading="lazy" alt="Mesas do deck do clube com vista para as quadras, no fim da tarde"></div></div>
+          <div class="comod__foto" data-aba-conteudo="piscina"><div class="img-w" data-a="slide"><img decoding="async" class="foto" src="/img/comod-2-1440.webp" srcset="/img/comod-2-960.webp 960w, /img/comod-2-1440.webp 1440w" sizes="(max-width: 991px) 200vw, 100vw" width="1440" height="810" loading="lazy" alt="Quadra central de areia com a rede alta e o clube ao fundo"></div></div>
+          <div class="comod__foto" data-aba-conteudo="gourmet"><div class="img-w" data-a="slide"><img decoding="async" class="foto" src="/img/comod-3-1440.webp" srcset="/img/comod-3-960.webp 960w, /img/comod-3-1440.webp 1440w" sizes="(max-width: 991px) 200vw, 100vw" width="1440" height="810" loading="lazy" alt="Área gourmet com piso claro, forro de madeira, bancada e forno de pizza"></div></div>
+          <div class="comod__foto" data-aba-conteudo="spa"><div class="img-w" data-a="slide"><img decoding="async" class="foto" src="/img/comod-4-1440.webp" srcset="/img/comod-4-960.webp 960w, /img/comod-4-1440.webp 1440w" sizes="(max-width: 991px) 200vw, 100vw" width="1440" height="810" loading="lazy" alt="Parquinho na areia com escorregador e balanço, e crianças brincando"></div></div>
+          <div class="comod__foto" data-aba-conteudo="jardim"><div class="img-w" data-a="slide"><img decoding="async" class="foto" src="/img/comod-5-1440.webp" srcset="/img/comod-5-960.webp 960w, /img/comod-5-1440.webp 1440w" sizes="(max-width: 991px) 200vw, 100vw" width="1440" height="810" loading="lazy" alt="Mini arquibancada de madeira coberta ao lado das quadras"></div></div>
+          <span class="comod__veu comod__veu--topo"></span><span class="comod__veu comod__veu--pe"></span>
+        </div>
+
+        <div class="comod__textos cont">
+          <div class="comod__texto is-ativa" data-aba-conteudo="fechado">
+            <h3 class="l1" data-a="p" data-revela="p">Day use</h3>
+            <div class="comod__frase"><span class="recuo" aria-hidden="true"></span><p class="h5" data-a="p" data-revela="p">Um dia inteiro no clube: quadra, mesa, área de descanso e chuveiro quente, sem precisar ser aluno. Valores e regras: [preencher].</p></div>
+          </div>
+          <div class="comod__texto" data-aba-conteudo="piscina">
+            <h3 class="l1" data-a="p">Torneios e Super 8</h3>
+            <div class="comod__frase"><span class="recuo" aria-hidden="true"></span><p class="h5" data-a="p">A quadra central recebe os jogos mais disputados. Vem aí o 1º Open de Beach Tennis do clube, de 21 a 24 de janeiro de 2027, com inscrições pelo Letzplay.</p></div>
+          </div>
+          <div class="comod__texto" data-aba-conteudo="gourmet">
+            <h3 class="l1" data-a="p">Área gourmet</h3>
+            <div class="comod__frase"><span class="recuo" aria-hidden="true"></span><p class="h5" data-a="p">Para aniversários e confraternizações: climatizada, com bancada, forno de pizza e mesa de sinuca, tudo incluído no aluguel do espaço.</p></div>
+          </div>
+          <div class="comod__texto" data-aba-conteudo="spa">
+            <h3 class="l1" data-a="p">Parquinho</h3>
+            <div class="comod__frase"><span class="recuo" aria-hidden="true"></span><p class="h5" data-a="p">Enquanto os adultos jogam, as crianças têm um parquinho na areia, com escorregador, balanço e brinquedos.</p></div>
+          </div>
+          <div class="comod__texto" data-aba-conteudo="jardim">
+            <h3 class="l1" data-a="p">Arquibancada</h3>
+            <div class="comod__frase"><span class="recuo" aria-hidden="true"></span><p class="h5" data-a="p">Uma mini arquibancada de madeira ao lado das quadras, para quem veio torcer pela dupla.</p></div>
+          </div>
+        </div>
+
+        <div class="comod__abas cont">
+          <div class="comod__lista" role="tablist" aria-label="Day use, torneios e estrutura" data-destaque-grupo>
+            <span class="comod__trilho" data-revela="linha"><span class="comod__destaque" data-destaque></span></span>
+            <button class="comod__aba h5 is-ativa" type="button" role="tab" aria-selected="true" data-aba-gatilho="fechado"><span data-revela="p">Day use</span></button>
+            <button class="comod__aba h5" type="button" role="tab" aria-selected="false" data-aba-gatilho="piscina"><span data-revela="p">Torneios e Super 8</span></button>
+            <button class="comod__aba h5" type="button" role="tab" aria-selected="false" data-aba-gatilho="gourmet"><span data-revela="p">Área gourmet</span></button>
+            <button class="comod__aba h5" type="button" role="tab" aria-selected="false" data-aba-gatilho="spa"><span data-revela="p">Parquinho</span></button>
+            <button class="comod__aba h5" type="button" role="tab" aria-selected="false" data-aba-gatilho="jardim"><span data-revela="p">Arquibancada</span></button>
+          </div>
+        </div>
+
+        <div class="comod__botao" data-revela="ctn">
+          <div class="circulo" data-circulo data-magnetico>
+            <span class="circulo__rotulo" data-magnetico-dentro>
+              <span class="nav-item" data-nav-item><span class="nav-item__rotulo"><span class="nav-item__txt l1">Falar no WhatsApp</span><span class="nav-item__txt nav-item__txt--2 l1" aria-hidden="true">Falar no WhatsApp</span></span></span>
+            </span>
+            <svg class="circulo__anel" viewBox="0 0 208 208" aria-hidden="true"><circle class="base" cx="104" cy="104" r="103.5"/><circle data-arco cx="104" cy="104" r="103.5" transform="rotate(-120 104 104)"/><circle data-arco cx="104" cy="104" r="103.5" transform="rotate(60 104 104)"/></svg>
+            <a class="circulo__link" href="#visita" data-abre-modal="visita" aria-label="Falar no WhatsApp"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>

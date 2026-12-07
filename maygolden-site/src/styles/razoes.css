@@ -1,0 +1,55 @@
+/* Seções em arco: o topo é um semicírculo da largura da tela, e a seção sobe por cima da cena presa de cima */
+.arco {
+  position: relative;
+  z-index: 1;
+  background: var(--bg);
+  color: var(--fg);
+  border-radius: var(--raio-arco) var(--raio-arco) 0 0;
+}
+.arco__titulo { position: absolute; left: 0; top: 0; width: 100%; height: auto; overflow: visible; pointer-events: none; }
+.arco__titulo--cel { height: auto; }
+.arco__titulo--cel text { font-size: 21px !important; }
+.arco__titulo text {
+  font-family: var(--display);
+  font-size: 40px; /* unidades do viewBox de 1600: acompanha a largura como o h5 */
+  text-transform: uppercase;
+  letter-spacing: -0.008em;
+  fill: var(--fg);
+}
+.arco__corpo {
+  position: relative;
+  height: var(--raio-arco);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: calc(96 * var(--u));
+}
+.arco__folga { height: calc(48 * var(--u)); flex: none; }
+.arco__frase { grid-column: 4 / 8; }
+
+.razoes-arco { margin-top: calc(-1 * (var(--raio-arco) + var(--vh))); }
+
+/* slider das razões: título no alto, foto no meio, texto embaixo; a seção inteira cabe numa tela */
+.razoes { position: relative; z-index: 1; background: var(--bg); color: var(--fg); }
+.razoes__slider { position: relative; height: var(--vh); }
+.slider__lista { position: relative; height: 100%; }
+.slide { position: absolute; inset: 0; display: none; }
+.slide.is-atual { position: relative; z-index: 1; display: flex; }
+.slide.is-saindo { position: absolute; z-index: 0; display: flex; }
+.razoes__slide { flex-direction: column; height: 100%; }
+.razoes__topo { padding-top: calc(48 * var(--u)); }
+.razoes__topo .h1 { white-space: nowrap; }
+.razoes__meio { flex: 1; display: flex; align-items: center; justify-content: center; padding-bottom: calc(64 * var(--u)); }
+.razoes__foto { width: calc(3 * var(--cel) + 2 * var(--g)); aspect-ratio: 2 / 1; height: auto; }
+.razoes__pe { display: flex; flex-direction: column; gap: calc(40 * var(--u)); padding-bottom: calc(56 * var(--u)); }
+.razoes__desc { grid-column: 3 / 9; max-width: 560px; justify-self: center; }
+.razoes__leg { grid-column: 4 / 8; }
+.razoes__pag { position: absolute; left: 0; right: 0; top: 60%; z-index: 2; }
+
+@media (max-width: 991px) {
+  .arco__corpo { height: auto; min-height: var(--raio-arco); padding-top: calc(200 * var(--u)); padding-bottom: calc(64 * var(--u)); }
+  .arco__frase, .razoes__desc, .razoes__leg { grid-column: 1 / -1; }
+  .razoes__topo { padding-top: calc(96 * var(--u)); }
+  .razoes__topo .h1 { white-space: normal; }
+  .razoes__foto { width: 100%; }
+}

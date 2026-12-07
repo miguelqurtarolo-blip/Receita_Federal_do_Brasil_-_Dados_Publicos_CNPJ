@@ -1,0 +1,31 @@
+<!-- Abertura: o fundo verde com um furo redondo que nasce no pé da tela como o sol, sobe, para e mergulha até a foto
+     tomar a tela. Na primeira visita, antes do sol, o nome entra entre "Sol" e "Lua" e a barra de carga desce.
+     O furo é uma máscara (motion/abertura.js); os dois anéis em volta dele são o eco do círculo. -->
+<div class="abertura t-escuro" aria-hidden="true">
+  <div class="abertura__fundo">
+    <img class="abertura__foto" src="/img/hero-dia-960.webp" alt="" decoding="async">
+    <div class="abertura__moldura">
+      <i class="abertura__canto abertura__canto--es"></i><i class="abertura__canto abertura__canto--di"></i>
+      <i class="abertura__canto abertura__canto--ei"></i><i class="abertura__canto abertura__canto--dd"></i>
+    </div>
+  </div>
+  <svg class="abertura__aneis" width="100%" height="100%">
+    <circle class="abertura__anel" data-anel="1.12" cx="50%" cy="200%" r="1"/>
+    <circle class="abertura__anel" data-anel="1.035" cx="50%" cy="200%" r="1"/>
+  </svg>
+  <div class="abertura__conteudo">
+    <div class="abertura__topo"><span class="simbolo" data-parte="ctn"><svg><use href="#simbolo"/></svg></span></div>
+    <div class="abertura__meio grade">
+      <p class="abertura__lado abertura__lado--e"><span class="c1" data-parte="h">Areia</span></p>
+      <div class="abertura__logo">
+        <p class="h3 centro" data-parte="h">May<br>Golden</p>
+        <p class="abertura__script"><span class="a2" data-parte="a">Club</span></p>
+      </div>
+      <p class="abertura__lado abertura__lado--d"><span class="c1" data-parte="h">Mesa</span></p>
+    </div>
+    <div class="abertura__pe">
+      <div class="abertura__carga" data-parte="linha"><span class="abertura__trilho"><span class="abertura__barra"></span></span></div>
+      <p class="l1 centro" data-parte="p">May Golden Club<br>Dois Córregos · SP</p>
+    </div>
+  </div>
+</div>
