@@ -1,0 +1,83 @@
+/* Tokens da Colina: cores, tipos, curvas e medidas. Seções usam só estas variáveis. */
+:root {
+  /* céu de dia; o mundo interpola até o de fim de tarde (--ceu-* são reescritas pelo JS no rodapé) */
+  --ceu-dia-topo: #96cef3;
+  --ceu-dia-meio: #cfe9f6;
+  --ceu-dia-horizonte: #f3f3ec;
+  --ceu-tarde-topo: #6b84bd;
+  --ceu-tarde-meio: #d9b9c2;
+  --ceu-tarde-horizonte: #f7cf9c;
+  --ceu-topo: var(--ceu-dia-topo);
+  --ceu-meio: var(--ceu-dia-meio);
+  --ceu-horizonte: var(--ceu-dia-horizonte);
+
+  --tinta: #0a0b0a;
+  --texto-2: #56636a;
+  --branco: #ffffff;
+  --musgo: #2f5e1f;
+  --verde-luz: #8a9a14;
+  --verde: #4f7a1c;
+  --verde-dobra: #23441f;
+  --montanha: #9bbfd5;
+
+  --vidro: rgba(250, 251, 248, 0.62);
+  --vidro-forte: rgba(250, 251, 248, 0.78);
+  --vidro-fio: rgba(255, 255, 255, 0.6);
+  --vidro-escuro: rgba(38, 34, 28, 0.42);
+  --vidro-blur: 28px;
+  --sombra-suave: 0 18px 50px -24px rgba(20, 40, 30, 0.35);
+
+  --serif: 'Instrument Serif', 'Times New Roman', serif;
+  --sans: 'Instrument Sans Variable', 'Instrument Sans', system-ui, sans-serif;
+
+  --t-hero: clamp(48px, 7.1vw, 118px);
+  --t-titulo: clamp(38px, 4.3vw, 70px);
+  --t-nome: clamp(56px, 7.6vw, 128px);
+  --t-numero: clamp(72px, 8.6vw, 148px);
+  --t-lead: clamp(17px, 1.42vw, 22px);
+  --t-corpo: clamp(15px, 1.1vw, 17px);
+  --t-ui: 14px;
+
+  --gutter: clamp(16px, 4.2vw, 88px);
+  --raio-tile: 22px;
+  --raio-card: 28px;
+  --nav-h: 88px;
+
+  /* escala de site (docs/escala.md): 1px de design = 1px a partir de 1280 e só encolhe abaixo */
+  --su: min(1px, 100vw / 1280);
+  --s-h2: calc(60 * var(--su));
+  --s-fecho: calc(76 * var(--su));
+  --s-h3: calc(52 * var(--su));
+  --s-corpo: calc(18 * var(--su));
+  --s-folga: calc(140 * var(--su));
+  --s-head: calc(48 * var(--su));
+  --s-largura: 1720px;
+  --s-borda: clamp(16px, 2.8vw, 48px); /* a mesma borda do card da abertura */
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.6, 0, 0.8, 0.2);
+  --ease-io: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+@media (max-width: 760px) {
+  :root {
+    --gutter: 18px;
+    --raio-tile: 16px;
+    --raio-card: 22px;
+    --nav-h: 64px;
+    --t-hero: clamp(40px, 11.6vw, 56px);
+    --t-titulo: clamp(32px, 9vw, 42px);
+    --t-nome: clamp(46px, 13.5vw, 64px);
+    --t-numero: clamp(60px, 18vw, 84px);
+    --t-lead: 16px;
+    --t-corpo: 15px;
+    --t-ui: 13px;
+    --su: min(1px, 100vw / 390);
+    --s-h2: calc(38 * var(--su));
+    --s-fecho: calc(44 * var(--su));
+    --s-h3: calc(28 * var(--su));
+    --s-corpo: calc(16 * var(--su));
+    --s-folga: calc(88 * var(--su));
+    --s-head: calc(30 * var(--su));
+  }
+}

@@ -1,0 +1,30 @@
+/* Dúvidas: uma sanfona de vidro sobre o céu de dia (fica entre o Sobre e o painel do atendimento, no mesmo azul) */
+.faq { background: var(--ceu-dia-meio); padding-bottom: calc(40 * var(--su)); }
+.faq__lista { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; align-items: start; }
+.faq__item {
+  border-radius: 22px;
+  background: rgba(250, 251, 248, 0.66);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  transition: background 0.5s var(--ease-out), box-shadow 0.5s var(--ease-out);
+}
+.faq__item:hover { background: rgba(250, 251, 248, 0.88); box-shadow: 0 18px 40px -30px rgba(20, 40, 30, 0.45); }
+.faq__item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 18px;
+  padding: 22px 26px; cursor: pointer; list-style: none;
+  font-size: calc(19 * var(--su)); font-weight: 500; letter-spacing: -0.005em;
+}
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary i { position: relative; flex: none; width: 30px; height: 30px; border-radius: 50%; background: rgba(255, 255, 255, 0.9); transition: transform 0.5s var(--ease-out), background 0.4s var(--ease-out); }
+.faq__item summary i::before, .faq__item summary i::after { content: ''; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.6px; margin: -0.8px 0 0 -6px; background: var(--tinta); border-radius: 2px; }
+.faq__item summary i::after { transform: rotate(90deg); transition: transform 0.5s var(--ease-out); }
+.faq__item[open] summary i { transform: rotate(180deg); background: var(--musgo); }
+.faq__item[open] summary i::before, .faq__item[open] summary i::after { background: var(--branco); }
+.faq__item[open] summary i::after { transform: rotate(0deg); }
+.faq__item summary:active i { transform: scale(0.9); }
+.faq__item p { padding: 0 26px 24px; font-size: 16px; line-height: 1.6; color: #2e3a3f; max-width: 40em; }
+@media (min-width: 761px) { .faq__item summary { font-size: max(16px, calc(19 * var(--su))); } }
+@media (max-width: 760px) {
+  .faq__lista { grid-template-columns: 1fr; gap: 10px; }
+  .faq__item summary { padding: 16px 18px; font-size: 15.5px; }
+  .faq__item p { padding: 0 18px 18px; font-size: 14.5px; }
+}

@@ -1,0 +1,28 @@
+/* Seções comuns (depois da abertura): fluxo normal, na mesma largura do card da abertura (borda --s-borda).
+   O fundo continua o horizonte claro do céu do card e esfria devagar até o azul do céu dos valores. */
+.secao {
+  position: relative;
+  padding: var(--s-folga) var(--s-borda) 0;
+}
+.secao > * { max-width: var(--s-largura); margin-inline: auto; }
+.secao .titulo { font-size: var(--s-h2); line-height: 1; }
+.secao__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: var(--s-head);
+}
+.secao__nota {
+  max-width: 24em;
+  padding-bottom: 0.3em;
+  font-size: var(--s-corpo);
+  line-height: 1.45;
+  color: var(--texto-2);
+}
+
+@media (max-width: 760px) {
+  .secao__head { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .secao .titulo { white-space: normal; }
+  .secao__nota { max-width: none; }
+}
