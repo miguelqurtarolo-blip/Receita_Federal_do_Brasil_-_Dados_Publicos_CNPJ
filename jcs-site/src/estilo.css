@@ -76,14 +76,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 900px) { .so-desk { display: none; } .so-cel { display: inline; } }
 .hero__acoes { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
 .hero__foto { position: relative; aspect-ratio: 4 / 5; border-radius: var(--raio); background: var(--grafite) center / cover no-repeat; overflow: hidden; }
-.hero__foto::after { content: "Foto da oficina, do Instagram da JCS"; position: absolute; left: 12px; bottom: 12px; font-size: 12px; background: rgba(0, 0, 0, 0.55); padding: 4px 8px; border-radius: 6px; }
+.hero__foto::after { content: "Diego, à frente da JCS"; position: absolute; left: 12px; bottom: 12px; font-size: 12px; background: rgba(0, 0, 0, 0.55); padding: 4px 8px; border-radius: 6px; }
 .provas { margin-top: 36px; display: grid; grid-template-columns: repeat(3, minmax(0, max-content)); gap: 12px 32px; justify-content: start; }
 .prova { max-width: 170px; }
 .prova b { display: block; white-space: nowrap; font-size: clamp(18px, 1.6vw, 22px); font-stretch: 125%; font-weight: 850; }
 .prova span { font-size: 14px; color: rgba(255, 255, 255, 0.7); }
 @media (max-width: 900px) {
   .hero__grade { grid-template-columns: 1fr; }
-  .hero__foto { aspect-ratio: 16 / 11; order: -1; }
+  .hero__foto { aspect-ratio: 1 / 1; order: -1; background-position: center 22%; }
   .provas { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 16px; }
   .prova b { font-size: 16px; font-stretch: 100%; letter-spacing: -0.01em; }
   .prova span { font-size: 13px; }
