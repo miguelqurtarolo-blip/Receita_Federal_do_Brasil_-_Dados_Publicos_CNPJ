@@ -18,224 +18,177 @@
     <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
   </svg>
 
-  <a class="pular" href="#atendimento">Pular para o atendimento</a>
+  <a class="pular" href="#carros">Pular para o conteúdo</a>
 
   <header class="topo">
     <div class="topo__in">
       <a class="topo__marca" href="#inicio" aria-label="Indianápolis Auto Mecânica, voltar ao início"><b>Indianápolis</b><span>Auto Mecânica</span></a>
-      <nav class="topo__nav" aria-label="Seções">
-        <a href="#atendimento">Atendimento</a>
-        <a href="#pre-compra">Antes de comprar</a>
-        <a href="#oficina">Na oficina</a>
-        <a href="#avaliacoes">Avaliações</a>
-        <a href="#como-chegar">Como chegar</a>
-      </nav>
       <a class="botao botao--wa botao--peq" data-wa="Olá, vim pelo site da Indianápolis. Meu carro é: "><svg><use href="#i-wa"/></svg>WhatsApp</a>
     </div>
+    <nav class="topo__nav" aria-label="Seções">
+      <a href="#carros">Carros atendidos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#como-chegar">Como chegar</a>
+    </nav>
   </header>
 
   <main id="inicio">
-    <!-- 1. Quem é, para quem, como falar -->
     <section class="hero">
       <div class="hero__foto" role="img" aria-label="Mercedes clássico e Mercedes Classe A no elevador, na oficina da Indianápolis"></div>
       <div class="hero__veu" aria-hidden="true"></div>
       <div class="hero__in">
-        <p class="rotulo">Piracicaba · Nova América</p>
+        <p class="rotulo">Oficina mecânica em Piracicaba</p>
         <h1 class="hero__titulo">Nacionais, importados <span>e clássicos.</span></h1>
-        <p class="hero__sub">Oficina mecânica para quem quer o carro bem cuidado, com cada serviço explicado antes de fazer.</p>
+        <p class="hero__sub">Revisão, diagnóstico e reparo com tudo explicado antes do serviço. Na Nova América.</p>
         <div class="hero__acoes">
-          <a class="botao botao--wa" data-wa="Olá, vim pelo site da Indianápolis. Meu carro é: "><svg><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
-          <a class="botao botao--borda" href="#como-chegar"><svg><use href="#i-pino"/></svg>Como chegar</a>
+          <a class="botao botao--wa" data-wa="Olá, vim pelo site da Indianápolis. Meu carro é: "><svg><use href="#i-wa"/></svg>Falar no WhatsApp</a>
+          <a class="botao botao--borda" href="#carros">Ver carros atendidos</a>
         </div>
         <ul class="provas" aria-label="Por que a Indianápolis">
           <li><b>4,9 ★</b><span>44 avaliações no Google</span></li>
-          <li><b>Várias marcas</b><span>de diferentes épocas</span></li>
-          <li><b>8h às 18h</b><span>de segunda a sexta</span></li>
+          <li><b>Seg. a sex.</b><span>das 8h às 18h</span></li>
+          <li><b>Nova América</b><span>Piracicaba SP</span></li>
         </ul>
       </div>
     </section>
 
-    <!-- 2. O que o cliente precisa -->
-    <section class="secao atendimento" id="atendimento" aria-labelledby="atendimento-titulo">
+    <!-- 1. Prova: carros de alto valor que passaram pela oficina -->
+    <section class="secao carros" id="carros" aria-labelledby="carros-titulo">
       <div class="cont">
-        <p class="rotulo">Por onde começar</p>
-        <h2 class="titulo" id="atendimento-titulo">O que o seu carro precisa?</h2>
-        <p class="sub">Escolha o seu caso. A mensagem já vai pronta para o WhatsApp.</p>
-        <ul class="casos-cliente">
-          <li class="caso-cliente revela">
-            <span class="caso-cliente__n">01</span>
-            <h3>Revisão completa</h3>
-            <p>Fluidos, filtros, velas e freios, seguindo o manual do fabricante.</p>
-            <a data-wa="Olá, vim pelo site. Quero fazer uma revisão completa. Modelo, ano e quilometragem: ">Pedir revisão<svg><use href="#i-seta"/></svg></a>
+        <p class="rotulo">Carros atendidos</p>
+        <h2 class="titulo" id="carros-titulo">Quem tem carro especial confia aqui.</h2>
+        <div class="vitrine">
+          <article class="destaque revela">
+            <div class="destaque__fotos">
+              <img src="/img/corvettes.webp" alt="Corvette ZR-1 branco ao lado de um Corvette vermelho clássico, na porta da oficina" width="794" height="600" loading="lazy">
+              <img src="/img/zr1-motor.webp" alt="Motor V8 LT5 de 32 válvulas do Corvette ZR-1" width="797" height="600" loading="lazy">
+            </div>
+            <div class="destaque__texto">
+              <p class="carro__nome">Chevrolet Corvette ZR-1</p>
+              <p>Revisão geral, ruídos de suspensão, arrefecimento, guarnições, rodas e ajustes, seguindo o manual de serviço.</p>
+            </div>
+          </article>
+          <article class="carro revela">
+            <img src="/img/coronet.webp" alt="Dodge Coronet 440 1968 de capô aberto na oficina" width="456" height="600" loading="lazy">
+            <p class="carro__nome">Dodge Coronet 440 · 1968</p>
+            <p>Caixa de direção, ignição, alternador, suspensão e combustível.</p>
+          </article>
+          <article class="carro revela">
+            <img src="/img/classe-e.webp" alt="Mercedes-Benz Classe E bordô na oficina" width="450" height="600" loading="lazy">
+            <p class="carro__nome">Mercedes-Benz Classe E</p>
+            <p>Troca dos coxins do motor e da transmissão.</p>
+          </article>
+          <article class="carro revela">
+            <img src="/img/ml350.webp" alt="Mercedes-Benz ML 350 branca no elevador" width="800" height="600" loading="lazy">
+            <p class="carro__nome">Mercedes-Benz ML 350</p>
+            <p>Revisão completa, fluido e filtro do câmbio, óleo do diferencial e buchas da suspensão.</p>
+          </article>
+          <article class="carro revela">
+            <img src="/img/suburban.webp" alt="Chevrolet Suburban preta de capô aberto na oficina" width="791" height="600" loading="lazy">
+            <p class="carro__nome">Chevrolet Suburban</p>
+            <p>Revisão completa conforme o plano de manutenção da Chevrolet.</p>
+          </article>
+        </div>
+        <div class="tambem revela">
+          <p>Também avaliados antes da compra</p>
+          <ul>
+            <li>Lamborghini Gallardo LP 560-4</li>
+            <li>Mercedes-AMG C63</li>
+            <li>BMW X1</li>
+            <li>Ford F100</li>
+          </ul>
+        </div>
+        <a class="link-ig" href="https://www.instagram.com/indianapolisauto/" target="_blank" rel="noopener">Mais carros no Instagram<svg><use href="#i-seta"/></svg></a>
+      </div>
+    </section>
+
+    <!-- 2. Direcionamento: o que o cliente precisa -->
+    <section class="secao ajuda" id="servicos" aria-labelledby="ajuda-titulo">
+      <div class="cont">
+        <p class="rotulo">Como podemos ajudar</p>
+        <h2 class="titulo" id="ajuda-titulo">Escolha o que você precisa.</h2>
+        <p class="sub">A mensagem vai pronta para o WhatsApp. É só completar com o modelo do carro.</p>
+        <ul class="opcoes">
+          <li class="opcao revela">
+            <h3>Revisão</h3>
+            <p>Óleo, fluidos, filtros, velas e freios, no prazo do fabricante.</p>
+            <a data-wa="Olá, vim pelo site. Quero fazer uma revisão. Modelo, ano e quilometragem: ">Agendar revisão<svg><use href="#i-seta"/></svg></a>
           </li>
-          <li class="caso-cliente revela">
-            <span class="caso-cliente__n">02</span>
-            <h3>Barulho ou carro estranho</h3>
-            <p>Suspensão, coxins, direção ou um ruído que ninguém achou.</p>
-            <a data-wa="Olá, vim pelo site. Meu carro está com um barulho ou comportamento estranho. Modelo e ano: ">Descrever o problema<svg><use href="#i-seta"/></svg></a>
+          <li class="opcao revela">
+            <h3>Algo errado no carro</h3>
+            <p>Barulho, luz no painel, falha ou vibração. A equipe encontra a causa.</p>
+            <a data-wa="Olá, vim pelo site. Meu carro está com um problema: ">Descrever o problema<svg><use href="#i-seta"/></svg></a>
           </li>
-          <li class="caso-cliente revela">
-            <span class="caso-cliente__n">03</span>
-            <h3>Câmbio automático</h3>
-            <p>Troca de fluido e filtro da transmissão e do diferencial.</p>
-            <a data-wa="Olá, vim pelo site. Quero ver o câmbio automático do meu carro. Modelo, ano e quilometragem: ">Falar do câmbio<svg><use href="#i-seta"/></svg></a>
+          <li class="opcao revela">
+            <h3>Câmbio e transmissão</h3>
+            <p>Troca de fluido e filtro do câmbio automático e óleo do diferencial.</p>
+            <a data-wa="Olá, vim pelo site. Quero ver o câmbio do meu carro. Modelo, ano e quilometragem: ">Falar do câmbio<svg><use href="#i-seta"/></svg></a>
           </li>
-          <li class="caso-cliente revela">
-            <span class="caso-cliente__n">04</span>
-            <h3>Diesel e picapes</h3>
-            <p>Correia dentada, bomba d'água, filtro DPF e válvula EGR.</p>
-            <a data-wa="Olá, vim pelo site. Tenho um carro a diesel e preciso de manutenção. Modelo, ano e quilometragem: ">Falar do diesel<svg><use href="#i-seta"/></svg></a>
-          </li>
-          <li class="caso-cliente revela">
-            <span class="caso-cliente__n">05</span>
-            <h3>Clássicos</h3>
-            <p>Ignição, alimentação, alternador, direção e suspensão de carros antigos.</p>
-            <a data-wa="Olá, vim pelo site. Tenho um carro clássico. Modelo e ano: ">Falar do clássico<svg><use href="#i-seta"/></svg></a>
-          </li>
-          <li class="caso-cliente revela">
-            <span class="caso-cliente__n">06</span>
-            <h3>Vai comprar um carro?</h3>
-            <p>Avaliação antes de fechar negócio, para saber o que está levando.</p>
-            <a data-wa="Olá, vim pelo site. Vou comprar um carro e quero uma avaliação antes. Modelo, ano e cidade onde ele está: ">Pedir avaliação<svg><use href="#i-seta"/></svg></a>
+          <li class="opcao revela">
+            <h3>Avaliação antes da compra</h3>
+            <p>Vai comprar um carro? Saiba o estado dele antes de fechar negócio.</p>
+            <a data-wa="Olá, vim pelo site. Vou comprar um carro e quero uma avaliação antes. Modelo, ano e cidade: ">Pedir avaliação<svg><use href="#i-seta"/></svg></a>
           </li>
         </ul>
-        <p class="atendimento__outro">Não achou o seu caso? <a data-wa="Olá, vim pelo site da Indianápolis. O que acontece com o meu carro é: ">Conte pelo WhatsApp</a>.</p>
-      </div>
-    </section>
-
-    <!-- 3. Avaliação antes da compra (destaques do Instagram) -->
-    <section class="secao precompra" id="pre-compra" aria-labelledby="precompra-titulo">
-      <div class="cont precompra__grade">
-        <div>
-          <p class="rotulo">Avaliação pré-compra</p>
-          <h2 class="titulo" id="precompra-titulo">Antes de comprar, chame quem entende do carro.</h2>
-          <p class="sub">Um importado ou um clássico pode esconder problema caro. A Indianápolis avalia o carro antes de você fechar negócio.</p>
-          <a class="botao botao--wa" data-wa="Olá, vim pelo site. Quero uma avaliação antes de comprar um carro. Modelo, ano e cidade onde ele está: "><svg><use href="#i-wa"/></svg>Pedir avaliação</a>
+        <div class="servicos__lista revela">
+          <h3>Também fazemos</h3>
+          <p>Correia dentada e bomba d'água · Arrefecimento · Coxins de motor e câmbio · Suspensão e direção · Ignição e alternador · Sistema de combustível · Limpeza de DPF e EGR em motores diesel · Pneus e rodas</p>
         </div>
-        <div><ul class="precompra__lista" aria-label="Avaliações mostradas nos destaques do Instagram">
-          <li><b>Lamborghini Gallardo</b><span>LP 560-4</span></li>
-          <li><b>Mercedes C63 AMG</b><span>Ribeirão Preto</span></li>
-          <li><b>BMW X1 2019</b><span>Avaliação e compra</span></li>
-          <li><b>Mercedes ML 350</b><span>Campinas</span></li>
-          <li><b>VW T-Cross 250 TSI</b><span>Barra Funda, SP</span></li>
-          <li><b>Ford F100</b><span>Clássico</span></li>
-        </ul><p class="precompra__nota">Alguns carros avaliados, dos destaques do Instagram da oficina.</p></div>
       </div>
     </section>
 
-    <!-- 4. Na oficina (posts do Instagram) -->
-    <section class="secao oficina" id="oficina" aria-labelledby="oficina-titulo">
-      <div class="cont">
-        <p class="rotulo">Na oficina</p>
-        <h2 class="titulo" id="oficina-titulo">Carros que passaram por aqui</h2>
-        <p class="sub">Serviços mostrados pela própria oficina no Instagram.</p>
-        <div class="galeria">
-          <article class="trabalho revela">
-            <img src="/img/commander.webp" alt="Jeep Commander branco de capô aberto no elevador" width="900" height="1200" loading="lazy">
-            <div><p class="trabalho__carro">Jeep Commander diesel 4x4</p><p>Revisão completa, fluidos, correia dentada, bomba d'água e 4 pneus.</p></div>
-          </article>
-          <article class="trabalho revela">
-            <img src="/img/corvette-zr1.webp" alt="Corvette ZR1 em manutenção na oficina" width="640" height="640" loading="lazy">
-            <div><p class="trabalho__carro">Corvette ZR1</p><p>Revisão geral, suspensão, arrefecimento e guarnições, seguindo o manual.</p></div>
-          </article>
-          <article class="trabalho revela">
-            <img src="/img/coronet.webp" alt="Dodge Coronet 440 de 1968 na oficina" width="640" height="640" loading="lazy">
-            <div><p class="trabalho__carro">Dodge Coronet 440 · 1968</p><p>Caixa de direção, ignição, alternador, suspensão e combustível.</p></div>
-          </article>
-          <article class="trabalho revela">
-            <img src="/img/ml350.webp" alt="Mercedes ML350 branca de capô aberto" width="640" height="640" loading="lazy">
-            <div><p class="trabalho__carro">Mercedes ML350 · 2012</p><p>Revisão completa, fluido e filtro da transmissão, óleo do diferencial e buchas.</p></div>
-          </article>
-          <article class="trabalho revela">
-            <img src="/img/civic.webp" alt="Frascos de óleo sobre o motor de um Honda Civic Si" width="900" height="1200" loading="lazy">
-            <div><p class="trabalho__carro">Honda Civic Si</p><p>Troca de óleo com o produto à altura do motor.</p></div>
-          </article>
-          <article class="trabalho revela">
-            <img src="/img/toro.webp" alt="Fiat Toro azul de capô aberto na oficina" width="900" height="900" loading="lazy">
-            <div><p class="trabalho__carro">Fiat Toro diesel · 2022</p><p>Revisão, correia dentada, bomba d'água e limpeza do filtro DPF e da EGR.</p></div>
-          </article>
-          <article class="trabalho revela">
-            <img src="/img/suburban.webp" alt="Chevrolet Suburban de capô aberto no elevador" width="640" height="640" loading="lazy">
-            <div><p class="trabalho__carro">Chevrolet Suburban · 2012</p><p>Revisão completa conforme a cartilha da Chevrolet.</p></div>
-          </article>
-          <article class="trabalho revela">
-            <img src="/img/classe-e.webp" alt="Mercedes Classe E na oficina" width="640" height="640" loading="lazy">
-            <div><p class="trabalho__carro">Mercedes Classe E · 2010</p><p>Troca dos coxins do motor e da transmissão.</p></div>
-          </article>
-        </div>
-        <a class="link-ig" href="https://www.instagram.com/indianapolisauto/" target="_blank" rel="noopener">Ver mais no Instagram @indianapolisauto<svg><use href="#i-seta"/></svg></a>
-      </div>
-    </section>
-
-    <!-- 5. Como funciona -->
+    <!-- 3. Como funciona -->
     <section class="secao passos" aria-labelledby="passos-titulo">
       <div class="cont">
         <p class="rotulo">Do contato à entrega</p>
-        <h2 class="titulo" id="passos-titulo">Como funciona</h2>
+        <h2 class="titulo" id="passos-titulo">Sem surpresa no serviço.</h2>
         <ol class="passos__lista">
-          <li class="revela"><span>1</span><h3>Você chama</h3><p>Modelo, ano e o que está acontecendo.</p></li>
-          <li class="revela"><span>2</span><h3>Análise</h3><p>A equipe avalia o carro e explica o que precisa ser feito.</p></li>
-          <li class="revela"><span>3</span><h3>Você aprova</h3><p>Nada é feito sem o seu ok. <span class="confirmar">[confirmar]</span></p></li>
-          <li class="revela"><span>4</span><h3>Serviço e entrega</h3><p>Peças e lubrificantes de boas marcas, com o carro pronto e explicado.</p></li>
+          <li class="revela"><span>1</span><h3>Você chama</h3><p>Conte o modelo, o ano e o que está acontecendo.</p></li>
+          <li class="revela"><span>2</span><h3>A gente explica</h3><p>O carro é avaliado e você entende o que precisa ser feito antes de começar.</p></li>
+          <li class="revela"><span>3</span><h3>Serviço e entrega</h3><p>Peças e lubrificantes de boas marcas. Você retira o carro sabendo o que foi feito.</p></li>
         </ol>
       </div>
     </section>
 
-    <!-- 6. Avaliações -->
+    <!-- 4. Avaliações -->
     <section class="secao avaliacoes" id="avaliacoes" aria-labelledby="avaliacoes-titulo">
       <div class="cont">
         <div class="avaliacoes__topo">
           <div>
-            <p class="rotulo">Quem já levou o carro</p>
-            <h2 class="titulo" id="avaliacoes-titulo">O que dizem no Google</h2>
+            <p class="rotulo">Avaliações no Google</p>
+            <h2 class="titulo" id="avaliacoes-titulo">O que dizem os clientes.</h2>
           </div>
           <div class="nota"><b>4,9</b><div><span class="estrelas" aria-hidden="true">★★★★★</span><span>44 avaliações</span></div></div>
         </div>
         <ul class="depoimentos">
-          <li class="revela"><p>“Melhor oficina que já fui atendido. Atende diversas marcas de carro de diferentes períodos com absoluta excelência!”</p><small>João Felipe, no Google</small></li>
-          <li class="revela"><p>“Organização, ambiente muito bom e transparência na análise dos serviços.”</p><small>Rodrigo, no Google</small></li>
-          <li class="revela"><p>“Resolveram o problema do meu carro que até agora ninguém tinha resolvido.”</p><small>Cesar, no Google</small></li>
-          <li class="revela"><p>“Explicam exatamente tudo o que precisa ser feito, buscando sempre as melhores peças.”</p><small>Ezequiel, no Google</small></li>
+          <li class="revela"><p>“Melhor oficina que já fui atendido. Atende diversas marcas de carro de diferentes períodos com absoluta excelência!”</p><small>João Felipe</small></li>
+          <li class="revela"><p>“Resolveram o problema do meu carro que até agora ninguém tinha resolvido.”</p><small>Cesar</small></li>
+          <li class="revela"><p>“Organização, ambiente muito bom e transparência na análise dos serviços.”</p><small>Rodrigo</small></li>
         </ul>
       </div>
     </section>
 
-    <!-- 7. Serviços -->
-    <section class="secao servicos" aria-labelledby="servicos-titulo">
-      <div class="cont">
-        <p class="rotulo">O que a oficina faz</p>
-        <h2 class="titulo" id="servicos-titulo">Serviços</h2>
-        <div class="servicos__grade">
-          <div class="revela"><h3>Revisão</h3><ul><li>Revisão completa pelo manual</li><li>Fluidos e filtros</li><li>Velas</li></ul></div>
-          <div class="revela"><h3>Motor e diesel</h3><ul><li>Correia dentada e bomba d'água</li><li>Arrefecimento</li><li>Limpeza de DPF e EGR</li></ul></div>
-          <div class="revela"><h3>Transmissão</h3><ul><li>Fluido e filtro do câmbio</li><li>Óleo do diferencial</li><li>Coxins de motor e câmbio</li></ul></div>
-          <div class="revela"><h3>Suspensão e direção</h3><ul><li>Buchas e bandejas</li><li>Ruídos de suspensão</li><li>Caixa de direção</li></ul></div>
-          <div class="revela"><h3>Elétrica e alimentação</h3><ul><li>Ignição</li><li>Alternador</li><li>Sistema de combustível</li></ul></div>
-          <div class="revela"><h3>Freios e rodas</h3><ul><li>Freios</li><li>Pneus</li><li>Rodas</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. Como chegar -->
+    <!-- 5. Como chegar -->
     <section class="secao chegar" id="como-chegar" aria-labelledby="chegar-titulo">
       <div class="cont chegar__grade">
         <div>
-          <p class="rotulo">Nova América, Piracicaba</p>
+          <p class="rotulo">Endereço e horário</p>
           <h2 class="titulo" id="chegar-titulo">Como chegar</h2>
-          <p class="sub">Endereço atual da oficina. Se encontrou outro endereço na internet, é este que vale.</p>
+          <p class="sub">Na Nova América, em Piracicaba.</p>
         </div>
         <div class="cartao revela">
           <dl>
-            <div><dt>Endereço</dt><dd>R. Eliza Gobeth Furlan, 155<br>Nova América, Piracicaba SP<br>CEP 13417-730</dd></div>
-            <div><dt>Horário</dt><dd>Segunda a sexta, 8h às 18h<br>Sábado e domingo: fechado</dd></div>
-            <div><dt>Contato</dt><dd><a data-wa="Olá, vim pelo site da Indianápolis. ">WhatsApp (19) 97131-6234</a><br><a href="tel:+551933017101">(19) 3301-7101</a></dd></div>
+            <div><dt>Endereço</dt><dd>R. Eliza Gobeth Furlan, 155<br>Nova América, Piracicaba SP · 13417-730</dd></div>
+            <div><dt>Horário</dt><dd>Segunda a sexta, das 8h às 18h</dd></div>
+            <div><dt>Contato</dt><dd><a data-wa="Olá, vim pelo site da Indianápolis. ">WhatsApp (19) 97131-6234</a><br><a href="tel:+551933017101">Telefone (19) 3301-7101</a></dd></div>
           </dl>
-          <a class="botao botao--claro" href="https://maps.google.com/?cid=17316542836557499765" target="_blank" rel="noopener"><svg><use href="#i-pino"/></svg>Abrir no Google Maps</a>
+          <a class="botao botao--claro" href="https://maps.google.com/?cid=17316542836557499765" target="_blank" rel="noopener"><svg><use href="#i-pino"/></svg>Abrir rota no Google Maps</a>
         </div>
       </div>
     </section>
 
-    <!-- 9. Dúvidas -->
+    <!-- 6. Dúvidas -->
     <section class="secao duvidas" aria-labelledby="duvidas-titulo">
       <div class="cont duvidas__grade">
         <div>
@@ -243,10 +196,9 @@
           <h2 class="titulo" id="duvidas-titulo">Dúvidas</h2>
         </div>
         <div class="duvidas__lista">
-          <details><summary>Vocês atendem importados e clássicos?</summary><p>Sim. Nacionais, importados e clássicos, de diferentes marcas e épocas.</p></details>
-          <details><summary>Atendem carros a diesel?</summary><p>Sim, inclusive picapes e SUVs a diesel.</p></details>
-          <details><summary>Como funciona a avaliação antes da compra?</summary><p>Chame no WhatsApp com o modelo, o ano e a cidade onde o carro está, e a equipe explica como é feita. <span class="confirmar">[confirmar]</span></p></details>
-          <details><summary>Precisa agendar?</summary><p>Chame no WhatsApp para combinar o melhor horário. <span class="confirmar">[confirmar]</span></p></details>
+          <details><summary>Vocês atendem importados e clássicos?</summary><p>Sim. Carros nacionais, importados e clássicos, de várias marcas e épocas.</p></details>
+          <details><summary>Atendem carros a diesel?</summary><p>Sim, incluindo picapes e SUVs.</p></details>
+          <details><summary>Como funciona a avaliação antes da compra?</summary><p>Mande pelo WhatsApp o modelo, o ano e a cidade onde o carro está. A equipe explica como a avaliação é feita. <span class="confirmar">[confirmar]</span></p></details>
         </div>
       </div>
     </section>
@@ -254,9 +206,9 @@
     <section class="secao fecho" aria-labelledby="fecho-titulo">
       <div class="cont">
         <h2 class="titulo" id="fecho-titulo">Conte o que o seu carro precisa.</h2>
-        <p class="sub">A Indianápolis responde pelo WhatsApp e orienta o próximo passo.</p>
+        <p class="sub">A resposta vem pelo WhatsApp, com o próximo passo.</p>
         <div class="fecho__acoes">
-          <a class="botao botao--wa" data-wa="Olá, vim pelo site da Indianápolis. Meu carro é: "><svg><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+          <a class="botao botao--wa" data-wa="Olá, vim pelo site da Indianápolis. Meu carro é: "><svg><use href="#i-wa"/></svg>Falar no WhatsApp</a>
           <a class="botao botao--borda" href="tel:+551933017101"><svg><use href="#i-tel"/></svg>(19) 3301-7101</a>
         </div>
       </div>
@@ -267,8 +219,8 @@
     <div class="cont">
       <div class="rodape__grade">
         <div class="rodape__marca"><b>Indianápolis</b><p>Auto Mecânica. Nacionais, importados e clássicos em Piracicaba SP.</p></div>
-        <div><h3>Oficina</h3><p>R. Eliza Gobeth Furlan, 155<br>Nova América, Piracicaba SP</p><p>Seg. a sex., 8h às 18h</p></div>
-        <div><h3>Contato</h3><ul><li><a data-wa="Olá, vim pelo site da Indianápolis. ">WhatsApp (19) 97131-6234</a></li><li><a href="tel:+551933017101">(19) 3301-7101</a></li><li><a href="mailto:indianapolisautomecanica@gmail.com">indianapolisautomecanica@gmail.com</a></li><li><a href="https://www.instagram.com/indianapolisauto/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+        <div><h3>Oficina</h3><p>R. Eliza Gobeth Furlan, 155<br>Nova América, Piracicaba SP</p><p>Seg. a sex., das 8h às 18h</p></div>
+        <div><h3>Contato</h3><ul><li><a data-wa="Olá, vim pelo site da Indianápolis. ">WhatsApp (19) 97131-6234</a></li><li><a href="tel:+551933017101">(19) 3301-7101</a></li><li><a href="mailto:indianapolisautomecanica@gmail.com">indianapolisautomecanica@gmail.com</a></li><li><a href="https://www.instagram.com/indianapolisauto/" target="_blank" rel="noopener">Instagram @indianapolisauto</a></li></ul></div>
       </div>
       <p class="rodape__fim">© 2026 Indianápolis Auto Mecânica · CNPJ <span class="confirmar">[confirmar]</span></p>
     </div>

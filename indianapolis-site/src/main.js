@@ -21,8 +21,15 @@ else {
   els.forEach((el) => io.observe(el));
 }
 
+// barra do celular: aparece depois dos botões da capa e some sobre o rodapé
 const barra = document.querySelector('.barra');
-const rodape = document.querySelector('.rodape');
-if (barra && rodape && 'IntersectionObserver' in window) {
-  new IntersectionObserver(([e]) => barra.classList.toggle('is-oculta', e.isIntersecting)).observe(rodape);
+const alvos = [document.querySelector('.hero__acoes'), document.querySelector('.rodape')].filter(Boolean);
+if (barra && 'IntersectionObserver' in window) {
+  const visiveis = new Set();
+  barra.classList.add('is-oculta');
+  const io2 = new IntersectionObserver((ents) => {
+    ents.forEach((e) => (e.isIntersecting ? visiveis.add(e.target) : visiveis.delete(e.target)));
+    barra.classList.toggle('is-oculta', visiveis.size > 0);
+  });
+  alvos.forEach((a) => io2.observe(a));
 }
