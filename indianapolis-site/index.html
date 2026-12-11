@@ -61,8 +61,8 @@
         <div class="vitrine">
           <article class="destaque revela">
             <div class="destaque__fotos">
-              <img src="/img/corvettes.webp" alt="Corvette ZR-1 branco ao lado de um Corvette vermelho clássico, na porta da oficina" width="794" height="600" loading="lazy">
-              <img src="/img/zr1-motor.webp" alt="Motor V8 LT5 de 32 válvulas do Corvette ZR-1" width="797" height="600" loading="lazy">
+              <img src="/img/corvettes-zr1.webp" alt="Corvette ZR-1 branco ao lado de um Corvette vermelho clássico, na porta da oficina" width="794" height="600" loading="lazy">
+              <img src="/img/zr1-motor-lt5.webp" alt="Motor V8 LT5 de 32 válvulas do Corvette ZR-1" width="797" height="600" loading="lazy">
             </div>
             <div class="destaque__texto">
               <p class="carro__nome">Chevrolet Corvette ZR-1</p>
@@ -70,22 +70,22 @@
             </div>
           </article>
           <article class="carro revela">
-            <img src="/img/coronet.webp" alt="Dodge Coronet 440 1968 de capô aberto na oficina" width="456" height="600" loading="lazy">
+            <img src="/img/coronet-frente.webp" alt="Dodge Coronet 440 1968 de capô aberto na oficina" width="456" height="460" loading="lazy">
             <p class="carro__nome">Dodge Coronet 440 · 1968</p>
             <p>Caixa de direção, ignição, alternador, suspensão e combustível.</p>
           </article>
           <article class="carro revela">
-            <img src="/img/classe-e.webp" alt="Mercedes-Benz Classe E bordô na oficina" width="450" height="600" loading="lazy">
+            <img src="/img/classe-e-frente.webp" alt="Mercedes-Benz Classe E bordô na oficina" width="450" height="460" loading="lazy">
             <p class="carro__nome">Mercedes-Benz Classe E</p>
             <p>Troca dos coxins do motor e da transmissão.</p>
           </article>
           <article class="carro revela">
-            <img src="/img/ml350.webp" alt="Mercedes-Benz ML 350 branca no elevador" width="800" height="600" loading="lazy">
+            <img src="/img/ml350-elevador.webp" alt="Mercedes-Benz ML 350 branca no elevador" width="800" height="600" loading="lazy">
             <p class="carro__nome">Mercedes-Benz ML 350</p>
             <p>Revisão completa, fluido e filtro do câmbio, óleo do diferencial e buchas da suspensão.</p>
           </article>
           <article class="carro revela">
-            <img src="/img/suburban.webp" alt="Chevrolet Suburban preta de capô aberto na oficina" width="791" height="600" loading="lazy">
+            <img src="/img/suburban-frente.webp" alt="Chevrolet Suburban preta de capô aberto na oficina" width="791" height="600" loading="lazy">
             <p class="carro__nome">Chevrolet Suburban</p>
             <p>Revisão completa conforme o plano de manutenção da Chevrolet.</p>
           </article>
@@ -106,34 +106,54 @@
     <!-- 2. Direcionamento: o que o cliente precisa -->
     <section class="secao ajuda" id="servicos" aria-labelledby="ajuda-titulo">
       <div class="cont">
-        <p class="rotulo">Como podemos ajudar</p>
-        <h2 class="titulo" id="ajuda-titulo">Escolha o que você precisa.</h2>
-        <p class="sub">A mensagem vai pronta para o WhatsApp. É só completar com o modelo do carro.</p>
+        <p class="rotulo">Serviços</p>
+        <h2 class="titulo" id="ajuda-titulo">O que a oficina faz.</h2>
+        <p class="sub">Escolha o serviço e a mensagem vai pronta para o WhatsApp. É só completar com o seu carro.</p>
         <ul class="opcoes">
           <li class="opcao revela">
             <h3>Revisão</h3>
-            <p>Óleo, fluidos, filtros, velas e freios, no prazo do fabricante.</p>
+            <p>Manutenção no prazo do fabricante, para o carro não parar na hora errada.</p>
+            <ul class="opcao__ex"><li>Óleo e filtros</li><li>Fluido de freio e de arrefecimento</li><li>Velas e correias</li><li>Pastilhas e discos</li></ul>
             <a data-wa="Olá, vim pelo site. Quero fazer uma revisão. Modelo, ano e quilometragem: ">Agendar revisão<svg><use href="#i-seta"/></svg></a>
           </li>
           <li class="opcao revela">
-            <h3>Algo errado no carro</h3>
-            <p>Barulho, luz no painel, falha ou vibração. A equipe encontra a causa.</p>
-            <a data-wa="Olá, vim pelo site. Meu carro está com um problema: ">Descrever o problema<svg><use href="#i-seta"/></svg></a>
+            <h3>Diagnóstico de problema</h3>
+            <p>O carro mudou de comportamento? A equipe encontra a causa antes de trocar qualquer peça.</p>
+            <ul class="opcao__ex"><li>Barulho ou batida</li><li>Luz acesa no painel</li><li>Falha ou perda de força</li><li>Vibração ou superaquecimento</li></ul>
+            <a data-wa="Olá, vim pelo site. Meu carro está com um problema. Modelo, ano e o que acontece: ">Descrever o problema<svg><use href="#i-seta"/></svg></a>
           </li>
           <li class="opcao revela">
             <h3>Câmbio e transmissão</h3>
-            <p>Troca de fluido e filtro do câmbio automático e óleo do diferencial.</p>
+            <p>Cuidado com o câmbio automático e a tração, que costumam ser esquecidos na revisão.</p>
+            <ul class="opcao__ex"><li>Troca de fluido e filtro do câmbio automático</li><li>Óleo do diferencial</li><li>Trancos e demora nas trocas</li></ul>
+            <p class="opcao__caso"><b>Na oficina:</b> Mercedes-Benz ML 350 no elevador.</p>
             <a data-wa="Olá, vim pelo site. Quero ver o câmbio do meu carro. Modelo, ano e quilometragem: ">Falar do câmbio<svg><use href="#i-seta"/></svg></a>
+          </li>
+          <li class="opcao revela">
+            <h3>Motor e arrefecimento</h3>
+            <p>Serviços de motor a gasolina, flex e diesel.</p>
+            <ul class="opcao__ex"><li>Correia dentada e bomba d'água</li><li>Radiador, mangueiras e ventoinha</li><li>Coxins de motor e câmbio</li><li>Limpeza de DPF e EGR no diesel</li></ul>
+            <p class="opcao__caso"><b>Na oficina:</b> Jeep Commander e Fiat Toro diesel.</p>
+            <a data-wa="Olá, vim pelo site. Quero ver o motor do meu carro. Modelo, ano e o que acontece: ">Falar do motor<svg><use href="#i-seta"/></svg></a>
+          </li>
+          <li class="opcao revela">
+            <h3>Clássicos</h3>
+            <p>Carro antigo pede quem conheça a mecânica da época e tenha paciência com ela.</p>
+            <ul class="opcao__ex"><li>Ignição e alternador</li><li>Sistema de combustível</li><li>Direção e suspensão</li></ul>
+            <p class="opcao__caso"><b>Na oficina:</b> Dodge Coronet 440 1968 e Corvette ZR-1.</p>
+            <a data-wa="Olá, vim pelo site. Tenho um carro clássico. Modelo e ano: ">Falar do clássico<svg><use href="#i-seta"/></svg></a>
           </li>
           <li class="opcao revela">
             <h3>Avaliação antes da compra</h3>
             <p>Vai comprar um carro? Saiba o estado dele antes de fechar negócio.</p>
+            <ul class="opcao__ex"><li>Motor, câmbio e suspensão</li><li>Vazamentos e sinais de batida</li><li>Leitura de falhas na central eletrônica [confirmar]</li></ul>
+            <p class="opcao__caso"><b>Na oficina:</b> Lamborghini Gallardo, Mercedes-AMG C63 e BMW X1.</p>
             <a data-wa="Olá, vim pelo site. Vou comprar um carro e quero uma avaliação antes. Modelo, ano e cidade: ">Pedir avaliação<svg><use href="#i-seta"/></svg></a>
           </li>
         </ul>
         <div class="servicos__lista revela">
           <h3>Também fazemos</h3>
-          <p>Correia dentada e bomba d'água · Arrefecimento · Coxins de motor e câmbio · Suspensão e direção · Ignição e alternador · Sistema de combustível · Limpeza de DPF e EGR em motores diesel · Pneus e rodas</p>
+          <p>Suspensão e direção · Freios · Pneus e rodas</p>
         </div>
       </div>
     </section>
@@ -141,13 +161,15 @@
     <!-- 3. Como funciona -->
     <section class="secao passos" aria-labelledby="passos-titulo">
       <div class="cont">
-        <p class="rotulo">Do contato à entrega</p>
-        <h2 class="titulo" id="passos-titulo">Sem surpresa no serviço.</h2>
+        <p class="rotulo">Como funciona o atendimento</p>
+        <h2 class="titulo" id="passos-titulo">Você sabe de tudo antes de o serviço começar.</h2>
         <ol class="passos__lista">
-          <li class="revela"><span>1</span><h3>Você chama</h3><p>Conte o modelo, o ano e o que está acontecendo.</p></li>
-          <li class="revela"><span>2</span><h3>A gente explica</h3><p>O carro é avaliado e você entende o que precisa ser feito antes de começar.</p></li>
-          <li class="revela"><span>3</span><h3>Serviço e entrega</h3><p>Peças e lubrificantes de boas marcas. Você retira o carro sabendo o que foi feito.</p></li>
+          <li class="revela"><span>01</span><h3>Você chama no WhatsApp</h3><p>Mande o modelo, o ano, a quilometragem e o que está acontecendo. Um vídeo do barulho ou uma foto da luz no painel ajudam muito.</p></li>
+          <li class="revela"><span>02</span><h3>O carro é avaliado</h3><p>Na oficina, a equipe testa e procura a causa do problema. Nada de trocar peça no chute.</p></li>
+          <li class="revela"><span>03</span><h3>Você recebe a explicação</h3><p>A equipe mostra o que encontrou, o que precisa ser feito agora e o que pode esperar. O serviço só começa com o seu ok.</p></li>
+          <li class="revela"><span>04</span><h3>Serviço e entrega</h3><p>Peças e lubrificantes de boas marcas, seguindo o manual do carro. Na retirada, você fica sabendo de tudo o que foi feito.</p></li>
         </ol>
+        <blockquote class="passos__fala revela"><p>“Explicam exatamente tudo o que precisa ser feito.”</p><small>Ezequiel, avaliação no Google</small></blockquote>
       </div>
     </section>
 
