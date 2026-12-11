@@ -1,0 +1,17 @@
+{
+  "name": "felix-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5232 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5232 --strictPort"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "5.2.8"
+  },
+  "devDependencies": {
+    "vite": "8.3.3"
+  }
+}

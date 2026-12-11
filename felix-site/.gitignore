@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# originais das fotos de banco (baixados por npm run fotos); o site usa os WebP de public/img/
+fonte/fotos/
